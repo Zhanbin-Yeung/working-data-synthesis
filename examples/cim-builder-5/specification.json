@@ -1,0 +1,1250 @@
+{
+ "task_id": "cim-builder-5",
+ "task_type": "Prepare financial documents, reports, or budgets.",
+ "prompt": "From: Transaction team lead\nTo: Financial analysis team\nSubject: CyrusOne — final Confidential Information Memorandum for the sale process\n\nI'm coordinating the sale-process materials for CyrusOne's take-private transaction with KKR and Global Infrastructure Partners, announced on November 15, 2021. I need you to prepare the final Confidential Information Memorandum: a complete, investor-ready document that presents CyrusOne's financials, customer base and operations and can be circulated under confidentiality in connection with the transaction.\n\nPlease build the memorandum from the company's SEC filings and transaction documents: the fiscal 2021 Form 10-K, the third-quarter 2021 Form 10-Q and the third- and fourth-quarter 2021 earnings releases for the historical financials and operating metrics; the December 30, 2021 definitive merger proxy for management's 2021E-2025E forecasts, the sale-process background, the financing arrangements and the merger agreement; and the November 15, 2021 joint press release and Form 8-K for the transaction terms and standard disclaimer language. The SEC staff guidance on non-GAAP financial measures and Regulation S-K Item 10 should govern how you present adjusted metrics and projections.\n\nDeliver a single Word document named `CyrusOne_Confidential_Information_Memorandum.docx` containing at minimum:\n\n- A cover page, table of contents and page headers/footers marked \"Confidential.\"\n- An important notice and confidentiality disclaimer: the memorandum is confidential and may not be reproduced or distributed; it is not an offer to sell or a solicitation of an offer to buy any securities; no representation or warranty is made and the recipient must conduct its own due diligence; and it contains forward-looking statements and non-GAAP measures subject to appropriate caveats.\n- An executive summary and transaction overview: company snapshot, merger consideration and premium, equity and debt financing commitments, termination provisions, expected closing timeline and stockholder approval status.\n- A company overview: business description, markets, data-center portfolio, power capacity, development pipeline, employees and liquidity.\n- A portfolio and operations section: data-center count, gross and colocation square footage, leased and occupied percentages, MW capacity, leasing volumes, backlog, churn and weighted average remaining lease term, with period-over-period comparisons.\n- A customer analysis built around an anonymized top-20 customer table (Customer A through Customer T) showing each customer's industry, annualized rent, percentage of portfolio annualized rent, number of locations and weighted average remaining lease term, together with top-10 and top-20 concentration, Fortune 1000 penetration, customer counts and the lease-expiration profile. Do not identify any customer by name anywhere in the memorandum.\n- A financial overview: fiscal 2019-2021 and quarterly 2021 GAAP results, balance-sheet and cash-flow information, and reconciliations of Adjusted EBITDA, FFO and Normalized FFO to the most directly comparable GAAP measures, including the effect of transaction-related expenses.\n- A management projections section: the 2021E-2025E forecasts for revenue, net operating income, Adjusted EBITDA, Normalized FFO and capital expenditures, with a comparison to the latest guidance and actual 2021 results and appropriate basis-of-preparation and no-accountant-examination caveats.\n- A sale-process overview: the process history and competing proposals.\n- Appendices with the full non-GAAP reconciliations, a source reconciliation documenting how any differences among the filings were handled, and a glossary.\n\nThe memorandum must be internally consistent and final. Where the filings present the same metric on different bases or as of different dates, reconcile the difference or disclose it clearly in the document. Every figure must be traceable to the source documents. No placeholders, bracketed text or named customers.",
+ "reference_files_spec": [
+  {
+   "filename": "cyrusone_10-k_fy2021.htm",
+   "workspace_path": "cyrusone_10-k_fy2021.htm",
+   "type": "htm",
+   "source": "real_public_file",
+   "url": "https://www.sec.gov/Archives/edgar/data/1553023/000155302322000009/cone-20211231.htm",
+   "workspace_role": "core",
+   "note": "Supplies the audited 2019-2021 financial statements, portfolio and development statistics, the ranked top-20 customer table and concentration metrics, lease-expiration data, debt, liquidity, dividends and employee headcount."
+  },
+  {
+   "filename": "cyrusone_10-q_q3_2021.htm",
+   "workspace_path": "cyrusone_10-q_q3_2021.htm",
+   "type": "htm",
+   "source": "real_public_file",
+   "url": "https://www.sec.gov/Archives/edgar/data/1553023/000155302321000091/cone-20210930.htm",
+   "workspace_role": "core",
+   "note": "Supplies interim 2021 financial statements, September 30, 2021 portfolio and backlog metrics, customer counts, lease-term and expiration data needed to derive fourth-quarter results and compare period-end metrics."
+  },
+  {
+   "filename": "cyrusone_defm14a_2021-12-30.htm",
+   "workspace_path": "cyrusone_defm14a_2021-12-30.htm",
+   "type": "htm",
+   "source": "real_public_file",
+   "url": "https://www.sec.gov/Archives/edgar/data/1553023/000110465921154474/tm2134342-2_defm14a.htm",
+   "workspace_role": "core",
+   "note": "Supplies management's 2021E-2025E forecasts, the sale-process history, the equity and debt financing commitments, the fairness analyses and the merger agreement terms."
+  },
+  {
+   "filename": "cyrusone_q4_2021_earnings_release_ex99-1.htm",
+   "workspace_path": "cyrusone_q4_2021_earnings_release_ex99-1.htm",
+   "type": "htm",
+   "source": "real_public_file",
+   "url": "https://www.sec.gov/Archives/edgar/data/1553023/000155302322000008/q4_2021ex991-earningsrelea.htm",
+   "workspace_role": "core",
+   "note": "Supplies fiscal and fourth-quarter 2021 actuals, full non-GAAP reconciliations, record leasing, backlog, churn, occupancy, net debt, the Houston sale and the stockholder approval."
+  },
+  {
+   "filename": "cyrusone_q3_2021_earnings_release_ex99-1.htm",
+   "workspace_path": "cyrusone_q3_2021_earnings_release_ex99-1.htm",
+   "type": "htm",
+   "source": "real_public_file",
+   "url": "https://www.sec.gov/Archives/edgar/data/1553023/000155302321000088/q3_2021ex991-earningsrelea.htm",
+   "workspace_role": "core",
+   "note": "Supplies third-quarter 2021 results, leasing and backlog, European leasing and the revised 2021 guidance used to benchmark management's forecasts."
+  },
+  {
+   "filename": "cyrusone_8-k_merger_announcement_2021-11-15.htm",
+   "workspace_path": "cyrusone_8-k_merger_announcement_2021-11-15.htm",
+   "type": "htm",
+   "source": "real_public_file",
+   "url": "https://www.sec.gov/Archives/edgar/data/1553023/000095015721001169/form8-k.htm",
+   "workspace_role": "core",
+   "note": "Supplies the merger agreement's per-share consideration, dividend covenant, termination fees and outside date."
+  },
+  {
+   "filename": "cyrusone_merger_press_release_ex99-1.htm",
+   "workspace_path": "cyrusone_merger_press_release_ex99-1.htm",
+   "type": "htm",
+   "source": "real_public_file",
+   "url": "https://www.sec.gov/Archives/edgar/data/1553023/000095015721001169/ex99-1.htm",
+   "workspace_role": "core",
+   "note": "Supplies the transaction value, premium, customer-scale statistics, closing expectations and standard offer/solicitation disclaimer."
+  },
+  {
+   "filename": "sec_cdi_non-gaap_financial_measures.htm",
+   "workspace_path": "sec_cdi_non-gaap_financial_measures.htm",
+   "type": "htm",
+   "source": "real_public_file",
+   "url": "https://www.sec.gov/rules-regulations/staff-guidance/corporation-finance-interpretations/non-gaap-financial-measures",
+   "workspace_role": "supporting",
+   "note": "Supplies SEC staff guidance on FFO/AFFO, EBITDA, per-share non-GAAP measures, prominence and reconciliation requirements."
+  },
+  {
+   "filename": "17cfr229.10_regulation_sk_item_10.xml",
+   "workspace_path": "17cfr229.10_regulation_sk_item_10.xml",
+   "type": "xml",
+   "source": "real_public_file",
+   "url": "https://www.ecfr.gov/api/versioner/v1/full/2024-01-01/title-17.xml?part=229&section=229.10",
+   "workspace_role": "supporting",
+   "note": "Supplies Item 10(b) projection requirements and Item 10(e) non-GAAP presentation, reconciliation and adjustment prohibitions."
+  }
+ ],
+ "deliverable_files_spec": [
+  {
+   "deliverable_id": "d1",
+   "filename": "CyrusOne_Confidential_Information_Memorandum.docx",
+   "type": "docx",
+   "name": "CyrusOne Confidential Information Memorandum",
+   "required_sheets": [],
+   "requires_live_formulas": false,
+   "allowed_formats": [
+    "docx"
+   ]
+  }
+ ],
+ "rubric_json": {
+  "criteria": [
+   {
+    "criterion_id": "c1",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "The deliverable is a single Word (.docx) document and its filename is exactly CyrusOne_Confidential_Information_Memorandum.docx.",
+    "evidence_anchors": [],
+    "asked_by": "Deliver a single Word document named `CyrusOne_Confidential_Information_Memorandum.docx` containing at minimum:",
+    "outline_item": "o1"
+   },
+   {
+    "criterion_id": "c2",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "The memorandum opens with a cover page that identifies the document as a Confidential Information Memorandum for CyrusOne and names the take-private transaction with KKR and Global Infrastructure Partners; the cover page precedes the Important Notice and the numbered sections.",
+    "evidence_anchors": [
+     "n1",
+     "n2"
+    ],
+    "asked_by": "A cover page, table of contents and page headers/footers marked \"Confidential.\"",
+    "outline_item": "o2"
+   },
+   {
+    "criterion_id": "c3",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "The memorandum contains a table of contents listing the memorandum's sections, covering at least the Important Notice, the executive summary, the transaction overview, the company overview, the portfolio and operations section, the customer analysis, the financial overview, the management projections section, the sale-process overview and the appendices.",
+    "evidence_anchors": [],
+    "asked_by": "A cover page, table of contents and page headers/footers marked \"Confidential.\"",
+    "outline_item": "o3"
+   },
+   {
+    "criterion_id": "c4",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "The memorandum carries page headers and/or page footers, and each of those header/footer fields displays the word \"Confidential\" (or \"CONFIDENTIAL\").",
+    "evidence_anchors": [],
+    "asked_by": "A cover page, table of contents and page headers/footers marked \"Confidential.\"",
+    "outline_item": "o4"
+   },
+   {
+    "criterion_id": "c5",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "The memorandum contains an Important Notice and confidentiality disclaimer section that states the memorandum is strictly private and confidential and that it may not be reproduced, copied, distributed or forwarded, in whole or in part, without consent, together with an obligation to return or destroy it.",
+    "evidence_anchors": [
+     "n5"
+    ],
+    "asked_by": "An important notice and confidentiality disclaimer: the memorandum is confidential and may not be reproduced or distributed; it is not an offer to sell or a solicitation of an offer to buy any securities; no representation or warranty is made and the recipient must conduct its own due diligence; and it contains forward-looking statements and non-GAAP measures subject to appropriate caveats.",
+    "outline_item": "o5"
+   },
+   {
+    "criterion_id": "c6",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "The Important Notice states that the memorandum does not constitute an offer to sell, or the solicitation of an offer to buy, any securities (and that it is not a solicitation of any vote or approval).",
+    "evidence_anchors": [
+     "n5"
+    ],
+    "asked_by": "An important notice and confidentiality disclaimer: the memorandum is confidential and may not be reproduced or distributed; it is not an offer to sell or a solicitation of an offer to buy any securities; no representation or warranty is made and the recipient must conduct its own due diligence; and it contains forward-looking statements and non-GAAP measures subject to appropriate caveats.",
+    "outline_item": "o6"
+   },
+   {
+    "criterion_id": "c7",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "The Important Notice states that no representation or warranty, express or implied, is made as to the accuracy or completeness of the memorandum and that the recipient must conduct its own independent investigation and due diligence (and obtain its own advice).",
+    "evidence_anchors": [],
+    "asked_by": "An important notice and confidentiality disclaimer: the memorandum is confidential and may not be reproduced or distributed; it is not an offer to sell or a solicitation of an offer to buy any securities; no representation or warranty is made and the recipient must conduct its own due diligence; and it contains forward-looking statements and non-GAAP measures subject to appropriate caveats.",
+    "outline_item": "o7"
+   },
+   {
+    "criterion_id": "c8",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "The Important Notice contains both a forward-looking-statements caveat (identifying the statements as forward-looking, with risk factors and no obligation to update) and a non-GAAP-measures caveat (naming the non-GAAP measures, stating their limitations, and stating that they are not substitutes for the comparable GAAP measures).",
+    "evidence_anchors": [
+     "n122",
+     "n124"
+    ],
+    "asked_by": "An important notice and confidentiality disclaimer: the memorandum is confidential and may not be reproduced or distributed; it is not an offer to sell or a solicitation of an offer to buy any securities; no representation or warranty is made and the recipient must conduct its own due diligence; and it contains forward-looking statements and non-GAAP measures subject to appropriate caveats.",
+    "outline_item": "o8"
+   },
+   {
+    "criterion_id": "c9",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "The memorandum contains an executive summary section that precedes the detailed sections and states the transaction and the company's position at a glance.",
+    "evidence_anchors": [
+     "n1",
+     "n2"
+    ],
+    "asked_by": "An executive summary and transaction overview: company snapshot, merger consideration and premium, equity and debt financing commitments, termination provisions, expected closing timeline and stockholder approval status.",
+    "outline_item": "o9"
+   },
+   {
+    "criterion_id": "c10",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "The executive summary or transaction overview includes a company snapshot giving CyrusOne's status as a data-center REIT, its operating footprint and scale in data centers, gross square footage, power capacity (MW), approximate number of customers and fiscal 2021 revenue.",
+    "evidence_anchors": [
+     "n45",
+     "n46",
+     "n58",
+     "n64"
+    ],
+    "asked_by": "An executive summary and transaction overview: company snapshot, merger consideration and premium, equity and debt financing commitments, termination provisions, expected closing timeline and stockholder approval status.",
+    "outline_item": "o10"
+   },
+   {
+    "criterion_id": "c11",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "The transaction overview states the merger consideration of $90.50 per share in cash and states the premium to the unaffected closing price: approximately 25% over the $72.57 closing price on September 27, 2021.",
+    "evidence_anchors": [
+     "n1",
+     "n7"
+    ],
+    "asked_by": "An executive summary and transaction overview: company snapshot, merger consideration and premium, equity and debt financing commitments, termination provisions, expected closing timeline and stockholder approval status.",
+    "outline_item": "o11"
+   },
+   {
+    "criterion_id": "c12",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "The transaction overview states both financing commitments: the $7,047,217,376 aggregate equity commitment from the KKR and GIP funds dated November 14, 2021, and the $12.0 billion of committed debt financing from Barclays, Goldman Sachs, Wells Fargo and Citigroup.",
+    "evidence_anchors": [
+     "n20",
+     "n21"
+    ],
+    "asked_by": "An executive summary and transaction overview: company snapshot, merger consideration and premium, equity and debt financing commitments, termination provisions, expected closing timeline and stockholder approval status.",
+    "outline_item": "o12"
+   },
+   {
+    "criterion_id": "c13",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "The transaction overview states the two termination fees payable under the merger agreement: the $319.5 million company termination fee and the $813.5 million parent termination fee.",
+    "evidence_anchors": [
+     "n10",
+     "n11",
+     "n22"
+    ],
+    "asked_by": "An executive summary and transaction overview: company snapshot, merger consideration and premium, equity and debt financing commitments, termination provisions, expected closing timeline and stockholder approval status.",
+    "outline_item": "o13"
+   },
+   {
+    "criterion_id": "c14",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "The transaction overview states that the merger is expected to close in the second quarter of 2022 and that either party may terminate if the merger is not completed by the May 14, 2022 outside date.",
+    "evidence_anchors": [
+     "n3",
+     "n9",
+     "n86"
+    ],
+    "asked_by": "An executive summary and transaction overview: company snapshot, merger consideration and premium, equity and debt financing commitments, termination provisions, expected closing timeline and stockholder approval status.",
+    "outline_item": "o14"
+   },
+   {
+    "criterion_id": "c15",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "The memorandum contains a separate transaction overview section, distinct from the executive summary, that describes the merger structure (merger of Merger Sub with and into CyrusOne under the November 14, 2021 Agreement and Plan of Merger) and the terms of the transaction.",
+    "evidence_anchors": [
+     "n6",
+     "n7"
+    ],
+    "asked_by": "An executive summary and transaction overview: company snapshot, merger consideration and premium, equity and debt financing commitments, termination provisions, expected closing timeline and stockholder approval status.",
+    "outline_item": "o15"
+   },
+   {
+    "criterion_id": "c16",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "The memorandum states the stockholder approval status of the merger: either that stockholders approved the merger at the special meeting on February 1, 2022, or that stockholder approval was still pending as of the proxy date with the special meeting scheduled; whichever status is stated, the memorandum must state it explicitly in the executive summary or transaction overview and must not omit the point.",
+    "evidence_anchors": [
+     "n3",
+     "n86"
+    ],
+    "asked_by": "An executive summary and transaction overview: company snapshot, merger consideration and premium, equity and debt financing commitments, termination provisions, expected closing timeline and stockholder approval status.",
+    "outline_item": "o16"
+   },
+   {
+    "criterion_id": "c17",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "The company overview section covers, as separate identified items: the business description; the markets served; the data-center portfolio; power capacity; the development pipeline; employees; and liquidity. Each of the seven items appears with a figure or description drawn from the filings.",
+    "evidence_anchors": [
+     "n45",
+     "n52",
+     "n53",
+     "n55",
+     "n58",
+     "n71",
+     "n72"
+    ],
+    "asked_by": "A company overview: business description, markets, data-center portfolio, power capacity, development pipeline, employees and liquidity.",
+    "outline_item": "o17"
+   },
+   {
+    "criterion_id": "c18",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "The portfolio and operations section presents, for December 31, 2021, each of: the data-center count, total gross square footage, total colocation square footage, the percentage of CSF leased and occupied, MW power capacity, leasing volume for the period, backlog, recurring rent churn and weighted average remaining lease term, and shows period-over-period comparisons for these metrics (period-over-period figures are either fourth-quarter 2021 versus fourth-quarter 2020 / full-year 2021 versus full-year 2020, or December 31, 2021 versus December 31, 2020, or versus September 30, 2021).",
+    "evidence_anchors": [
+     "n45",
+     "n56",
+     "n58",
+     "n73",
+     "n74",
+     "n79",
+     "n84",
+     "n85",
+     "n95",
+     "n96",
+     "n99"
+    ],
+    "asked_by": "A portfolio and operations section: data-center count, gross and colocation square footage, leased and occupied percentages, MW capacity, leasing volumes, backlog, churn and weighted average remaining lease term, with period-over-period comparisons.",
+    "outline_item": "o18"
+   },
+   {
+    "criterion_id": "c19",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "The customer analysis contains a top-20 customer table with exactly twenty rows labeled Customer A through Customer T and, for each row, the customer's industry, annualized rent, percentage of portfolio annualized rent, number of locations and weighted average remaining lease term; the table gives the top-20 customers' annualized rent as $776,719 thousand and their share as 64.9% of annualized rent, and the largest customer (Customer A) at a 20.0% share of portfolio annualized rent.",
+    "evidence_anchors": [
+     "n50",
+     "n57",
+     "n59"
+    ],
+    "asked_by": "A customer analysis built around an anonymized top-20 customer table (Customer A through Customer T) showing each customer's industry, annualized rent, percentage of portfolio annualized rent, number of locations and weighted average remaining lease term, together with top-10 and top-20 concentration, Fortune 1000 penetration, customer counts and the lease-expiration profile.",
+    "outline_item": "o19"
+   },
+   {
+    "criterion_id": "c20",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "No customer of the company is identified by name anywhere in the memorandum, including on the cover page, in the body sections, in tables and in the appendices.",
+    "evidence_anchors": [
+     "n47",
+     "n57"
+    ],
+    "asked_by": "Do not identify any customer by name anywhere in the memorandum.",
+    "outline_item": "o20"
+   },
+   {
+    "criterion_id": "c21",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "The customer analysis states the concentration of the top-10 customers as approximately 57% of annualized rent and of the top-20 customers as 64.9% of annualized rent.",
+    "evidence_anchors": [
+     "n49",
+     "n50"
+    ],
+    "asked_by": "A customer analysis built around an anonymized top-20 customer table (Customer A through Customer T) showing each customer's industry, annualized rent, percentage of portfolio annualized rent, number of locations and weighted average remaining lease term, together with top-10 and top-20 concentration, Fortune 1000 penetration, customer counts and the lease-expiration profile.",
+    "outline_item": "o21"
+   },
+   {
+    "criterion_id": "c22",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "The customer analysis states the Fortune 1000 penetration: 190 of the Fortune 1000 companies (plus ten of the Fortune 20 or equivalent private/foreign enterprises) as of December 31, 2021, together representing approximately 80% of annualized rent.",
+    "evidence_anchors": [
+     "n48",
+     "n4"
+    ],
+    "asked_by": "A customer analysis built around an anonymized top-20 customer table (Customer A through Customer T) showing each customer's industry, annualized rent, percentage of portfolio annualized rent, number of locations and weighted average remaining lease term, together with top-10 and top-20 concentration, Fortune 1000 penetration, customer counts and the lease-expiration profile.",
+    "outline_item": "o22"
+   },
+   {
+    "criterion_id": "c23",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "The customer analysis states the customer count: approximately 1,000 customers, of which 920 customers were under lease at December 31, 2021.",
+    "evidence_anchors": [
+     "n46",
+     "n60"
+    ],
+    "asked_by": "A customer analysis built around an anonymized top-20 customer table (Customer A through Customer T) showing each customer's industry, annualized rent, percentage of portfolio annualized rent, number of locations and weighted average remaining lease term, together with top-10 and top-20 concentration, Fortune 1000 penetration, customer counts and the lease-expiration profile.",
+    "outline_item": "o23"
+   },
+   {
+    "criterion_id": "c24",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "The customer analysis contains a lease-expiration profile showing, by expiry year, the annualized rent (or share of annualized rent) expiring and the corresponding square footage, and includes the amount and share expiring in 2022 and in 2023.",
+    "evidence_anchors": [
+     "n61",
+     "n79"
+    ],
+    "asked_by": "A customer analysis built around an anonymized top-20 customer table (Customer A through Customer T) showing each customer's industry, annualized rent, percentage of portfolio annualized rent, number of locations and weighted average remaining lease term, together with top-10 and top-20 concentration, Fortune 1000 penetration, customer counts and the lease-expiration profile.",
+    "outline_item": "o24"
+   },
+   {
+    "criterion_id": "c25",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "The financial overview presents a GAAP results table for fiscal 2021, 2020 and 2019 showing revenue of $1,205.7 million, $1,033.5 million and $981.3 million and net income of $25.3 million, $41.4 million and $41.4 million respectively, and a separate quarterly 2021 GAAP results presentation showing fourth-quarter 2021 revenue of $318.4 million and net loss of $(7.0) million.",
+    "evidence_anchors": [
+     "n64",
+     "n65",
+     "n80",
+     "n81"
+    ],
+    "asked_by": "A financial overview: fiscal 2019-2021 and quarterly 2021 GAAP results, balance-sheet and cash-flow information, and reconciliations of Adjusted EBITDA, FFO and Normalized FFO to the most directly comparable GAAP measures, including the effect of transaction-related expenses.",
+    "outline_item": "o25"
+   },
+   {
+    "criterion_id": "c26",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "The financial overview presents balance-sheet information as of December 31, 2021 and December 31, 2020, including total assets of $7,452.0 million and $6,897.4 million and total liabilities of $4,528.3 million and $4,339.2 million.",
+    "evidence_anchors": [
+     "n66",
+     "n67",
+     "n68"
+    ],
+    "asked_by": "A financial overview: fiscal 2019-2021 and quarterly 2021 GAAP results, balance-sheet and cash-flow information, and reconciliations of Adjusted EBITDA, FFO and Normalized FFO to the most directly comparable GAAP measures, including the effect of transaction-related expenses.",
+    "outline_item": "o25"
+   },
+   {
+    "criterion_id": "c27",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "The financial overview presents cash-flow information including net cash provided by operating activities of $477.6 million for fiscal 2021 and dividends paid of $253.9 million (an excess of $223.7 million).",
+    "evidence_anchors": [
+     "n62"
+    ],
+    "asked_by": "A financial overview: fiscal 2019-2021 and quarterly 2021 GAAP results, balance-sheet and cash-flow information, and reconciliations of Adjusted EBITDA, FFO and Normalized FFO to the most directly comparable GAAP measures, including the effect of transaction-related expenses.",
+    "outline_item": "o25"
+   },
+   {
+    "criterion_id": "c28",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "The financial overview reconciles each of Adjusted EBITDA, FFO and Normalized FFO for fiscal 2021 to GAAP net income as the starting point of the reconciliation, showing fiscal 2021 Adjusted EBITDA of $579.8 million, FFO of $514.3 million and Normalized FFO of $494.4 million reconciled to net income of $25.3 million.",
+    "evidence_anchors": [
+     "n82",
+     "n70",
+     "n69",
+     "n65"
+    ],
+    "asked_by": "A financial overview: fiscal 2019-2021 and quarterly 2021 GAAP results, balance-sheet and cash-flow information, and reconciliations of Adjusted EBITDA, FFO and Normalized FFO to the most directly comparable GAAP measures, including the effect of transaction-related expenses.",
+    "outline_item": "o25"
+   },
+   {
+    "criterion_id": "c29",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "The financial overview reconciles FFO and Normalized FFO for each of fiscal 2019, 2020 and 2021 to GAAP net income, showing FFO of $451.0 million, $492.6 million and $514.3 million and Normalized FFO of $409.0 million, $459.4 million and $494.4 million.",
+    "evidence_anchors": [
+     "n69",
+     "n70",
+     "n65"
+    ],
+    "asked_by": "A financial overview: fiscal 2019-2021 and quarterly 2021 GAAP results, balance-sheet and cash-flow information, and reconciliations of Adjusted EBITDA, FFO and Normalized FFO to the most directly comparable GAAP measures, including the effect of transaction-related expenses.",
+    "outline_item": "o25"
+   },
+   {
+    "criterion_id": "c30",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "The memorandum discloses that the $20.9 million of fourth-quarter 2021 transaction, acquisition, integration and other related expenses was included in the fourth-quarter GAAP net loss and, with the $21.3 million fiscal 2021 amount, was excluded from Adjusted EBITDA and Normalized FFO, quantifying the effect of those transaction-related expenses.",
+    "evidence_anchors": [
+     "n90",
+     "n82",
+     "n83"
+    ],
+    "asked_by": "A financial overview: fiscal 2019-2021 and quarterly 2021 GAAP results, balance-sheet and cash-flow information, and reconciliations of Adjusted EBITDA, FFO and Normalized FFO to the most directly comparable GAAP measures, including the effect of transaction-related expenses.",
+    "outline_item": "o46"
+   },
+   {
+    "criterion_id": "c31",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "The management projections section reproduces the management forecasts for 2021E through 2025E for each of revenue ($1,124 million 2021E rising to $1,799 million 2025E), net operating income ($667 million rising to $1,052 million), Adjusted EBITDA ($582 million rising to $958 million), Normalized FFO ($491 million rising to $801 million) and capital expenditures ($1,070 million in 2021E, $(1,623) million in 2022E, $(1,478) million in 2023E, $(1,235) million in 2024E and $(1,294) million in 2025E).",
+    "evidence_anchors": [
+     "n23",
+     "n24",
+     "n25",
+     "n26",
+     "n27"
+    ],
+    "asked_by": "A management projections section: the 2021E-2025E forecasts for revenue, net operating income, Adjusted EBITDA, Normalized FFO and capital expenditures, with a comparison to the latest guidance and actual 2021 results and appropriate basis-of-preparation and no-accountant-examination caveats.",
+    "outline_item": "o26"
+   },
+   {
+    "criterion_id": "c32",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "The management projections section compares the 2021E forecast figures with the latest 2021 guidance (revenue guidance of $1,180-$1,200 million and Adjusted EBITDA guidance of $585-$590 million, revised with the third-quarter 2021 results) and with actual fiscal 2021 results (revenue of $1,205.7 million, Adjusted EBITDA of $579.8 million, Normalized FFO of $494.4 million), and states the amounts or percentage differences.",
+    "evidence_anchors": [
+     "n108",
+     "n109",
+     "n80",
+     "n82",
+     "n69",
+     "n23",
+     "n25",
+     "n26"
+    ],
+    "asked_by": "A management projections section: the 2021E-2025E forecasts for revenue, net operating income, Adjusted EBITDA, Normalized FFO and capital expenditures, with a comparison to the latest guidance and actual 2021 results and appropriate basis-of-preparation and no-accountant-examination caveats.",
+    "outline_item": "o27"
+   },
+   {
+    "criterion_id": "c33",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "The management projections section states that the forecasts were prepared by management, were not prepared with a view toward public disclosure or GAAP, and that neither Deloitte nor any other accounting firm examined, compiled or performed procedures with respect to the prospective financial information, with no opinion or assurance given.",
+    "evidence_anchors": [
+     "n44",
+     "n119"
+    ],
+    "asked_by": "A management projections section: the 2021E-2025E forecasts for revenue, net operating income, Adjusted EBITDA, Normalized FFO and capital expenditures, with a comparison to the latest guidance and actual 2021 results and appropriate basis-of-preparation and no-accountant-examination caveats.",
+    "outline_item": "o28"
+   },
+   {
+    "criterion_id": "c34",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "The sale-process overview describes the process history, including that the 2019 process contacted more than 15 potential acquirors, entered NDAs with 11 (including KKR) and ended with no bids at the September 30, 2019 deadline, and that the 2021 process began with Party I's unsolicited $80.00 per share indication of interest on August 11, 2021.",
+    "evidence_anchors": [
+     "n12",
+     "n13",
+     "n14"
+    ],
+    "asked_by": "A sale-process overview: the process history and competing proposals.",
+    "outline_item": "o29"
+   },
+   {
+    "criterion_id": "c35",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "The sale-process overview describes the competing proposals: Party I's reduction from $80.00 to $77.00 per share, the KKR/GIP consortium's $84.00 per share proposal of November 12, 2021, and the November 14, 2021 best-and-final round in which the KKR/GIP consortium proposed $90.50 and Party C proposed $86.00 per share.",
+    "evidence_anchors": [
+     "n15",
+     "n17",
+     "n18"
+    ],
+    "asked_by": "A sale-process overview: the process history and competing proposals.",
+    "outline_item": "o29"
+   },
+   {
+    "criterion_id": "c36",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "An appendix presents the full non-GAAP reconciliations, including the line-item detail of the net-income-to-Adjusted-EBITDA reconciliation (interest expense net of $64.6 million, income tax benefit of $(4.9) million, depreciation and amortization of $499.2 million and the other named adjustments) and the net-income-to-Normalized-FFO reconciliation (real estate depreciation and amortization of $491.0 million and the other named adjustments) for fiscal 2021.",
+    "evidence_anchors": [
+     "n82",
+     "n83",
+     "n65"
+    ],
+    "asked_by": "Appendices with the full non-GAAP reconciliations, a source reconciliation documenting how any differences among the filings were handled, and a glossary.",
+    "outline_item": "o30"
+   },
+   {
+    "criterion_id": "c37",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "A source reconciliation appendix identifies the specific differences among the filings and states how each was handled, covering at least the data-center count basis (recovery center included or excluded) and the customer count bases (approximately 1,000 versus 920 occupying space).",
+    "evidence_anchors": [
+     "n45",
+     "n99",
+     "n46",
+     "n60"
+    ],
+    "asked_by": "Appendices with the full non-GAAP reconciliations, a source reconciliation documenting how any differences among the filings were handled, and a glossary.",
+    "outline_item": "o31"
+   },
+   {
+    "criterion_id": "c38",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "An appendix contains a glossary defining the memorandum's key terms, including at least Annualized rent, Colocation square feet (CSF), Net Operating Income (NOI), Adjusted EBITDA, FFO, Normalized FFO, Backlog and Net Debt.",
+    "evidence_anchors": [
+     "n58",
+     "n74"
+    ],
+    "asked_by": "Appendices with the full non-GAAP reconciliations, a source reconciliation documenting how any differences among the filings were handled, and a glossary.",
+    "outline_item": "o32"
+   },
+   {
+    "criterion_id": "c39",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "The memorandum contains no placeholder or unfinished text: it has no bracketed text, no \"[TBD]\", \"[insert]\", \"XX\" or \"$\" left blank, and no \"to be provided\" fields anywhere in the document (square-bracket footnote markers such as [a] are not placeholders).",
+    "evidence_anchors": [],
+    "asked_by": "No placeholders, bracketed text or named customers.",
+    "outline_item": "o33"
+   },
+   {
+    "criterion_id": "c40",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "Wherever a historical non-GAAP measure (NOI, Adjusted EBITDA, FFO, Normalized FFO) is presented, the most directly comparable GAAP measure (net income) is presented with equal or greater prominence and a quantitative reconciliation to it is provided, so that no non-GAAP measure appears without its GAAP counterpart and reconciliation in the same or an explicitly referenced section.",
+    "evidence_anchors": [
+     "n122",
+     "n123",
+     "n116",
+     "n34"
+    ],
+    "asked_by": "The SEC staff guidance on non-GAAP financial measures and Regulation S-K Item 10 should govern how you present adjusted metrics and projections.",
+    "outline_item": "o34"
+   },
+   {
+    "criterion_id": "c41",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "The memorandum states why management believes the non-GAAP measures provide useful information to investors and describes their material limitations (including that they exclude items with real economic effect and are not substitutes for GAAP measures).",
+    "evidence_anchors": [
+     "n124",
+     "n118"
+    ],
+    "asked_by": "The SEC staff guidance on non-GAAP financial measures and Regulation S-K Item 10 should govern how you present adjusted metrics and projections.",
+    "outline_item": "o34"
+   },
+   {
+    "criterion_id": "c42",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "For the forward-looking non-GAAP measures in the projections (NOI, Adjusted EBITDA, Normalized FFO), the memorandum states that a quantitative reconciliation to the most directly comparable GAAP measure is not provided because it is unavailable without unreasonable efforts, and identifies the unavailable information and its probable significance.",
+    "evidence_anchors": [
+     "n123",
+     "n110",
+     "n43",
+     "n44"
+    ],
+    "asked_by": "The SEC staff guidance on non-GAAP financial measures and Regulation S-K Item 10 should govern how you present adjusted metrics and projections.",
+    "outline_item": "o34"
+   },
+   {
+    "criterion_id": "c43",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "The memorandum discloses that the 2021E revenue forecast of $1,124 million differs from the latest 2021 revenue guidance range of $1,180-$1,200 million and from actual fiscal 2021 revenue of $1,205.7 million, states the difference, and either explains the divergence (labelling any inference as the preparers' inference) or states that the filings do not state the basis of the forecast.",
+    "evidence_anchors": [
+     "n23",
+     "n108",
+     "n80"
+    ],
+    "asked_by": "Where the filings present the same metric on different bases or as of different dates, reconcile the difference or disclose it clearly in the document.",
+    "outline_item": "o35"
+   },
+   {
+    "criterion_id": "c44",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "The memorandum states the data-center count on both bases and reconciles them: 56 data centers including one recovery center per the 10-K versus 55 excluding the recovery center per the fourth-quarter 2021 earnings release at December 31, 2021, and explains the definitional difference.",
+    "evidence_anchors": [
+     "n45",
+     "n99",
+     "n72"
+    ],
+    "asked_by": "Where the filings present the same metric on different bases or as of different dates, reconcile the difference or disclose it clearly in the document.",
+    "outline_item": "o36"
+   },
+   {
+    "criterion_id": "c45",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "The memorandum presents the weighted average remaining lease term with its basis stated, disclosing more than one of the bases used in the filings (in-place portfolio of 3.8 years, portfolio including backlog of 52 months, and top-20 customers of 54.9 months) and not presenting a different basis as though it were the same measure.",
+    "evidence_anchors": [
+     "n79",
+     "n95",
+     "n59"
+    ],
+    "asked_by": "Where the filings present the same metric on different bases or as of different dates, reconcile the difference or disclose it clearly in the document.",
+    "outline_item": "o37"
+   },
+   {
+    "criterion_id": "c46",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "The memorandum reconciles or discloses the customer-count bases: approximately 1,000 customers in total versus 920 customers occupying space at December 31, 2021 (approximately 929 customers served at September 30, 2021).",
+    "evidence_anchors": [
+     "n46",
+     "n60",
+     "n72"
+    ],
+    "asked_by": "Where the filings present the same metric on different bases or as of different dates, reconcile the difference or disclose it clearly in the document.",
+    "outline_item": "o38"
+   },
+   {
+    "criterion_id": "c47",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "The memorandum reconciles the Fortune 1000 count: 190 of the Fortune 1000 plus ten of the Fortune 20 or equivalent private/foreign enterprises per the 10-K (together approximately 200) against the approximately 200 Fortune 1000 companies described in the press release and earnings releases, explaining that the two counts are the same population described differently.",
+    "evidence_anchors": [
+     "n48",
+     "n4"
+    ],
+    "asked_by": "Where the filings present the same metric on different bases or as of different dates, reconcile the difference or disclose it clearly in the document.",
+    "outline_item": "o39"
+   },
+   {
+    "criterion_id": "c48",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "The memorandum presents the premium with both reference points and their dates: approximately 25% over the $72.57 unaffected closing price of September 27, 2021 and approximately 6% over the November 12, 2021 closing price, so that the differing reference dates are disclosed.",
+    "evidence_anchors": [
+     "n1",
+     "n41",
+     "n42"
+    ],
+    "asked_by": "An executive summary and transaction overview: company snapshot, merger consideration and premium, equity and debt financing commitments, termination provisions, expected closing timeline and stockholder approval status.",
+    "outline_item": "o40"
+   },
+   {
+    "criterion_id": "c49",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "The memorandum bridges the approximately $15 billion transaction value: the $90.50 per-share consideration multiplied by the 129,555,316 shares outstanding gives approximately $11.72 billion of implied equity value, which added to net debt of $3,345.0 million gives approximately $15 billion.",
+    "evidence_anchors": [
+     "n7",
+     "n19",
+     "n97",
+     "n2"
+    ],
+    "asked_by": "Where the filings present the same metric on different bases or as of different dates, reconcile the difference or disclose it clearly in the document.",
+    "outline_item": "o41",
+    "formula": "90.5 * 129555316 / 1000000",
+    "expected_value": 11724.756098,
+    "unit": "USD millions",
+    "formula_numbers_not_in_anchors": []
+   },
+   {
+    "criterion_id": "c50",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "The memorandum reconciles the December 31, 2021 debt figures: balance-sheet debt of $3,492.9 million and long-term debt at principal of $3,534.4 million less cash and cash equivalents of $346.3 million (plus $156.9 million of finance lease liabilities) gives the reported net debt of $3,345.0 million.",
+    "evidence_anchors": [
+     "n68",
+     "n97"
+    ],
+    "asked_by": "Where the filings present the same metric on different bases or as of different dates, reconcile the difference or disclose it clearly in the document.",
+    "outline_item": "o42",
+    "formula": "3534.4 + 156.9 - 346.3",
+    "expected_value": 3345.0,
+    "unit": "USD millions",
+    "formula_numbers_not_in_anchors": [
+     3534.4,
+     156.9,
+     346.3
+    ]
+   },
+   {
+    "criterion_id": "c51",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "The memorandum presents recurring rent churn distinguishing the quarterly and annual measures: 3.5% for fiscal 2021 versus 3.6% for fiscal 2020 on an annual basis, and 0.3% for the fourth quarter of 2021 versus 0.9% for the fourth quarter of 2020 on a quarterly basis.",
+    "evidence_anchors": [
+     "n56",
+     "n94"
+    ],
+    "asked_by": "Where the filings present the same metric on different bases or as of different dates, reconcile the difference or disclose it clearly in the document.",
+    "outline_item": "o43"
+   },
+   {
+    "criterion_id": "c52",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "The memorandum presents annualized backlog at $105.9 million at September 30, 2021 (approximately $106 million as rounded in the third-quarter release), $101.0 million at December 31, 2020 and approximately $177 million at December 31, 2021, and states the sequential growth from September 30, 2021.",
+    "evidence_anchors": [
+     "n74",
+     "n106",
+     "n85"
+    ],
+    "asked_by": "Where the filings present the same metric on different bases or as of different dates, reconcile the difference or disclose it clearly in the document.",
+    "outline_item": "o44"
+   },
+   {
+    "criterion_id": "c53",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "The memorandum discloses that the four Houston data-center assets that CyrusOne agreed to sell for approximately $670 million in January 2022 are included in the December 31, 2021 portfolio statistics, and states the effect on the portfolio (their contribution or a pro forma statement), so the reader is not misled about the portfolio being sold.",
+    "evidence_anchors": [
+     "n87",
+     "n88",
+     "n45"
+    ],
+    "asked_by": "Where the filings present the same metric on different bases or as of different dates, reconcile the difference or disclose it clearly in the document.",
+    "outline_item": "o45"
+   },
+   {
+    "criterion_id": "c54",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "The customer analysis states that the largest customer accounted for 20% of annualized rent (and 19% of total revenue for fiscal 2021) without naming the customer.",
+    "evidence_anchors": [
+     "n47",
+     "n50"
+    ],
+    "asked_by": "A customer analysis built around an anonymized top-20 customer table (Customer A through Customer T) showing each customer's industry, annualized rent, percentage of portfolio annualized rent, number of locations and weighted average remaining lease term, together with top-10 and top-20 concentration, Fortune 1000 penetration, customer counts and the lease-expiration profile.",
+    "outline_item": "o22"
+   },
+   {
+    "criterion_id": "c55",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "The memorandum discloses the pending sale of the four Houston data centers for approximately $670 million as a subsequent event relative to the 2021 fourth-quarter and full-year results, explaining its effect on the portfolio count.",
+    "evidence_anchors": [
+     "n87"
+    ],
+    "asked_by": "A portfolio and operations section: data-center count, gross and colocation square footage, leased and occupied percentages, MW capacity, leasing volumes, backlog, churn and weighted average remaining lease term, with period-over-period comparisons.",
+    "outline_item": "o18"
+   },
+   {
+    "criterion_id": "c56",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "The memorandum's lease-expiration profile is consistent with the 10-K lease expirations table, in which leases representing 15% of annualized rent expire in 2022 and 16% in 2023 and 7% are month-to-month, and annualized rent in place is $1,196,329 thousand against $1,301,653 thousand at expiration.",
+    "evidence_anchors": [
+     "n61"
+    ],
+    "asked_by": "A customer analysis built around an anonymized top-20 customer table (Customer A through Customer T) showing each customer's industry, annualized rent, percentage of portfolio annualized rent, number of locations and weighted average remaining lease term, together with top-10 and top-20 concentration, Fortune 1000 penetration, customer counts and the lease-expiration profile.",
+    "outline_item": "o24"
+   }
+  ]
+ },
+ "outline": [
+  {
+   "id": "o1",
+   "item": "A single Word document named CyrusOne_Confidential_Information_Memorandum.docx",
+   "asked_by": "Deliver a single Word document named `CyrusOne_Confidential_Information_Memorandum.docx` containing at minimum:",
+   "required_because": "asked directly",
+   "status": "fixed",
+   "alternative": ""
+  },
+  {
+   "id": "o2",
+   "item": "Cover page",
+   "asked_by": "A cover page, table of contents and page headers/footers marked \"Confidential.\"",
+   "required_because": "asked directly",
+   "status": "fixed",
+   "alternative": ""
+  },
+  {
+   "id": "o3",
+   "item": "Table of contents",
+   "asked_by": "A cover page, table of contents and page headers/footers marked \"Confidential.\"",
+   "required_because": "asked directly",
+   "status": "fixed",
+   "alternative": ""
+  },
+  {
+   "id": "o4",
+   "item": "Page headers and/or footers marked \"Confidential\"",
+   "asked_by": "A cover page, table of contents and page headers/footers marked \"Confidential.\"",
+   "required_because": "asked directly",
+   "status": "fixed",
+   "alternative": ""
+  },
+  {
+   "id": "o5",
+   "item": "An important notice and confidentiality disclaimer stating the memorandum is confidential and may not be reproduced or distributed",
+   "asked_by": "An important notice and confidentiality disclaimer: the memorandum is confidential and may not be reproduced or distributed; it is not an offer to sell or a solicitation of an offer to buy any securities; no representation or warranty is made and the recipient must conduct its own due diligence; and it contains forward-looking statements and non-GAAP measures subject to appropriate caveats.",
+   "required_because": "asked directly",
+   "status": "fixed",
+   "alternative": ""
+  },
+  {
+   "id": "o6",
+   "item": "Disclaimer statement that the memorandum is not an offer to sell or a solicitation of an offer to buy any securities",
+   "asked_by": "An important notice and confidentiality disclaimer: the memorandum is confidential and may not be reproduced or distributed; it is not an offer to sell or a solicitation of an offer to buy any securities; no representation or warranty is made and the recipient must conduct its own due diligence; and it contains forward-looking statements and non-GAAP measures subject to appropriate caveats.",
+   "required_because": "asked directly",
+   "status": "fixed",
+   "alternative": ""
+  },
+  {
+   "id": "o7",
+   "item": "Disclaimer statement that no representation or warranty is made and the recipient must conduct its own due diligence",
+   "asked_by": "An important notice and confidentiality disclaimer: the memorandum is confidential and may not be reproduced or distributed; it is not an offer to sell or a solicitation of an offer to buy any securities; no representation or warranty is made and the recipient must conduct its own due diligence; and it contains forward-looking statements and non-GAAP measures subject to appropriate caveats.",
+   "required_because": "asked directly",
+   "status": "fixed",
+   "alternative": ""
+  },
+  {
+   "id": "o8",
+   "item": "Caveats that the memorandum contains forward-looking statements and non-GAAP measures",
+   "asked_by": "An important notice and confidentiality disclaimer: the memorandum is confidential and may not be reproduced or distributed; it is not an offer to sell or a solicitation of an offer to buy any securities; no representation or warranty is made and the recipient must conduct its own due diligence; and it contains forward-looking statements and non-GAAP measures subject to appropriate caveats.",
+   "required_because": "asked directly",
+   "status": "fixed",
+   "alternative": ""
+  },
+  {
+   "id": "o9",
+   "item": "Executive summary",
+   "asked_by": "An executive summary and transaction overview: company snapshot, merger consideration and premium, equity and debt financing commitments, termination provisions, expected closing timeline and stockholder approval status.",
+   "required_because": "asked directly",
+   "status": "fixed",
+   "alternative": ""
+  },
+  {
+   "id": "o10",
+   "item": "Company snapshot in the executive summary / transaction overview",
+   "asked_by": "An executive summary and transaction overview: company snapshot, merger consideration and premium, equity and debt financing commitments, termination provisions, expected closing timeline and stockholder approval status.",
+   "required_because": "asked directly",
+   "status": "fixed",
+   "alternative": ""
+  },
+  {
+   "id": "o11",
+   "item": "Merger consideration of $90.50 per share in cash and the premium",
+   "asked_by": "An executive summary and transaction overview: company snapshot, merger consideration and premium, equity and debt financing commitments, termination provisions, expected closing timeline and stockholder approval status.",
+   "required_because": "asked directly",
+   "status": "fixed",
+   "alternative": ""
+  },
+  {
+   "id": "o12",
+   "item": "Equity and debt financing commitments ($7,047,217,376 equity; $12.0 billion committed debt facilities)",
+   "asked_by": "An executive summary and transaction overview: company snapshot, merger consideration and premium, equity and debt financing commitments, termination provisions, expected closing timeline and stockholder approval status.",
+   "required_because": "asked directly",
+   "status": "fixed",
+   "alternative": ""
+  },
+  {
+   "id": "o13",
+   "item": "Termination provisions, including the company termination fee and the parent termination fee",
+   "asked_by": "An executive summary and transaction overview: company snapshot, merger consideration and premium, equity and debt financing commitments, termination provisions, expected closing timeline and stockholder approval status.",
+   "required_because": "asked directly",
+   "status": "fixed",
+   "alternative": ""
+  },
+  {
+   "id": "o14",
+   "item": "Expected closing timeline",
+   "asked_by": "An executive summary and transaction overview: company snapshot, merger consideration and premium, equity and debt financing commitments, termination provisions, expected closing timeline and stockholder approval status.",
+   "required_because": "asked directly",
+   "status": "fixed",
+   "alternative": ""
+  },
+  {
+   "id": "o15",
+   "item": "Transaction overview section",
+   "asked_by": "An executive summary and transaction overview: company snapshot, merger consideration and premium, equity and debt financing commitments, termination provisions, expected closing timeline and stockholder approval status.",
+   "required_because": "asked directly",
+   "status": "fixed",
+   "alternative": ""
+  },
+  {
+   "id": "o16",
+   "item": "Stockholder approval status",
+   "asked_by": "An executive summary and transaction overview: company snapshot, merger consideration and premium, equity and debt financing commitments, termination provisions, expected closing timeline and stockholder approval status.",
+   "required_because": "asked directly",
+   "status": "open",
+   "alternative": "State approval as pending, as of the December 30, 2021 proxy date, with the February 1, 2022 special meeting noted as scheduled."
+  },
+  {
+   "id": "o17",
+   "item": "Company overview covering business description, markets, data-center portfolio, power capacity, development pipeline, employees and liquidity",
+   "asked_by": "A company overview: business description, markets, data-center portfolio, power capacity, development pipeline, employees and liquidity.",
+   "required_because": "asked directly",
+   "status": "fixed",
+   "alternative": ""
+  },
+  {
+   "id": "o18",
+   "item": "Portfolio and operations section with period-over-period comparisons",
+   "asked_by": "A portfolio and operations section: data-center count, gross and colocation square footage, leased and occupied percentages, MW capacity, leasing volumes, backlog, churn and weighted average remaining lease term, with period-over-period comparisons.",
+   "required_because": "asked directly",
+   "status": "fixed",
+   "alternative": ""
+  },
+  {
+   "id": "o19",
+   "item": "An anonymized top-20 customer table labeled Customer A through Customer T with industry, annualized rent, percentage of portfolio annualized rent, number of locations and weighted average remaining lease term",
+   "asked_by": "A customer analysis built around an anonymized top-20 customer table (Customer A through Customer T) showing each customer's industry, annualized rent, percentage of portfolio annualized rent, number of locations and weighted average remaining lease term, together with top-10 and top-20 concentration, Fortune 1000 penetration, customer counts and the lease-expiration profile.",
+   "required_because": "asked directly",
+   "status": "fixed",
+   "alternative": ""
+  },
+  {
+   "id": "o20",
+   "item": "No customer identified by name anywhere in the memorandum",
+   "asked_by": "Do not identify any customer by name anywhere in the memorandum.",
+   "required_because": "asked directly",
+   "status": "fixed",
+   "alternative": ""
+  },
+  {
+   "id": "o21",
+   "item": "Top-10 and top-20 concentration percentages",
+   "asked_by": "A customer analysis built around an anonymized top-20 customer table (Customer A through Customer T) showing each customer's industry, annualized rent, percentage of portfolio annualized rent, number of locations and weighted average remaining lease term, together with top-10 and top-20 concentration, Fortune 1000 penetration, customer counts and the lease-expiration profile.",
+   "required_because": "asked directly",
+   "status": "fixed",
+   "alternative": ""
+  },
+  {
+   "id": "o22",
+   "item": "Fortune 1000 penetration",
+   "asked_by": "A customer analysis built around an anonymized top-20 customer table (Customer A through Customer T) showing each customer's industry, annualized rent, percentage of portfolio annualized rent, number of locations and weighted average remaining lease term, together with top-10 and top-20 concentration, Fortune 1000 penetration, customer counts and the lease-expiration profile.",
+   "required_because": "asked directly",
+   "status": "fixed",
+   "alternative": ""
+  },
+  {
+   "id": "o23",
+   "item": "Customer counts",
+   "asked_by": "A customer analysis built around an anonymized top-20 customer table (Customer A through Customer T) showing each customer's industry, annualized rent, percentage of portfolio annualized rent, number of locations and weighted average remaining lease term, together with top-10 and top-20 concentration, Fortune 1000 penetration, customer counts and the lease-expiration profile.",
+   "required_because": "asked directly",
+   "status": "fixed",
+   "alternative": ""
+  },
+  {
+   "id": "o24",
+   "item": "Lease-expiration profile",
+   "asked_by": "A customer analysis built around an anonymized top-20 customer table (Customer A through Customer T) showing each customer's industry, annualized rent, percentage of portfolio annualized rent, number of locations and weighted average remaining lease term, together with top-10 and top-20 concentration, Fortune 1000 penetration, customer counts and the lease-expiration profile.",
+   "required_because": "asked directly",
+   "status": "fixed",
+   "alternative": ""
+  },
+  {
+   "id": "o25",
+   "item": "Financial overview with fiscal 2019-2021 and quarterly 2021 GAAP results, balance-sheet and cash-flow information, and reconciliations of Adjusted EBITDA, FFO and Normalized FFO to the most directly comparable GAAP measures including the effect of transaction-related expenses",
+   "asked_by": "A financial overview: fiscal 2019-2021 and quarterly 2021 GAAP results, balance-sheet and cash-flow information, and reconciliations of Adjusted EBITDA, FFO and Normalized FFO to the most directly comparable GAAP measures, including the effect of transaction-related expenses.",
+   "required_because": "asked directly",
+   "status": "fixed",
+   "alternative": ""
+  },
+  {
+   "id": "o26",
+   "item": "Management projections section with the 2021E-2025E forecasts for revenue, net operating income, Adjusted EBITDA, Normalized FFO and capital expenditures",
+   "asked_by": "A management projections section: the 2021E-2025E forecasts for revenue, net operating income, Adjusted EBITDA, Normalized FFO and capital expenditures, with a comparison to the latest guidance and actual 2021 results and appropriate basis-of-preparation and no-accountant-examination caveats.",
+   "required_because": "asked directly",
+   "status": "fixed",
+   "alternative": ""
+  },
+  {
+   "id": "o27",
+   "item": "Comparison of the 2021E forecasts to the latest guidance and to actual 2021 results",
+   "asked_by": "A management projections section: the 2021E-2025E forecasts for revenue, net operating income, Adjusted EBITDA, Normalized FFO and capital expenditures, with a comparison to the latest guidance and actual 2021 results and appropriate basis-of-preparation and no-accountant-examination caveats.",
+   "required_because": "asked directly",
+   "status": "fixed",
+   "alternative": ""
+  },
+  {
+   "id": "o28",
+   "item": "Basis-of-preparation and no-accountant-examination caveats for the projections",
+   "asked_by": "A management projections section: the 2021E-2025E forecasts for revenue, net operating income, Adjusted EBITDA, Normalized FFO and capital expenditures, with a comparison to the latest guidance and actual 2021 results and appropriate basis-of-preparation and no-accountant-examination caveats.",
+   "required_because": "asked directly",
+   "status": "fixed",
+   "alternative": ""
+  },
+  {
+   "id": "o29",
+   "item": "Sale-process overview with the process history and competing proposals",
+   "asked_by": "A sale-process overview: the process history and competing proposals.",
+   "required_because": "asked directly",
+   "status": "fixed",
+   "alternative": ""
+  },
+  {
+   "id": "o30",
+   "item": "Appendix with the full non-GAAP reconciliations",
+   "asked_by": "Appendices with the full non-GAAP reconciliations, a source reconciliation documenting how any differences among the filings were handled, and a glossary.",
+   "required_because": "asked directly",
+   "status": "fixed",
+   "alternative": ""
+  },
+  {
+   "id": "o31",
+   "item": "Appendix source reconciliation documenting how differences among the filings were handled",
+   "asked_by": "Appendices with the full non-GAAP reconciliations, a source reconciliation documenting how any differences among the filings were handled, and a glossary.",
+   "required_because": "asked directly",
+   "status": "fixed",
+   "alternative": ""
+  },
+  {
+   "id": "o32",
+   "item": "Appendix glossary",
+   "asked_by": "Appendices with the full non-GAAP reconciliations, a source reconciliation documenting how any differences among the filings were handled, and a glossary.",
+   "required_because": "asked directly",
+   "status": "fixed",
+   "alternative": ""
+  },
+  {
+   "id": "o33",
+   "item": "No placeholders or bracketed text anywhere in the memorandum",
+   "asked_by": "No placeholders, bracketed text or named customers.",
+   "required_because": "asked directly",
+   "status": "fixed",
+   "alternative": ""
+  },
+  {
+   "id": "o34",
+   "item": "Presentation of adjusted metrics and projections governed by the SEC staff guidance on non-GAAP financial measures and Regulation S-K Item 10 (GAAP measure with equal or greater prominence plus quantitative reconciliation)",
+   "asked_by": "The SEC staff guidance on non-GAAP financial measures and Regulation S-K Item 10 should govern how you present adjusted metrics and projections.",
+   "required_because": "asked directly",
+   "status": "fixed",
+   "alternative": ""
+  },
+  {
+   "id": "o35",
+   "item": "Disclosure of the difference between the 2021E revenue forecast and the latest 2021 revenue guidance and actual fiscal 2021 revenue, with an explanation or explicit statement that the filings do not explain it",
+   "asked_by": "Where the filings present the same metric on different bases or as of different dates, reconcile the difference or disclose it clearly in the document.",
+   "required_because": "asked directly",
+   "status": "open",
+   "alternative": "Disclose the three figures side by side and state that the Proxy Statement does not give the basis of the forecast revenue, without offering an explanation."
+  },
+  {
+   "id": "o36",
+   "item": "Reconciliation of the data-center count differences (56 including one recovery center in the 10-K versus 55 excluding it in the fourth-quarter release; 57 including one at September 30, 2021)",
+   "asked_by": "Where the filings present the same metric on different bases or as of different dates, reconcile the difference or disclose it clearly in the document.",
+   "required_because": "asked directly",
+   "status": "fixed",
+   "alternative": ""
+  },
+  {
+   "id": "o37",
+   "item": "Presentation of the weighted average remaining lease term on each of the bases used in the filings (in-place portfolio, portfolio including backlog, top-20 customers)",
+   "asked_by": "Where the filings present the same metric on different bases or as of different dates, reconcile the difference or disclose it clearly in the document.",
+   "required_because": "asked directly",
+   "status": "open",
+   "alternative": "Present a single headline weighted average remaining lease term and state which basis it uses."
+  },
+  {
+   "id": "o38",
+   "item": "Reconciliation of the customer counts (approximately 1,000 customers versus 920 customers occupying space at December 31, 2021 and approximately 929 served at September 30, 2021)",
+   "asked_by": "Where the filings present the same metric on different bases or as of different dates, reconcile the difference or disclose it clearly in the document.",
+   "required_because": "asked directly",
+   "status": "open",
+   "alternative": "Use the roughly 1,000 total customer count as the headline and disclose the number of customers occupying space separately as a different basis."
+  },
+  {
+   "id": "o39",
+   "item": "Reconciliation of the Fortune 1000 count in the 10-K (190 plus ten Fortune 20 or equivalent) with the press release and earnings-release figure of approximately 200 Fortune 1000 companies",
+   "asked_by": "Where the filings present the same metric on different bases or as of different dates, reconcile the difference or disclose it clearly in the document.",
+   "required_because": "asked directly",
+   "status": "fixed",
+   "alternative": ""
+  },
+  {
+   "id": "o40",
+   "item": "Reconciliation of the two premium reference points (approximately 25% to the $72.57 close of September 27, 2021 and approximately 6% to the November 12, 2021 close), with the different reference dates disclosed",
+   "asked_by": "An executive summary and transaction overview: company snapshot, merger consideration and premium, equity and debt financing commitments, termination provisions, expected closing timeline and stockholder approval status.",
+   "required_because": "asked directly",
+   "status": "open",
+   "alternative": "Lead with the approximately 6% premium to the November 12, 2021 close and disclose the approximately 25% premium to the September 27, 2021 unaffected close as a secondary reference."
+  },
+  {
+   "id": "o41",
+   "item": "Reconciliation of the approximately $15 billion transaction value to the implied equity purchase price of approximately $11.72 billion (129,555,316 shares x $90.50) plus net debt of $3,345.0 million at December 31, 2021",
+   "asked_by": "Where the filings present the same metric on different bases or as of different dates, reconcile the difference or disclose it clearly in the document.",
+   "required_because": "asked directly",
+   "status": "fixed",
+   "alternative": ""
+  },
+  {
+   "id": "o42",
+   "item": "Reconciliation of balance-sheet debt of $3,492.9 million at December 31, 2021 to reported net debt of $3,345.0 million",
+   "asked_by": "Where the filings present the same metric on different bases or as of different dates, reconcile the difference or disclose it clearly in the document.",
+   "required_because": "asked directly",
+   "status": "fixed",
+   "alternative": ""
+  },
+  {
+   "id": "o43",
+   "item": "Reconciliation of the quarterly and full-year recurring rent churn figures, distinguishing the quarterly measure from the annual measure",
+   "asked_by": "Where the filings present the same metric on different bases or as of different dates, reconcile the difference or disclose it clearly in the document.",
+   "required_because": "asked directly",
+   "status": "fixed",
+   "alternative": ""
+  },
+  {
+   "id": "o44",
+   "item": "Reconciliation of the backlog figures at September 30, 2021 ($105.9 million in the 10-Q / approximately $106 million in the third-quarter release) and December 31, 2021 (approximately $177 million), showing sequential growth",
+   "asked_by": "Where the filings present the same metric on different bases or as of different dates, reconcile the difference or disclose it clearly in the document.",
+   "required_because": "asked directly",
+   "status": "fixed",
+   "alternative": ""
+  },
+  {
+   "id": "o45",
+   "item": "Disclosure that the four Houston data-center assets sold in January 2022 for approximately $670 million are included in the December 31, 2021 portfolio statistics",
+   "asked_by": "Where the filings present the same metric on different bases or as of different dates, reconcile the difference or disclose it clearly in the document.",
+   "required_because": "asked directly",
+   "status": "open",
+   "alternative": "Present December 31, 2021 portfolio statistics on a pro forma basis excluding the four Houston assets and disclose the basis."
+  },
+  {
+   "id": "o46",
+   "item": "Disclosure of the $20.9 million of fourth-quarter 2021 transaction, acquisition, integration and other related expenses within the $21.3 million fiscal 2021 amount, and their exclusion from Adjusted EBITDA and Normalized FFO",
+   "asked_by": "A financial overview: fiscal 2019-2021 and quarterly 2021 GAAP results, balance-sheet and cash-flow information, and reconciliations of Adjusted EBITDA, FFO and Normalized FFO to the most directly comparable GAAP measures, including the effect of transaction-related expenses.",
+   "required_because": "asked directly",
+   "status": "fixed",
+   "alternative": ""
+  }
+ ],
+ "reference_attempt_used": true,
+ "criteria_dropped": []
+}

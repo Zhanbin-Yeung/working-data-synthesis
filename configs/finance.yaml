@@ -1,0 +1,125 @@
+# Settings for the finance slice. For another domain, copy this file and change it; the code stays as it is.
+# Why each choice was made, and what was tried before it, is in docs/design.md.
+
+# O*NET 31.0 "Task Statements": the occupations' codes and titles. Stage 1 also reads the DWAs of each occupation
+# from data/raw/onet/tasks_to_dwas.csv (README, "Data").
+onet:
+  file: data/raw/onet/task_statements_31_0.csv
+
+# The skill documents (SKILL.md) stage 1 derives seeds from. Only repositories whose licence allows reuse; `ref`
+# pins a commit, `path` takes only the skills under that folder.
+skills:
+  - {repo: anthropics/financial-services, ref: 3e32c2287dcb637c184c01cc0ad82d6af7e9bb0f, path: ""}          # Apache-2.0
+  - {repo: anthropics/knowledge-work-plugins, ref: 877a617b435ee2edfb002d9a3703c0a1a03aa1ba, path: finance/}  # Apache-2.0
+  - {repo: joellewis/finance_skills, ref: 5c498eacf7057e31238c4c5a8012a1afe9ec7c8a, path: ""}               # MIT
+  - {repo: himself65/finance-skills, ref: a0850786e72aa23b92862f9f1635b0de506fe206, path: ""}               # MIT
+
+# The occupations of the domain, as prefixes of O*NET-SOC codes: every occupation under a prefix is included.
+occupation_groups:
+  - "11-3031"      # Financial Managers, with Treasurers and Controllers and Investment Fund Managers
+  - "13-20"        # Financial Specialists: accountants, analysts, advisors, examiners, loan officers, tax ...
+  - "13-1041.00"   # Compliance Officers
+  - "11-9199.02"   # Compliance Managers
+
+# Skills whose seeds a batch leaves out: they describe a data tool or an agent tool (reading a social feed, pulling
+# live quotes, writing a skill, generating a file), not a piece of professional work.
+skip_skills: [discord-reader, twitter-reader, telegram-reader, linkedin-reader, opencli-reader, yc-reader,
+              hormuz-strait, hyperliquid-reader, tradingview-mcp, tradingview-reader, fintel-data,
+              finance-sentiment, generative-ui, skill-creator, ppt-template-creator, xlsx-author, pptx-author]
+
+# ---------- single model calls ----------
+# The backend goes by the model's name (llm.py): deepseek* to DeepSeek, gemini* to Google, gpt-* to the
+# OpenAI-format endpoint in OPENAI_BASE_URL, claude* to Anthropic. Keys are read from .env.
+llm:                         # seeds, situations and the task statement
+  model: deepseek-flash
+  effort: max                # DeepSeek: low / high / max
+  workers: 64                # calls in parallel
+  budget_usd: 10             # the most one command may spend on these calls, at the prices below
+
+rubric:                      # the statement fix and the rubric
+  model: deepseek-flash
+  effort: max
+
+# Google limits input tokens per minute per project. Keys of different projects are used side by side: each Gemini
+# agent run takes the least busy key, at most runs_per_key at once on one key (one search agent alone can use most of
+# a minute's limit); single calls to Gemini take the keys in turn.
+gemini:
+  keys: [GEMINI_API_KEY]      # names in .env; list keys of several Google projects to run more Gemini agents at once
+  runs_per_key: 2
+
+# USD per million tokens. A model that is not listed is priced as llm.model.
+prices_per_mtok:
+  deepseek-flash: {input: 0.3, output: 1.2, cache_write: 0.3, cache_read: 0.006}      # peak hours; half off-peak
+  gemini-4-hydrogen: {input: 1.5, output: 7.5, cache_write: 0, cache_read: 0.075}     # Google Search is billed apart
+  gpt-6.2-sol: {input: 0, output: 0, cache_write: 0, cache_read: 0}                   # price unknown: counted as 0
+  claude-sonnet-5-5: {input: 2, output: 10, cache_write: 2.5, cache_read: 0.2}
+
+# ---------- the agents ----------
+# Every block has the same shape (agents.py): `agent` is the harness (codex, claude-code or gemini-cli), then the
+# model, its effort and the time one run may take. codex needs base_url, api_key_name and context_window;
+# claude-code needs base_url and api_key_name for a model that is not Claude; gemini-cli needs neither.
+# The model that works the task (teacher) is of another family than the ones that write it and judge it, and the
+# rubric is written by another family than the reference attempt it reads (docs/design.md, section 7).
+
+search_agent:                # stage 2: finds a real case and downloads its files
+  agent: claude-code
+  model: deepseek-flash
+  effort: high
+  timeout_sec: 2400
+  base_url: https://api.deepseek.com/anthropic
+  api_key_name: DEEPSEEK_API_KEY
+  context_window: 1000000
+  auto_compact_window: 786432
+  allowed_hosts: ["*.gov", "*.stlouisfed.org", "*.us"]   # the only sites a file may be downloaded from
+  web_search: false          # no search engine: the sites' own search and catalog APIs (claude-code has none wired)
+
+evidence_agent:              # stage 3: reads the workspace files with tools and records the facts in them
+  agent: claude-code
+  model: deepseek-flash
+  effort: high
+  timeout_sec: 3600         # a workspace with a whole annual report took more than 40 minutes
+  base_url: https://api.deepseek.com/anthropic     # DeepSeek's Anthropic-format endpoint
+  api_key_name: DEEPSEEK_API_KEY
+  context_window: 1000000
+  auto_compact_window: 786432                      # the value DeepSeek's guide for Claude Code gives
+
+reference_attempt:           # stage 3: works the task once before the rubric is written; not the statement's writer
+  agent: claude-code
+  model: claude-sonnet-5-5   # ANTHROPIC_API_KEY; Claude Code reports its own cost
+  effort: high
+  timeout_sec: 3600
+  max_budget_usd: 10         # the most one run may spend
+
+teacher:                     # stage 4: its trajectory is the product
+  agent: codex
+  model: gpt-6.2-sol
+  effort: high
+  timeout_sec: 3600          # Codex has no limit on turns; time is the limit
+  # An OpenAI proxy that listens only on this machine's 127.0.0.1:8080; this is the address `datasyn forward`
+  # serves it at for the containers, so the forwarding has to be running.
+  base_url: http://172.17.0.1:18080/v1
+  api_key_name: OPENAI_API_KEY
+  context_window: 1000000    # what Codex is told; it compacts the history near nine tenths of it
+  network: model endpoint only     # or `public`: no restriction
+
+teacher_fallback:            # stage 4, when the teacher fails twice or its endpoint says the account has no balance left
+  agent: claude-code
+  model: claude-sonnet-5-5   # ANTHROPIC_API_KEY; Claude Code reports its own cost
+  effort: high               # the teacher's level
+  timeout_sec: 3600
+  network: model endpoint only
+
+judges:                      # stage 5: each scores every run; met if any finds it met, wrong if any finds it wrong
+  - agent: gemini-cli
+    model: gemini-4-hydrogen   # caught errors that Sonnet missed on the same deliverables (docs/design.md, section 6)
+    effort: high
+    timeout_sec: 2400
+  - agent: claude-code
+    model: deepseek-flash
+    effort: high
+    timeout_sec: 2400
+    base_url: https://api.deepseek.com/anthropic
+    api_key_name: DEEPSEEK_API_KEY
+    context_window: 1000000
+    auto_compact_window: 786432
+    text_renderings: true    # also give this judge the workspace files as text: this endpoint takes no PDF

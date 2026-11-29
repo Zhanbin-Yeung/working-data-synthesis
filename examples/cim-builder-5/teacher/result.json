@@ -1,0 +1,24 @@
+{
+ "task": "cim-builder-5",
+ "run": "initial",
+ "model": "gpt-6.2-sol",
+ "effort": "high",
+ "scaffold": "codex 0.169.0 via harbor",
+ "turns": 40,
+ "tool_calls": 47,
+ "tool_errors": 4,
+ "finished": true,
+ "error": null,
+ "seconds": 711,
+ "usage": {
+  "input_tokens": 382220,
+  "output_tokens": 27117,
+  "cache_read_tokens": 4463104
+ },
+ "cost_usd": 0.0,
+ "deliverables": [
+  "CyrusOne_Confidential_Information_Memorandum.docx"
+ ],
+ "summary": "[Download the final CyrusOne Confidential Information Memorandum](/workspace/output/CyrusOne_Confidential_Information_Memorandum.docx)\n\nThe 19-page Word document reflects the February 2022 pre-closing record. It includes the anonymized top-20 customer table, management forecasts alongside guidance and actuals, and the historical non-GAAP reconciliations.\n\nThe memorandum labels FY2019 Adjusted EBITDA as a reconstruction and presents first-half 2021 cash flows in aggregate, consistent with the available source data.",
+ "prompt_sha256": "d75b27ad28d86e77008d02634b22fe603ca9bdac5c36d8f0cb34ef1f622006d9"
+}

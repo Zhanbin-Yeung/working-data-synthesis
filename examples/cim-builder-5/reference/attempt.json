@@ -1,0 +1,17 @@
+{
+ "model": "claude-sonnet-5-5",
+ "files": [
+  "CyrusOne_Confidential_Information_Memorandum.docx",
+  "blocked.json",
+  "handover_note.md"
+ ],
+ "finished": true,
+ "error": null,
+ "usage": {
+  "n_input_tokens": 33694728,
+  "n_cache_tokens": 33080037,
+  "n_output_tokens": 227349
+ },
+ "blocked_entries": 0,
+ "blocked_problem": ""
+}
