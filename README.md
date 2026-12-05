@@ -8,6 +8,7 @@
 16 种工作方式，如定量建模、对账与例外处理；Q 是论文按 rubric 加权算出的分数。哪些地方和论文不同、为什么，见 [docs/design.md](docs/design.md)。
 
 - 一道录取题从头到尾的全部产出：[examples/pre-trade-compliance-1](examples/pre-trade-compliance-1/README.md)
+- 全部 41 道题的轨迹和交付物（录取 33 道）：[dataset/](dataset/README.md)
 - 全部结果的数据表，以及从表重新计算的脚本：[results/](results/README.md)
 
 ## 结果
@@ -125,6 +126,7 @@ datasyn forward --config configs/finance.yaml           # 模型接口只在本�
 datasyn batch --n 8 --config configs/finance.yaml       # 按覆盖面挑 8 条 seed 跑完第 2 到第 5 阶段；没跑完的先续跑
 datasyn summary                                         # 漏斗、覆盖面、质量信号、花费，写到 SUMMARY.md
 datasyn show <task_id>                                  # 一道题的全部产出汇成 TASK.md
+datasyn export                                          # 全部打过分的题的轨迹和交付物，写到 dataset/
 ```
 
 每个阶段也能单独跑（`workspace`、`spec`、`teach`、`admit`、`task`），`datasyn -h` 列出全部命令。一道题从头到尾会启动 6 次 agent。
@@ -169,6 +171,7 @@ src/datasyn/
   harbor_agents/         Gemini CLI 的接入和下载工具
 docker/sandbox/          沙箱镜像
 examples/                一道录取题的全部产出
+dataset/                 全部 41 道题的轨迹和交付物（datasyn export 生成）
 results/                 全部结果的数据表、盲审，以及重新计算的脚本
 tests/                   程序逻辑的单元测试（pytest）
 docs/design.md           设计说明
@@ -182,7 +185,6 @@ docs/design.md           设计说明
   Google 搜索建，5 道由现在的设置建。
 - **交付类型偏窄。** 题面提示词允许 6 种文件类型（xlsx、docx、pdf、pptx、csv、md），实际只出现了 xlsx、docx、pptx。
 - **花费不全。** teacher 用的模型价格未知，没有计入。
-- **还没有导出步骤。** 录取的轨迹留在各题的文件夹里，还没有汇成一份数据集。
 
 ## 来源和许可
 

@@ -9,6 +9,7 @@ run_batch     picks the next seeds by coverage (seed.select, the paper's rule) a
 summarize     reads every task folder and writes SUMMARY.md and summary.csv: the construction funnel (as in the
               paper's Table 4b), coverage of occupations and execution patterns, signals of task quality, tool
               calls and cost. Like TASK.md it is a document for people and is written in Chinese.
+export        writes every judged task as a dataset: its trajectory with the task it worked, and its deliverables.
 
 How far a task got is read from its files, there is no separate state:
     workspace.json says "dropped"        -> dropped at stage 2
@@ -19,7 +20,9 @@ How far a task got is read from its files, there is no separate state:
 from __future__ import annotations
 
 import csv
+import gzip
 import json
+import shutil
 import traceback
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
@@ -225,3 +228,47 @@ def summarize() -> Path:
     path = HOME / "SUMMARY.md"
     path.write_text("\n".join(out) + "\n")
     return path
+
+
+def export(out: Path, tasks: Path = TASKS, max_file_mb: float = 50) -> dict:
+    """Write every judged task, admitted or not, as a dataset in out/: trajectories.jsonl.gz, one row per task (its
+    seed, the task statement with the files and deliverables it names, the rubric, the teacher's messages, the
+    checklist with each line's verdict and the admission decision; field names as in the released GraphForge data
+    where it has them), and deliverables/<task>/, the files the teacher handed in. A file larger than max_file_mb is
+    left out and named in the row. Returns counts."""
+    shutil.rmtree(out / "deliverables", ignore_errors=True)
+    rows = []
+    for task_dir in sorted(d for d in tasks.glob("*") if (d / "admission.json").exists()):
+        def load(name: str):
+            return json.loads((task_dir / name).read_text())
+        adm, spec, seed_, manifest = load("admission.json"), load("specification.json"), load("seed.json"), load("workspace.json")
+        run = task_dir / "runs" / adm["run"]
+        result = json.loads((run / "result.json").read_text())
+        handed_in, left_out = [], []
+        for f in sorted((run / "output").glob("*")):
+            if not f.is_file():                      # the renderings admission made (_recalculated/, _pdf/)
+                continue
+            if f.stat().st_size > max_file_mb * 1e6:
+                left_out.append(f.name)
+                continue
+            (out / "deliverables" / task_dir.name).mkdir(parents=True, exist_ok=True)
+            shutil.copy2(f, out / "deliverables" / task_dir.name / f.name)
+            handed_in.append(f.name)
+        rows.append({
+            "task_id": task_dir.name, "admitted": adm["admitted"], "reason": adm["reason"],
+            "occupation": seed_["occupation"]["title"], "dwa": seed_["dwa"]["name"],
+            "execution_pattern": seed_["execution_pattern"], "case": manifest.get("case", ""),
+            "prompt": spec["prompt"], "reference_files_spec": spec["reference_files_spec"],
+            "deliverable_files_spec": spec["deliverable_files_spec"], "rubric_json": spec["rubric_json"],
+            "teacher": {k: result.get(k) for k in ("model", "scaffold", "turns", "tool_calls", "seconds", "finished")},
+            "messages": json.loads((run / "trajectory.json").read_text())["messages"],
+            "deliverables": handed_in, "deliverables_left_out": left_out,
+            "checklist": [{"criterion_id": r["criterion_id"], "line": r.get("line", ""), "met": r["met"] >= 1}
+                          for r in adm["criteria"] if r["criterion_id"].startswith("s")],
+            "wrong": adm.get("wrong", []),
+        })
+    out.mkdir(parents=True, exist_ok=True)
+    with open(out / "trajectories.jsonl.gz", "wb") as raw, gzip.GzipFile(fileobj=raw, mode="wb", mtime=0) as gz:
+        gz.write("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows).encode("utf-8"))
+    return {"tasks": len(rows), "admitted": sum(r["admitted"] for r in rows),
+            "left_out": [f"{r['task_id']}/{n}" for r in rows for n in r["deliverables_left_out"]]}

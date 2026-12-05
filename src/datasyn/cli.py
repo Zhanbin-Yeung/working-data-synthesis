@@ -67,6 +67,10 @@ def main(argv: list[str] | None = None) -> None:
     c = command("show", "write one task's TASK.md, a readable account of everything the stages produced",
                 cmd_show, config=False)
     c.add_argument("task_id")
+    c = command("export", "write every judged task's trajectory, with the task it worked, to trajectories.jsonl.gz, and "
+                "its deliverables to deliverables/<task>/", cmd_export, config=False)
+    c.add_argument("--out", type=Path, default=Path("dataset"), help="folder to write (default: dataset)")
+    c.add_argument("--max-file-mb", type=float, default=50, help="leave out a deliverable larger than this (default: 50)")
     command("forward", "pass on to the sandbox containers the model endpoints of the settings that listen only on "
             "this machine; keep it running while agents run", cmd_forward)
 
@@ -186,6 +190,13 @@ def cmd_summary(a) -> None:
 def cmd_show(a) -> None:
     from . import report
     print(report.write(TASKS / a.task_id))
+
+
+def cmd_export(a) -> None:
+    from . import batch
+    r = batch.export(a.out, max_file_mb=a.max_file_mb)
+    print(f"{r['tasks']} tasks ({r['admitted']} admitted) written to {a.out}"
+          + (f"; left out for size: {', '.join(r['left_out'])}" if r["left_out"] else ""))
 
 
 def cmd_forward(a) -> None:

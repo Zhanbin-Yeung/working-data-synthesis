@@ -6,7 +6,8 @@
 python results/analysis.py
 ```
 
-各题的原始产出（工作区文件、轨迹、judge 的运行）没有放进仓库，一道题的完整产出见 [examples/](../examples/pre-trade-compliance-1/README.md)。
+全部 41 道题的轨迹和交付物在 [dataset/](../dataset/README.md)，一道题各阶段的完整产出见 [examples/](../examples/pre-trade-compliance-1/README.md)。
+工作区的原始文件和 judge 的运行记录没有放进仓库。
 
 ## 产出
 
