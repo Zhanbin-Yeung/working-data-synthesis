@@ -1,0 +1,199 @@
+{
+ "seed_id": "pre-trade-compliance-1",
+ "status": "ok",
+ "case": "Pennsylvania Public School Employees' Retirement System (PSERS) — design of a prioritized pre-trade investment compliance rule engine for its $89 billion defined-benefit fund.",
+ "files": [
+  {
+   "filename": "psers_investment_policy_statement_2025-10.pdf",
+   "workspace_path": "psers_investment_policy_statement_2025-10.pdf",
+   "type": "pdf",
+   "source": "real_public_file",
+   "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/psers/documents/transparency/investment/guide/ips%20adopted%20final.pdf",
+   "bytes": 446501,
+   "sha256": "113d25748e0813cd222d376b3600140188dd57ee9b78562f41092c8f78f3aeba",
+   "what": "PSERS Investment Policy Statement, adopted by the Board of Trustees on October 23, 2025 (32 pp.)",
+   "why": "Board-level rule source: asset-class targets and +/- ranges (e.g., Public Equity 32% +/-5%, Private Equity 12% +/-4%, net leverage 10% to -10%), the rebalancing duty to return inside ranges, and the roles of the CIO, Chief Compliance Officer and Risk Management & Compliance."
+  },
+  {
+   "filename": "psers_public_markets_asset_class_policy_2024-05.pdf",
+   "workspace_path": "psers_public_markets_asset_class_policy_2024-05.pdf",
+   "type": "pdf",
+   "source": "real_public_file",
+   "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/psers/documents/transparency/investment/guide/public%20markets%20assets%20class%20board%20policy%20adopted%20final.pdf",
+   "bytes": 481907,
+   "sha256": "0d7a240b34d9787723b77cf8d0eed46d50f8f194b8c30f5acd19dd521518733c",
+   "what": "Public Markets Asset Class Policy, May 2024 (9 pp.)",
+   "why": "Sets single active external-manager allocation limits by asset class (1.5%-3.0% of Fund NAV), a $1.0 billion / 30% cap on Enhanced Cash, tracking-error expectations, and delegates single-security, sector/industry and country limits to manager guidelines; also states that Cash is managed consistent with SEC Rule 2a-7."
+  },
+  {
+   "filename": "psers_private_markets_asset_class_policy_2024-03.pdf",
+   "workspace_path": "psers_private_markets_asset_class_policy_2024-03.pdf",
+   "type": "pdf",
+   "source": "real_public_file",
+   "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/psers/documents/transparency/investment/guide/private%20markets%20asset%20class%20board%20policy%20adopted%20final.pdf",
+   "bytes": 382892,
+   "sha256": "afcedf86cb7628f0adb8f555b36bed2b5321a5e1341dbd2dd4d385d44565043a",
+   "what": "Private Markets Asset Class Policy, March 2024 (11 pp.)",
+   "why": "Gives explicit pre-trade commitment rules: a commingled-vehicle commitment limited to the lesser of 30% of vehicle size or 1.5% of Fund NAV, and total exposure to one external manager capped at 3.5% of Fund NAV, tested 'at the time of investment recommendation'; breaches escalate to the Head of Risk and Compliance."
+  },
+  {
+   "filename": "psers_derivatives_and_leverage_policy_2025-10.pdf",
+   "workspace_path": "psers_derivatives_and_leverage_policy_2025-10.pdf",
+   "type": "pdf",
+   "source": "real_public_file",
+   "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/psers/documents/transparency/investment/guide/derivatives%20and%20leverage%20policy%20final.pdf",
+   "bytes": 324396,
+   "sha256": "c4afa91a11b9ed32bc73111b3aec418031b4b19a5015f8871cacf80d677c918b",
+   "what": "Derivatives and Leverage Policy, October 2025 (9 pp.)",
+   "why": "Defines permitted explicit and strategy leverage, links net leverage to the IPS range, bars uncleared internal trading before Board approval, requires derivative counterparties rated at least BBB-/Baa3, and sets collateral, re-hypothecation and Qualified Independent Representative controls — all hard-block inputs."
+  },
+  {
+   "filename": "psers_liquidity_policy_2024-05.pdf",
+   "workspace_path": "psers_liquidity_policy_2024-05.pdf",
+   "type": "pdf",
+   "source": "real_public_file",
+   "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/psers/documents/transparency/investment/guide/liquidity%20policy%20adopted%20final.pdf",
+   "bytes": 363404,
+   "sha256": "6eb9a79d7b4036462f3e247106c7cea6e56d46a15414b8140cb385d09e7f6e38",
+   "what": "Liquidity Policy, May 2024 (6 pp.)",
+   "why": "Liquidity-risk framework, sources and uses of cash, daily liquidity reporting, monthly Asset Allocation Committee review and stress testing, and the Investment Committee Dashboard reporting concept — the basis for soft liquidity rules and their diagnostics."
+  },
+  {
+   "filename": "psers_securities_lending_policy_2024-05.pdf",
+   "workspace_path": "psers_securities_lending_policy_2024-05.pdf",
+   "type": "pdf",
+   "source": "real_public_file",
+   "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/psers/documents/transparency/investment/guide/securities%20lending%20policy%20adopted%20final.pdf",
+   "bytes": 264330,
+   "sha256": "47cd8a5a6e516206563d675626a653c8df60e8c5ef1014ee91b95c23e1d1b4ce",
+   "what": "Securities Lending Policy, May 2024 (4 pp.)",
+   "why": "Governs program size (approved by the CIO on the Allocation Implementation Committee's recommendation), eligible lendable assets, cash-collateral reinvestment and annual exception reporting — account-level limits for the lending pool."
+  },
+  {
+   "filename": "psers_compliance_charter.pdf",
+   "workspace_path": "psers_compliance_charter.pdf",
+   "type": "pdf",
+   "source": "real_public_file",
+   "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/psers/documents/board3/governance-manual/psers%20compliance%20charter.pdf",
+   "bytes": 255772,
+   "sha256": "5485ba325a33fd543c1789a614f47002439752101a0425408c68739ea2c621b0",
+   "what": "PSERS Compliance Charter (7 pp.)",
+   "why": "Establishes the CCO-led enterprise compliance program, compliance risk assessment, policy testing, attestations and reporting to the Audit, Compliance and Risk Committee — the organizational owner of the rule engine and its diagnostic workflow."
+  },
+  {
+   "filename": "pa_24_pacs_8521_management_of_fund.pdf",
+   "workspace_path": "pa_24_pacs_8521_management_of_fund.pdf",
+   "type": "pdf",
+   "source": "real_public_file",
+   "url": "https://www.palegis.us/statutes/consolidated/view-statute&txtType=PDF&ttl=24&div=00.&chpt=085.&sctn=021.&subsctn=000.",
+   "bytes": 147622,
+   "sha256": "65fa1610ec72a7b393a6e24a369d28ea499fe345884055b658329bc82f949486",
+   "what": "24 Pa.C.S. § 8521, Management of fund and accounts (3 pp.)",
+   "why": "Governing statute: the board's exclusive control and full investment power, the statutory prudence standard, the State Treasurer as custodian, the 10%-of-fund / 25%-of-bank-capital deposit limits, and authority for private placements and alternatives."
+  },
+  {
+   "filename": "pa_24_pacs_8527_northern_ireland_investments.pdf",
+   "workspace_path": "pa_24_pacs_8527_northern_ireland_investments.pdf",
+   "type": "pdf",
+   "source": "real_public_file",
+   "url": "https://www.palegis.us/statutes/consolidated/view-statute&txtType=PDF&ttl=24&div=00.&chpt=085.&sctn=027.&subsctn=000.",
+   "bytes": 126165,
+   "sha256": "3a8f23e0e1b223e7e596ea034836066f16c3c08b16c8f1eac2f59d21f6cfd74c",
+   "what": "24 Pa.C.S. § 8527, Northern Ireland-related investments (1 p.)",
+   "why": "Statutory divestment/restriction regime with an annual board review and re-investment conditions — a legal restricted-list and hard-block rule that the engine must encode."
+  },
+  {
+   "filename": "psers_form13f_2026-06-30.pdf",
+   "workspace_path": "psers_form13f_2026-06-30.pdf",
+   "type": "pdf",
+   "source": "real_public_file",
+   "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/psers/documents/transparency/investment/13f%20filing%20-%2006.30.2026.pdf",
+   "bytes": 491116,
+   "sha256": "3f74d716d29a43f934a8d6a0fc506ba85a4e285f55654840ff43245a560b3502",
+   "what": "PSERS Form 13F for the quarter ended June 30, 2026 (18 pp.; 1,759 entries; $20,588,888,050 total value)",
+   "why": "Current security-level positions with issuer name, class, CUSIP, value, share count and voting authority — the primary holdings file for issuer/concentration testing and diagnostic examples."
+  },
+  {
+   "filename": "psers_year_end_asset_listing_2025-06-30.pdf",
+   "workspace_path": "psers_year_end_asset_listing_2025-06-30.pdf",
+   "type": "pdf",
+   "source": "real_public_file",
+   "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/psers/documents/transparency/financial-reports/year-end-listing/fy%202025%20-%20final%20asset%20listing.pdf",
+   "bytes": 1195763,
+   "sha256": "ccec2a82942266a092c59db95ec2b999e8898573542cd710196fcb631b91342f",
+   "what": "PSERS Year-End Asset Listing as of June 30, 2025 (141 pp.)",
+   "why": "Full cross-asset inventory with CUSIP/SEDOL, ISIN, description, base market value and asset-class sections (short-term, asset-/mortgage-backed, government, corporate, domestic and international equity, real assets, alternatives, defined contributions) — the security master and portfolio baseline."
+  },
+  {
+   "filename": "psers_asset_allocation_2026-06-30.pdf",
+   "workspace_path": "psers_asset_allocation_2026-06-30.pdf",
+   "type": "pdf",
+   "source": "real_public_file",
+   "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/psers/documents/transparency/investment/fy-2025-26/2026-06-30%20asset%20allocation.pdf",
+   "bytes": 592657,
+   "sha256": "177e78b9c855095c1c16402e09075a4e501ff69f5095bc33ee09a431ff7b20de",
+   "what": "PSERS Asset Allocation as of June 30, 2026 (5 pp.)",
+   "why": "Actual versus IPS target allocation by asset class and net leverage, with over/under and toggled figures against a $89.2 billion total fund — current values for range-rule testing and diagnostics."
+  },
+  {
+   "filename": "psers_list_of_managers_2026-06-30.pdf",
+   "workspace_path": "psers_list_of_managers_2026-06-30.pdf",
+   "type": "pdf",
+   "source": "real_public_file",
+   "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/psers/documents/transparency/investment/fy-2025-26/2026-06-30%20psers%20list%20of%20managers.pdf",
+   "bytes": 223350,
+   "sha256": "be18ba107fb0b0567dd652f485e04c543bd814a8508ef97a967981b93463ca98",
+   "what": "PSERS List of Managers as of June 30, 2026 (8 pp.)",
+   "why": "Maps each external manager and fund to private versus public asset classes — the account/mandate mapping required to apply the single-manager concentration limits and route diagnostics to the responsible adviser/manager."
+  },
+  {
+   "filename": "psers_acfr_fy2025.pdf",
+   "workspace_path": "psers_acfr_fy2025.pdf",
+   "type": "pdf",
+   "source": "real_public_file",
+   "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/psers/documents/transparency/financial-reports/acfr/psers%20acfr%20fy2025.pdf",
+   "bytes": 1857956,
+   "sha256": "1f26deabfb2d65fe9bdbcd2adf63dc704880841efcd549a756b6cf02800914fa",
+   "what": "PSERS Annual Comprehensive Financial Report for the fiscal years ended June 30, 2025 and 2024 (150 pp.)",
+   "why": "Audited financial statements and investment notes: custodial credit risk and the State Treasury/custodial-agent arrangement, the concentration-of-credit-risk test (no single issuer above 5% of total investments), credit-quality and duration-by-sector tables, and derivatives and securities-lending disclosures."
+  },
+  {
+   "filename": "sec_rule_2a-7_money_market_funds_ecfr_2026-11-01.xml",
+   "workspace_path": "sec_rule_2a-7_money_market_funds_ecfr_2026-11-01.xml",
+   "type": "xml",
+   "source": "real_public_file",
+   "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-11-01/title-17.xml?part=270&section=270.2a-7",
+   "bytes": 65404,
+   "sha256": "6a4bc83bc388bc0b6b18d04d1f2419a6a83ee583b037855a87a61c7611fdd0fb",
+   "what": "SEC Rule 2a-7, Money market funds (17 CFR 270.2a-7), eCFR text current as of November 1, 2026 (XML)",
+   "why": "PSERS's own Public Markets policy says the Cash sleeve is managed consistent with Rule 2a-7; this supplies concrete hard limits (5% issuer diversification, daily/weekly liquidity, WAM/WAL, maximum maturity, credit quality) for cash-portfolio pre-trade rules."
+  }
+ ],
+ "search": {
+  "model": "deepseek-flash",
+  "allowed_hosts": [
+   "*.gov",
+   "*.stlouisfed.org",
+   "*.us"
+  ],
+  "usage": {
+   "input_tokens": 67888,
+   "output_tokens": 55963,
+   "cache_read_tokens": 3437568
+  },
+  "cost_usd": 0.1081
+ },
+ "sufficient": "narrower",
+ "sufficient_reason": "The files contain PSERS's own IPS with asset-class targets and ranges, its public/private markets, leverage, liquidity and securities-lending policies with explicit thresholds, the governing statute, and security-level holdings with a manager/account mapping, so the fund- and manager-level pre-trade engine can be designed and its diagnostics tested. The public record lacks household-level account data (not applicable to a public pension), manager-specific single-security/sector guidelines, historical order blotters, and a current restricted/watch list, which are internal inputs.",
+ "scope": "Supports the full design of the policy-level engine: IPS asset-class target/range and rebalancing rules; single-manager/account concentration limits in public and private markets; statutory prudence and Northern Ireland divestment restrictions; derivatives/leverage and counterparty controls; liquidity monitoring; securities-lending limits; and SEC Rule 2a-7 cash constraints, with violation diagnostics tested against the FY2025 asset listing and June 2026 Form 13F. Household aggregation, security-level sector limits taken from manager guidelines, order-blotter replay and current watch-list screening cannot be built from public files.",
+ "left_out": [],
+ "not_found": [
+  "Household-level account mapping and household aggregation data — not applicable to a public pension fund, and no such public records exist.",
+  "Manager-specific investment guidelines containing single-security, sector/industry and country limits — the PSERS policies delegate these to manager guidelines, which are internal/contractual and not published.",
+  "Historical order and trade blotters or order-management-system logs needed to replay latency, priority ordering and block behavior against real order flow.",
+  "PSERS's current restricted/watch list records — only the statutory Northern Ireland restriction is public; operational watch-list names are internal.",
+  "Custodian account agreements — the ACFR describes the State Treasury/custodial-agent arrangement, but the underlying agreements are not published.",
+  "A published security master with GICS sector codes — the asset listing provides issuer, CUSIP/SEDOL, ISIN and asset-class sections, but not equity sector classifications.",
+  "A published pre-trade compliance dashboard or exception report showing rule IDs, pre/post-trade values and block classifications."
+ ]
+}

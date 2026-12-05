@@ -169,23 +169,14 @@ def _codex(a: dict, env: Path, web_search: bool, downloads: bool) -> dict:
              "display_name": a["model"], "context_window": a["context_window"],
              "max_context_window": a["context_window"]}
     config = {"model_catalog_json": MODEL_CATALOG_PATH}
-    if web_search:
-        # A web search tool served by the model provider (Codex 0.164 and later: the standalone_web_search feature
-        # and a provider entry that says it supports it; DeepSeek documents this for its endpoint). Searching goes
-        # through the model endpoint, so the container needs no further host for it.
-        model["supports_search_tool"] = True
-        config |= {"suppress_unstable_features_warning": True, "features": {"standalone_web_search": True},
-                   "model_provider": "deepseek",
-                   "model_providers": {"deepseek": {"name": "deepseek", "base_url": a["base_url"],
-                                                    "wire_api": "responses", "env_key": a["api_key_name"],
-                                                    "supports_standalone_web_search": True}}}
     (env / "model_catalog.json").write_text(json.dumps({"models": [model]}))
     return {"install": f"COPY model_catalog.json {MODEL_CATALOG_PATH}\n", "host": urlsplit(a["base_url"]).hostname,
             "args": ["-a", "codex", "-m", a["model"], "--base-url", a["base_url"], "--api-key-name", a["api_key_name"],
                      "--env-file", str(ROOT / ".env"), "--ak", f"reasoning_effort={a['effort']}",
-                     "--ak", f"config={json.dumps(config)}",
-                     # Harbor turns an agent's web search off when the network is restricted
-                     *(["--ak", "disable_web_search=false"] if web_search else [])]}
+                     "--ak", f"config={json.dumps(config)}"]}
+
+
+CLAUDE_CODE_VERSION = "2.1.331"
 
 
 def _claude_code(a: dict, env: Path, web_search: bool, downloads: bool) -> dict:
@@ -201,17 +192,17 @@ def _claude_code(a: dict, env: Path, web_search: bool, downloads: bool) -> dict:
         extra += ["--ae", f"CLAUDE_CODE_AUTO_COMPACT_WINDOW={a['auto_compact_window']}"]
     if a.get("max_budget_usd"):
         extra += ["--ak", f"max_budget_usd={a['max_budget_usd']}"]
-    return {"install": "RUN npm install -g @anthropic-ai/claude-code\n",
+    return {"install": f"RUN npm install -g @anthropic-ai/claude-code@{CLAUDE_CODE_VERSION}\n",
             "host": urlsplit(a["base_url"]).hostname if a.get("base_url") else "api.anthropic.com",
             "args": ["-a", "claude-code", "-m", model, *extra, "--env-file", str(ROOT / ".env"),
                      "--ak", f"reasoning_effort={a['effort']}", "--ak", "disable_web_search=true"]}
 
 
 GEMINI_HOST = "generativelanguage.googleapis.com"
-# Gemini CLI is pinned to one version and three of its constants are raised when the image is built; none of them
+# Gemini CLI is pinned to one version and four of its constants are raised when the image is built; none of them
 # can be set from outside. The build fails if a constant is not where this version has it, so another version is
 # never taken on unpatched.
-#   - Two thresholds past which it rewrites earlier turns before each request (older tool outputs replaced by a
+#   - Three thresholds past which it rewrites earlier turns before each request (older tool outputs replaced by a
 #     placeholder, older tool results cut to 2 KB). A rewritten turn makes the request differ from the last one
 #     before its end, so the API's cache stops matching and most of a long run is billed as fresh input. It still
 #     compresses the history when it nears the model's context limit.
@@ -224,9 +215,11 @@ GEMINI_INSTALL = (
     "-e 's/DEFAULT_MIN_PRUNABLE_TOKENS_THRESHOLD = 3e4;/DEFAULT_MIN_PRUNABLE_TOKENS_THRESHOLD = 1e12;/' "
     "-e 's/COLLAPSE_HISTORY_BYTE_THRESHOLD = 256 \\* 1024;/COLLAPSE_HISTORY_BYTE_THRESHOLD = 1e15;/' "
     "-e 's/maxDelayMs: 3e4,/maxDelayMs: 18e4,/' $B/*.js && "
-    "grep -q 'DEFAULT_TOOL_PROTECTION_THRESHOLD = 1e12;' $B/*.js && grep -q 'COLLAPSE_HISTORY_BYTE_THRESHOLD = 1e15;' $B/*.js && "
-    "grep -q 'maxDelayMs: 18e4,' $B/*.js && "
-    "! grep -q 'DEFAULT_TOOL_PROTECTION_THRESHOLD = 5e4;\\|COLLAPSE_HISTORY_BYTE_THRESHOLD = 256 \\* 1024;\\|maxDelayMs: 3e4,' $B/*.js\n")
+    "grep -q 'DEFAULT_TOOL_PROTECTION_THRESHOLD = 1e12;' $B/*.js && "
+    "grep -q 'DEFAULT_MIN_PRUNABLE_TOKENS_THRESHOLD = 1e12;' $B/*.js && "
+    "grep -q 'COLLAPSE_HISTORY_BYTE_THRESHOLD = 1e15;' $B/*.js && grep -q 'maxDelayMs: 18e4,' $B/*.js && "
+    "! grep -q 'DEFAULT_TOOL_PROTECTION_THRESHOLD = 5e4;\\|DEFAULT_MIN_PRUNABLE_TOKENS_THRESHOLD = 3e4;\\|"
+    "COLLAPSE_HISTORY_BYTE_THRESHOLD = 256 \\* 1024;\\|maxDelayMs: 3e4,' $B/*.js\n")
 DOWNLOAD_TOOL_PATH = "/opt/datasyn/download_tool.py"
 # What a role tells an agent that has to download files (see download_note)
 DOWNLOAD_TOOL_NOTE = ("Download every file with the download_file tool, which saves it into /workspace/files/; a shell "
@@ -319,13 +312,13 @@ def check(a: dict, web_search: bool = False) -> None:
         if a.get("base_url") and not key:
             missing.append("api_key_name")
         key = key or "ANTHROPIC_API_KEY"
-        if web_search:
-            raise ValueError("web search is wired for codex and gemini-cli only; claude-code runs with it off")
     else:
         if a.get("base_url"):
             raise ValueError("gemini-cli talks only to Google's Gemini API: remove base_url, or use codex or "
                              "claude-code for another endpoint")
         key = None
+    if web_search and harness != "gemini-cli":
+        raise ValueError(f"web search is wired for gemini-cli only; {harness} runs with it off")
     if missing:
         raise ValueError(f"the settings of a {harness} agent ({a.get('model')}) lack: {', '.join(missing)}")
     for k in [key] if key else gemini_keys():

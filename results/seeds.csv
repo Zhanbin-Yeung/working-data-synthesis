@@ -1,0 +1,1245 @@
+seed_id,occupation,execution_pattern,in_batch_pool
+joellewis-financial-statements-4,Credit Analysts,Data analysis & reporting,True
+unit-economics-3,Accountants and Auditors,Data analysis & reporting,True
+variance-analysis-8,Treasurers and Controllers,Data analysis & reporting,True
+joellewis-financial-statements-7,Financial Managers,Data analysis & reporting,True
+qualitative-valuation-2,Investment Fund Managers,Criteria-based evaluation,True
+joellewis-financial-statements-3,Financial and Investment Analysts,Data analysis & reporting,True
+3-statement-model-1,Financial and Investment Analysts,Quantitative modeling,True
+audit-xls-1,Financial and Investment Analysts,Reconciliation & exceptions,True
+buyer-list-2,Financial and Investment Analysts,Criteria-based evaluation,True
+cim-builder-1,Financial and Investment Analysts,Transaction / case package,True
+competitive-analysis-1,Financial and Investment Analysts,Criteria-based evaluation,True
+comps-analysis-1,Financial and Investment Analysts,Quantitative modeling,True
+datapack-builder-1,Financial and Investment Analysts,Quantitative modeling,True
+dcf-model-1,Financial and Investment Analysts,Quantitative modeling,True
+dd-meeting-prep-1,Financial and Investment Analysts,Research & source synthesis,True
+deal-screening-1,Financial and Investment Analysts,Criteria-based evaluation,True
+3-statement-model-2,Financial and Investment Analysts,Quantitative modeling,True
+3-statement-model-3,Financial Managers,Quantitative modeling,True
+3-statement-model-4,Credit Analysts,Quantitative modeling,True
+3-statement-model-5,Financial Managers,Quantitative modeling,True
+3-statement-model-6,Financial and Investment Analysts,Quantitative modeling,True
+3-statement-model-7,Accountants and Auditors,Quantitative modeling,True
+audit-xls-2,Financial and Investment Analysts,Criteria-based evaluation,True
+audit-xls-3,Financial Managers,Criteria-based evaluation,True
+audit-xls-4,Budget Analysts,Criteria-based evaluation,True
+audit-xls-5,Financial and Investment Analysts,Criteria-based evaluation,True
+audit-xls-6,Financial and Investment Analysts,Criteria-based evaluation,True
+audit-xls-7,Accountants and Auditors,Investigation & adjudication,True
+buyer-list-3,Investment Fund Managers,Criteria-based evaluation,True
+buyer-list-4,Financial Managers,Criteria-based evaluation,True
+buyer-list-5,Financial and Investment Analysts,Criteria-based evaluation,True
+cim-builder-2,Financial Managers,Transaction / case package,True
+cim-builder-4,Investment Fund Managers,Artifact revision,True
+cim-builder-5,Financial Managers,Transaction / case package,True
+competitive-analysis-2,Financial and Investment Analysts,Data analysis & reporting,True
+competitive-analysis-5,Financial and Investment Analysts,Research & source synthesis,True
+competitive-analysis-6,Financial and Investment Analysts,Data analysis & reporting,True
+comps-analysis-2,Financial and Investment Analysts,Quantitative modeling,True
+comps-analysis-3,Financial and Investment Analysts,Quantitative modeling,True
+comps-analysis-4,Investment Fund Managers,Data analysis & reporting,True
+comps-analysis-5,Financial and Investment Analysts,Quantitative modeling,True
+comps-analysis-6,Investment Fund Managers,Quantitative modeling,True
+comps-analysis-7,Financial Managers,Data analysis & reporting,True
+comps-analysis-8,Financial and Investment Analysts,Quantitative modeling,True
+datapack-builder-2,Financial and Investment Analysts,Data analysis & reporting,True
+datapack-builder-3,Financial and Investment Analysts,Data analysis & reporting,True
+datapack-builder-4,Financial and Investment Analysts,Data analysis & reporting,True
+datapack-builder-5,Investment Fund Managers,Quantitative modeling,True
+datapack-builder-6,Financial and Investment Analysts,Quantitative modeling,True
+datapack-builder-7,Financial and Investment Analysts,Data analysis & reporting,True
+dcf-model-2,Investment Fund Managers,Quantitative modeling,True
+dcf-model-3,Financial and Investment Analysts,Quantitative modeling,True
+dcf-model-4,Financial and Investment Analysts,Quantitative modeling,True
+dcf-model-5,Financial and Investment Analysts,Quantitative modeling,True
+dcf-model-6,Financial Managers,Quantitative modeling,True
+dd-meeting-prep-2,Investment Fund Managers,Research & source synthesis,True
+dd-meeting-prep-3,Financial and Investment Analysts,Structured completion,True
+dd-meeting-prep-4,Investment Fund Managers,Research & source synthesis,True
+dd-meeting-prep-5,Financial and Investment Analysts,Research & source synthesis,True
+deal-screening-2,Investment Fund Managers,Criteria-based evaluation,True
+deal-screening-4,Investment Fund Managers,Criteria-based evaluation,True
+deal-screening-6,Financial and Investment Analysts,Criteria-based evaluation,True
+deal-screening-7,Investment Fund Managers,Criteria-based evaluation,True
+deal-sourcing-1,Financial and Investment Analysts,Research & source synthesis,True
+deal-sourcing-2,Investment Fund Managers,Research & source synthesis,True
+deal-sourcing-3,Investment Fund Managers,Stakeholder communication,True
+deal-sourcing-4,Investment Fund Managers,Research & source synthesis,True
+deal-sourcing-5,Financial and Investment Analysts,Research & source synthesis,True
+deck-refresh-1,Financial and Investment Analysts,Artifact revision,True
+deck-refresh-2,Financial and Investment Analysts,Artifact revision,True
+deck-refresh-4,Financial Managers,Artifact revision,True
+deck-refresh-5,Investment Fund Managers,Artifact revision,True
+earnings-analysis-1,Financial and Investment Analysts,Data analysis & reporting,True
+earnings-analysis-2,Financial and Investment Analysts,Data analysis & reporting,True
+earnings-analysis-3,Financial and Investment Analysts,Data analysis & reporting,True
+earnings-analysis-4,Financial and Investment Analysts,Data analysis & reporting,True
+earnings-analysis-5,Financial and Investment Analysts,Data analysis & reporting,True
+anthropics-earnings-preview-1,Financial and Investment Analysts,Quantitative modeling,True
+anthropics-earnings-preview-2,Investment Fund Managers,Quantitative modeling,True
+anthropics-earnings-preview-4,Financial and Investment Analysts,Data analysis & reporting,True
+earnings-preview-single-1,Financial and Investment Analysts,Data analysis & reporting,True
+earnings-preview-single-2,Investment Fund Managers,Research & source synthesis,True
+earnings-preview-single-3,Financial and Investment Analysts,Data analysis & reporting,True
+equity-research-1,Financial and Investment Analysts,Data analysis & reporting,True
+equity-research-2,Investment Fund Managers,Data analysis & reporting,True
+equity-research-3,Financial and Investment Analysts,Data analysis & reporting,True
+equity-research-4,Investment Fund Managers,Research & source synthesis,True
+equity-research-5,Personal Financial Advisors,Option evaluation & recommendation,True
+equity-research-6,Financial and Investment Analysts,Research & source synthesis,True
+fsi-strip-profile-1,Financial and Investment Analysts,Instruction & presentation,True
+fsi-strip-profile-2,Financial and Investment Analysts,Data analysis & reporting,True
+fsi-strip-profile-3,Financial and Investment Analysts,Instruction & presentation,True
+fsi-strip-profile-4,Financial and Investment Analysts,Data analysis & reporting,True
+fsi-strip-profile-5,Financial and Investment Analysts,Instruction & presentation,True
+ic-memo-1,Investment Fund Managers,Option evaluation & recommendation,True
+ic-memo-2,Financial and Investment Analysts,Option evaluation & recommendation,True
+ic-memo-3,Investment Fund Managers,Option evaluation & recommendation,True
+ic-memo-4,Financial Managers,Structured completion,True
+ic-memo-5,Financial and Investment Analysts,Research & source synthesis,True
+idea-generation-1,Financial and Investment Analysts,Option evaluation & recommendation,True
+idea-generation-2,Investment Fund Managers,Criteria-based evaluation,True
+idea-generation-3,Financial and Investment Analysts,Research & source synthesis,True
+idea-generation-4,Financial and Investment Analysts,Criteria-based evaluation,True
+idea-generation-5,Investment Fund Managers,Criteria-based evaluation,True
+initiating-coverage-1,Financial and Investment Analysts,Quantitative modeling,True
+initiating-coverage-2,Financial and Investment Analysts,Research & source synthesis,True
+initiating-coverage-3,Financial and Investment Analysts,Quantitative modeling,True
+initiating-coverage-4,Financial and Investment Analysts,Quantitative modeling,True
+initiating-coverage-5,Financial and Investment Analysts,Data analysis & reporting,True
+lbo-model-1,Financial and Investment Analysts,Quantitative modeling,True
+lbo-model-2,Financial and Investment Analysts,Quantitative modeling,True
+lbo-model-3,Investment Fund Managers,Quantitative modeling,True
+lbo-model-4,Financial and Investment Analysts,Quantitative modeling,True
+lbo-model-5,Financial and Investment Analysts,Quantitative modeling,True
+lbo-model-6,Financial and Investment Analysts,Quantitative modeling,True
+merger-model-1,Financial and Investment Analysts,Quantitative modeling,True
+merger-model-2,Financial Managers,Quantitative modeling,True
+merger-model-3,Financial and Investment Analysts,Quantitative modeling,True
+merger-model-4,Financial Managers,Quantitative modeling,True
+merger-model-5,Financial and Investment Analysts,Quantitative modeling,True
+merger-model-6,Financial Managers,Quantitative modeling,True
+model-update-1,Financial and Investment Analysts,Quantitative modeling,True
+model-update-2,Financial and Investment Analysts,Quantitative modeling,True
+model-update-3,Investment Fund Managers,Quantitative modeling,True
+model-update-4,Financial and Investment Analysts,Quantitative modeling,True
+model-update-5,Financial and Investment Analysts,Quantitative modeling,True
+pitch-deck-1,Financial and Investment Analysts,Structured completion,True
+pitch-deck-2,Financial and Investment Analysts,Artifact revision,True
+pitch-deck-3,Financial Managers,Structured completion,True
+pitch-deck-4,Financial and Investment Analysts,Artifact revision,True
+pitch-deck-5,Financial and Investment Analysts,Artifact revision,True
+portfolio-monitoring-1,Financial and Investment Analysts,Data analysis & reporting,True
+portfolio-monitoring-2,Investment Fund Managers,Data analysis & reporting,True
+portfolio-monitoring-3,Investment Fund Managers,Data analysis & reporting,True
+portfolio-monitoring-4,Investment Fund Managers,Data analysis & reporting,True
+portfolio-monitoring-5,Financial and Investment Analysts,Data analysis & reporting,True
+returns-analysis-1,Financial and Investment Analysts,Quantitative modeling,True
+returns-analysis-2,Financial and Investment Analysts,Quantitative modeling,True
+returns-analysis-3,Investment Fund Managers,Quantitative modeling,True
+returns-analysis-4,Financial and Investment Analysts,Quantitative modeling,True
+returns-analysis-5,Investment Fund Managers,Quantitative modeling,True
+returns-analysis-6,Financial and Investment Analysts,Quantitative modeling,True
+returns-analysis-7,Financial and Investment Analysts,Quantitative modeling,True
+roll-forward-1,Accountants and Auditors,Reconciliation & exceptions,True
+roll-forward-2,Treasurers and Controllers,Reconciliation & exceptions,True
+roll-forward-3,Treasurers and Controllers,Reconciliation & exceptions,True
+roll-forward-4,Accountants and Auditors,Reconciliation & exceptions,True
+roll-forward-5,Accountants and Auditors,Reconciliation & exceptions,True
+roll-forward-6,Accountants and Auditors,Reconciliation & exceptions,True
+sector-overview-1,Financial and Investment Analysts,Research & source synthesis,True
+sector-overview-2,Financial and Investment Analysts,Research & source synthesis,True
+sector-overview-3,Financial and Investment Analysts,Research & source synthesis,True
+sector-overview-4,Investment Fund Managers,Research & source synthesis,True
+sector-overview-6,Financial and Investment Analysts,Research & source synthesis,True
+tear-sheet-1,Financial and Investment Analysts,Data analysis & reporting,True
+tear-sheet-2,Financial and Investment Analysts,Data analysis & reporting,True
+tear-sheet-3,Financial and Investment Analysts,Data analysis & reporting,True
+tear-sheet-5,Financial and Investment Analysts,Data analysis & reporting,True
+teaser-3,Investment Fund Managers,Instruction & presentation,True
+teaser-4,Financial Managers,Stakeholder communication,True
+thesis-tracker-1,Financial and Investment Analysts,Criteria-based evaluation,True
+thesis-tracker-2,Investment Fund Managers,Criteria-based evaluation,True
+thesis-tracker-3,Financial and Investment Analysts,Structured completion,True
+thesis-tracker-4,Financial and Investment Analysts,Criteria-based evaluation,True
+thesis-tracker-5,Investment Fund Managers,Data analysis & reporting,True
+thesis-tracker-6,Financial Risk Specialists,Criteria-based evaluation,True
+unit-economics-1,Financial and Investment Analysts,Data analysis & reporting,True
+unit-economics-2,Investment Fund Managers,Data analysis & reporting,True
+unit-economics-4,Investment Fund Managers,Data analysis & reporting,True
+unit-economics-5,Financial and Investment Analysts,Data analysis & reporting,True
+unit-economics-6,Investment Fund Managers,Data analysis & reporting,True
+value-creation-plan-1,Investment Fund Managers,Planning & allocation,True
+value-creation-plan-2,Investment Fund Managers,Quantitative modeling,True
+value-creation-plan-3,Financial Managers,Data analysis & reporting,True
+value-creation-plan-4,Financial and Investment Analysts,Quantitative modeling,True
+variance-commentary-1,Accountants and Auditors,Data analysis & reporting,True
+variance-commentary-2,Treasurers and Controllers,Data analysis & reporting,True
+variance-commentary-3,Financial and Investment Analysts,Data analysis & reporting,True
+variance-commentary-4,Treasurers and Controllers,Data analysis & reporting,True
+variance-commentary-5,Financial and Investment Analysts,Data analysis & reporting,True
+xlsx-author-1,Financial and Investment Analysts,Quantitative modeling,False
+xlsx-author-2,Financial and Investment Analysts,Quantitative modeling,False
+xlsx-author-3,Financial and Investment Analysts,Quantitative modeling,False
+xlsx-author-4,Financial Managers,Quantitative modeling,False
+audit-support-1,Accountants and Auditors,Structured completion,True
+audit-support-3,Accountants and Auditors,Criteria-based evaluation,True
+audit-support-4,Accountants and Auditors,Criteria-based evaluation,True
+audit-support-5,Treasurers and Controllers,"Process, policy & control design",True
+audit-support-6,Accountants and Auditors,Criteria-based evaluation,True
+audit-support-7,Treasurers and Controllers,Criteria-based evaluation,True
+close-management-1,Treasurers and Controllers,Planning & allocation,True
+close-management-2,Treasurers and Controllers,Planning & allocation,True
+close-management-3,Financial Managers,"Process, policy & control design",True
+close-management-5,Treasurers and Controllers,"Process, policy & control design",True
+anthropics-financial-statements-1,Treasurers and Controllers,Data analysis & reporting,True
+anthropics-financial-statements-2,Financial Managers,Data analysis & reporting,True
+anthropics-financial-statements-4,Accountants and Auditors,Data analysis & reporting,True
+anthropics-financial-statements-5,Financial Managers,Data analysis & reporting,True
+anthropics-financial-statements-6,Financial Managers,Data analysis & reporting,True
+variance-analysis-1,Financial Managers,Data analysis & reporting,True
+variance-analysis-2,Financial and Investment Analysts,Data analysis & reporting,True
+variance-analysis-3,Financial Managers,Data analysis & reporting,True
+variance-analysis-4,Financial and Investment Analysts,Data analysis & reporting,True
+variance-analysis-5,Budget Analysts,Data analysis & reporting,True
+variance-analysis-6,Budget Analysts,Data analysis & reporting,True
+variance-analysis-7,Financial Managers,Data analysis & reporting,True
+company-valuation-1,Financial and Investment Analysts,Quantitative modeling,True
+company-valuation-2,Investment Fund Managers,Quantitative modeling,True
+company-valuation-3,Financial and Investment Analysts,Quantitative modeling,True
+company-valuation-4,Financial and Investment Analysts,Quantitative modeling,True
+company-valuation-5,Financial and Investment Analysts,Quantitative modeling,True
+company-valuation-6,Personal Financial Advisors,Quantitative modeling,True
+himself65-earnings-preview-1,Financial and Investment Analysts,Data analysis & reporting,True
+himself65-earnings-preview-2,Investment Fund Managers,Data analysis & reporting,True
+himself65-earnings-preview-6,Personal Financial Advisors,Data analysis & reporting,True
+earnings-recap-1,Financial and Investment Analysts,Data analysis & reporting,True
+earnings-recap-2,Investment Fund Managers,Data analysis & reporting,True
+estimate-analysis-1,Financial and Investment Analysts,Data analysis & reporting,True
+estimate-analysis-2,Investment Fund Managers,Data analysis & reporting,True
+estimate-analysis-3,Investment Fund Managers,Data analysis & reporting,True
+estimate-analysis-5,Personal Financial Advisors,Data analysis & reporting,True
+estimate-analysis-6,Financial and Investment Analysts,Data analysis & reporting,True
+sepa-strategy-1,Financial and Investment Analysts,Criteria-based evaluation,True
+sepa-strategy-2,Financial and Investment Analysts,Criteria-based evaluation,True
+yfinance-data-1,Financial and Investment Analysts,Data analysis & reporting,True
+yfinance-data-3,Personal Financial Advisors,Data analysis & reporting,True
+yfinance-data-4,Financial Quantitative Analysts,Technical implementation,True
+yfinance-data-5,Financial and Investment Analysts,Criteria-based evaluation,True
+yfinance-data-6,Financial and Investment Analysts,Data analysis & reporting,True
+advisor-dashboards-5,Financial Managers,Data analysis & reporting,True
+advisor-dashboards-8,Personal Financial Advisors,Technical specification & design,True
+advisor-dashboards-9,Financial Managers,Data analysis & reporting,True
+counterparty-risk-1,Credit Analysts,Criteria-based evaluation,True
+counterparty-risk-2,Financial Risk Specialists,Option evaluation & recommendation,True
+counterparty-risk-4,Financial Risk Specialists,"Process, policy & control design",True
+counterparty-risk-5,Financial Quantitative Analysts,Quantitative modeling,True
+counterparty-risk-6,Financial Risk Specialists,Criteria-based evaluation,True
+counterparty-risk-7,Financial Managers,"Process, policy & control design",True
+counterparty-risk-8,Financial Risk Specialists,Quantitative modeling,True
+counterparty-risk-9,Financial Risk Specialists,Criteria-based evaluation,True
+data-quality-2,Financial Managers,"Process, policy & control design",True
+data-quality-10,Financial Managers,"Process, policy & control design",True
+equities-1,Financial and Investment Analysts,Criteria-based evaluation,True
+equities-2,Investment Fund Managers,Quantitative modeling,True
+equities-3,Personal Financial Advisors,Option evaluation & recommendation,True
+equities-4,Financial and Investment Analysts,Quantitative modeling,True
+equities-5,Financial and Investment Analysts,Quantitative modeling,True
+equities-6,Investment Fund Managers,Quantitative modeling,True
+equities-7,Financial Risk Specialists,Data analysis & reporting,True
+equities-8,Financial and Investment Analysts,Criteria-based evaluation,True
+joellewis-financial-statements-1,Financial and Investment Analysts,Quantitative modeling,True
+joellewis-financial-statements-2,Investment Fund Managers,Quantitative modeling,True
+joellewis-financial-statements-5,Financial and Investment Analysts,Data analysis & reporting,True
+joellewis-financial-statements-6,Personal Financial Advisors,Option evaluation & recommendation,True
+fixed-income-corporate-1,Investment Fund Managers,Quantitative modeling,True
+fixed-income-corporate-2,Financial and Investment Analysts,Quantitative modeling,True
+fixed-income-corporate-3,Credit Analysts,Quantitative modeling,True
+fixed-income-corporate-4,Personal Financial Advisors,Criteria-based evaluation,True
+fixed-income-corporate-5,Financial Risk Specialists,Quantitative modeling,True
+liquidity-management-1,Personal Financial Advisors,Quantitative modeling,True
+liquidity-management-2,Personal Financial Advisors,Quantitative modeling,True
+liquidity-management-3,Personal Financial Advisors,Option evaluation & recommendation,True
+liquidity-management-4,Personal Financial Advisors,Quantitative modeling,True
+liquidity-management-5,Financial Managers,Quantitative modeling,True
+liquidity-management-6,Personal Financial Advisors,Planning & allocation,True
+liquidity-management-7,Personal Financial Advisors,Planning & allocation,True
+qualitative-valuation-1,Financial and Investment Analysts,Criteria-based evaluation,True
+qualitative-valuation-3,Personal Financial Advisors,Criteria-based evaluation,True
+qualitative-valuation-4,Financial and Investment Analysts,Quantitative modeling,True
+qualitative-valuation-5,Financial and Investment Analysts,Criteria-based evaluation,True
+qualitative-valuation-6,Financial and Investment Analysts,Criteria-based evaluation,True
+qualitative-valuation-7,Investment Fund Managers,Criteria-based evaluation,True
+qualitative-valuation-8,Financial and Investment Analysts,Criteria-based evaluation,True
+quantitative-valuation-1,Financial and Investment Analysts,Quantitative modeling,True
+quantitative-valuation-2,Investment Fund Managers,Quantitative modeling,True
+quantitative-valuation-3,Personal Financial Advisors,Quantitative modeling,True
+quantitative-valuation-4,Financial and Investment Analysts,Quantitative modeling,True
+quantitative-valuation-5,Financial and Investment Analysts,Quantitative modeling,True
+quantitative-valuation-6,Financial and Investment Analysts,Quantitative modeling,True
+quantitative-valuation-7,Financial and Investment Analysts,Quantitative modeling,True
+quantitative-valuation-8,Financial and Investment Analysts,Criteria-based evaluation,True
+real-assets-1,Financial and Investment Analysts,Quantitative modeling,True
+real-assets-2,Financial and Investment Analysts,Quantitative modeling,True
+real-assets-3,Credit Analysts,Quantitative modeling,True
+real-assets-4,Financial and Investment Analysts,Quantitative modeling,True
+real-assets-5,Personal Financial Advisors,Criteria-based evaluation,True
+real-assets-6,Personal Financial Advisors,Option evaluation & recommendation,True
+real-assets-7,Investment Fund Managers,Criteria-based evaluation,True
+return-calculations-1,Financial and Investment Analysts,Quantitative modeling,True
+return-calculations-2,Personal Financial Advisors,Quantitative modeling,True
+return-calculations-3,Financial and Investment Analysts,Quantitative modeling,True
+return-calculations-4,Personal Financial Advisors,Quantitative modeling,True
+return-calculations-5,Financial and Investment Analysts,Data analysis & reporting,True
+return-calculations-6,Financial Quantitative Analysts,Quantitative modeling,True
+return-calculations-7,Investment Fund Managers,Quantitative modeling,True
+statistics-fundamentals-1,Financial and Investment Analysts,Quantitative modeling,True
+statistics-fundamentals-2,Investment Fund Managers,Quantitative modeling,True
+statistics-fundamentals-3,Financial Risk Specialists,Data analysis & reporting,True
+statistics-fundamentals-4,Financial and Investment Analysts,Data analysis & reporting,True
+statistics-fundamentals-5,Financial and Investment Analysts,Quantitative modeling,True
+statistics-fundamentals-6,Financial and Investment Analysts,Quantitative modeling,True
+time-value-of-money-1,Loan Officers,Quantitative modeling,True
+time-value-of-money-2,Financial and Investment Analysts,Quantitative modeling,True
+time-value-of-money-3,Personal Financial Advisors,Quantitative modeling,True
+time-value-of-money-4,Financial and Investment Analysts,Quantitative modeling,True
+time-value-of-money-5,Financial and Investment Analysts,Quantitative modeling,True
+time-value-of-money-6,Credit Analysts,Quantitative modeling,True
+morning-note-1,Financial and Investment Analysts,Research & source synthesis,True
+morning-note-2,Financial and Investment Analysts,Data analysis & reporting,True
+morning-note-3,Financial and Investment Analysts,Option evaluation & recommendation,True
+morning-note-4,Financial and Investment Analysts,Research & source synthesis,True
+morning-note-5,Financial and Investment Analysts,Option evaluation & recommendation,True
+morning-note-6,Financial and Investment Analysts,Research & source synthesis,True
+morning-note-7,Financial and Investment Analysts,Research & source synthesis,True
+morning-note-8,Financial and Investment Analysts,Option evaluation & recommendation,True
+morning-note-9,Financial and Investment Analysts,Research & source synthesis,True
+morning-note-10,Financial and Investment Analysts,Instruction & presentation,True
+break-trace-1,Accountants and Auditors,Reconciliation & exceptions,True
+break-trace-2,Financial and Investment Analysts,Reconciliation & exceptions,True
+break-trace-5,Financial and Investment Analysts,Reconciliation & exceptions,True
+break-trace-6,Accountants and Auditors,Reconciliation & exceptions,True
+gl-recon-2,Treasurers and Controllers,Reconciliation & exceptions,True
+gl-recon-3,Accountants and Auditors,Reconciliation & exceptions,True
+gl-recon-4,Financial and Investment Analysts,Reconciliation & exceptions,True
+gl-recon-6,Accountants and Auditors,Reconciliation & exceptions,True
+pptx-author-1,Financial and Investment Analysts,Instruction & presentation,False
+pptx-author-2,Financial and Investment Analysts,Instruction & presentation,False
+pptx-author-3,Financial Managers,Instruction & presentation,False
+pptx-author-6,Financial and Investment Analysts,Instruction & presentation,False
+client-report-1,Personal Financial Advisors,Data analysis & reporting,True
+client-report-3,Personal Financial Advisors,Data analysis & reporting,True
+client-report-5,Personal Financial Advisors,Data analysis & reporting,True
+client-report-6,Investment Fund Managers,Instruction & presentation,True
+client-report-7,Personal Financial Advisors,Data analysis & reporting,True
+client-review-1,Personal Financial Advisors,Data analysis & reporting,True
+client-review-2,Personal Financial Advisors,Data analysis & reporting,True
+client-review-3,Personal Financial Advisors,Data analysis & reporting,True
+client-review-4,Personal Financial Advisors,Data analysis & reporting,True
+client-review-5,Personal Financial Advisors,Data analysis & reporting,True
+client-review-6,Personal Financial Advisors,Data analysis & reporting,True
+client-review-7,Personal Financial Advisors,Data analysis & reporting,True
+investment-proposal-1,Personal Financial Advisors,Option evaluation & recommendation,True
+investment-proposal-2,Personal Financial Advisors,Instruction & presentation,True
+investment-proposal-3,Personal Financial Advisors,Planning & allocation,True
+investment-proposal-4,Personal Financial Advisors,Instruction & presentation,True
+investment-proposal-5,Personal Financial Advisors,Planning & allocation,True
+investment-proposal-6,Financial and Investment Analysts,Planning & allocation,True
+investment-proposal-7,Personal Financial Advisors,Instruction & presentation,True
+investment-proposal-8,Personal Financial Advisors,Structured completion,True
+accrual-schedule-1,Accountants and Auditors,Data analysis & reporting,True
+accrual-schedule-2,Treasurers and Controllers,Structured completion,True
+accrual-schedule-3,Financial Managers,Structured completion,True
+accrual-schedule-4,Accountants and Auditors,Structured completion,True
+accrual-schedule-5,Treasurers and Controllers,Reconciliation & exceptions,True
+ib-check-deck-1,Financial and Investment Analysts,Criteria-based evaluation,True
+ib-check-deck-2,Financial and Investment Analysts,Criteria-based evaluation,True
+ib-check-deck-3,Financial and Investment Analysts,Criteria-based evaluation,True
+ib-check-deck-4,Financial and Investment Analysts,Criteria-based evaluation,True
+ib-check-deck-5,Financial and Investment Analysts,Criteria-based evaluation,True
+ib-check-deck-6,Financial and Investment Analysts,Criteria-based evaluation,True
+ib-check-deck-7,Financial and Investment Analysts,Criteria-based evaluation,True
+nav-tieout-1,Accountants and Auditors,Reconciliation & exceptions,True
+nav-tieout-2,Treasurers and Controllers,Reconciliation & exceptions,True
+nav-tieout-3,Treasurers and Controllers,Reconciliation & exceptions,True
+nav-tieout-4,Financial Managers,Reconciliation & exceptions,True
+nav-tieout-5,Treasurers and Controllers,Reconciliation & exceptions,True
+nav-tieout-6,Accountants and Auditors,Reconciliation & exceptions,True
+nav-tieout-7,Treasurers and Controllers,Reconciliation & exceptions,True
+nav-tieout-8,Treasurers and Controllers,Reconciliation & exceptions,True
+bond-futures-basis-2,Financial and Investment Analysts,Data analysis & reporting,True
+bond-futures-basis-4,Investment Fund Managers,Data analysis & reporting,True
+bond-futures-basis-5,Financial Risk Specialists,Data analysis & reporting,True
+bond-futures-basis-6,Financial and Investment Analysts,Data analysis & reporting,True
+bond-relative-value-1,Investment Fund Managers,Criteria-based evaluation,True
+bond-relative-value-2,Financial and Investment Analysts,Criteria-based evaluation,True
+bond-relative-value-4,Financial Risk Specialists,Quantitative modeling,True
+bond-relative-value-5,Financial and Investment Analysts,Option evaluation & recommendation,True
+bond-relative-value-6,Financial and Investment Analysts,Data analysis & reporting,True
+bond-relative-value-7,Financial and Investment Analysts,Option evaluation & recommendation,True
+bond-relative-value-8,Investment Fund Managers,Option evaluation & recommendation,True
+fixed-income-portfolio-1,Investment Fund Managers,Data analysis & reporting,True
+fixed-income-portfolio-2,Financial Risk Specialists,Data analysis & reporting,True
+fixed-income-portfolio-3,Investment Fund Managers,Criteria-based evaluation,True
+fixed-income-portfolio-4,Treasurers and Controllers,Quantitative modeling,True
+fixed-income-portfolio-5,Financial and Investment Analysts,Quantitative modeling,True
+fixed-income-portfolio-6,Financial and Investment Analysts,Data analysis & reporting,True
+fixed-income-portfolio-7,Financial and Investment Analysts,Data analysis & reporting,True
+fixed-income-portfolio-8,Financial and Investment Analysts,Data analysis & reporting,True
+fx-carry-trade-1,Financial and Investment Analysts,Option evaluation & recommendation,True
+fx-carry-trade-2,Investment Fund Managers,Option evaluation & recommendation,True
+fx-carry-trade-3,Treasurers and Controllers,Option evaluation & recommendation,True
+fx-carry-trade-4,Investment Fund Managers,Quantitative modeling,True
+fx-carry-trade-5,Personal Financial Advisors,Quantitative modeling,True
+macro-rates-monitor-1,Financial and Investment Analysts,Data analysis & reporting,True
+macro-rates-monitor-2,Investment Fund Managers,Data analysis & reporting,True
+macro-rates-monitor-3,Treasurers and Controllers,Data analysis & reporting,True
+macro-rates-monitor-5,Treasurers and Controllers,Option evaluation & recommendation,True
+macro-rates-monitor-6,Financial and Investment Analysts,Data analysis & reporting,True
+macro-rates-monitor-7,Financial Risk Specialists,Data analysis & reporting,True
+macro-rates-monitor-8,Financial and Investment Analysts,Data analysis & reporting,True
+macro-rates-monitor-9,Investment Fund Managers,Data analysis & reporting,True
+option-vol-analysis-4,Financial Quantitative Analysts,Option evaluation & recommendation,True
+option-vol-analysis-5,Investment Fund Managers,Option evaluation & recommendation,True
+option-vol-analysis-6,Financial Risk Specialists,Option evaluation & recommendation,True
+option-vol-analysis-7,Financial and Investment Analysts,Data analysis & reporting,True
+option-vol-analysis-8,Financial Risk Specialists,Option evaluation & recommendation,True
+swap-curve-strategy-1,Financial and Investment Analysts,Option evaluation & recommendation,True
+swap-curve-strategy-3,Investment Fund Managers,Quantitative modeling,True
+swap-curve-strategy-4,Treasurers and Controllers,Data analysis & reporting,True
+swap-curve-strategy-5,Treasurers and Controllers,Option evaluation & recommendation,True
+swap-curve-strategy-6,Investment Fund Managers,Data analysis & reporting,True
+swap-curve-strategy-7,Investment Fund Managers,Data analysis & reporting,True
+swap-curve-strategy-8,Financial Risk Specialists,Quantitative modeling,True
+funding-digest-1,Financial and Investment Analysts,Data analysis & reporting,True
+funding-digest-2,Financial and Investment Analysts,Data analysis & reporting,True
+funding-digest-3,Financial and Investment Analysts,Instruction & presentation,True
+funding-digest-4,Financial and Investment Analysts,Data analysis & reporting,True
+funding-digest-5,Investment Fund Managers,Data analysis & reporting,True
+funding-digest-6,Financial Managers,Data analysis & reporting,True
+funding-digest-7,Financial and Investment Analysts,Data analysis & reporting,True
+funding-digest-8,Financial and Investment Analysts,Data analysis & reporting,True
+catalyst-calendar-1,Financial and Investment Analysts,Research & source synthesis,True
+catalyst-calendar-2,Investment Fund Managers,Research & source synthesis,True
+catalyst-calendar-3,Financial and Investment Analysts,Research & source synthesis,True
+catalyst-calendar-4,Investment Fund Managers,Planning & allocation,True
+catalyst-calendar-5,Credit Analysts,Data analysis & reporting,True
+catalyst-calendar-6,Financial and Investment Analysts,Research & source synthesis,True
+catalyst-calendar-7,Financial and Investment Analysts,Planning & allocation,True
+catalyst-calendar-8,Financial Risk Specialists,Criteria-based evaluation,True
+catalyst-calendar-9,Personal Financial Advisors,Research & source synthesis,True
+catalyst-calendar-10,Financial Managers,Research & source synthesis,True
+clean-data-xls-2,Financial and Investment Analysts,Data analysis & reporting,True
+clean-data-xls-9,Accountants and Auditors,Data analysis & reporting,True
+ppt-template-creator-5,Financial Managers,Technical specification & design,False
+deal-tracker-1,Financial Managers,Data analysis & reporting,True
+deal-tracker-2,Financial Managers,Data analysis & reporting,True
+deal-tracker-3,Financial Managers,Data analysis & reporting,True
+deal-tracker-5,Financial Managers,Data analysis & reporting,True
+deal-tracker-6,Financial and Investment Analysts,Data analysis & reporting,True
+process-letter-1,Financial and Investment Analysts,Structured completion,True
+process-letter-4,Financial Managers,Artifact revision,True
+ai-readiness-1,Investment Fund Managers,Criteria-based evaluation,True
+ai-readiness-2,Investment Fund Managers,Option evaluation & recommendation,True
+ai-readiness-4,Investment Fund Managers,Option evaluation & recommendation,True
+ai-readiness-5,Investment Fund Managers,Option evaluation & recommendation,True
+ai-readiness-6,Investment Fund Managers,Criteria-based evaluation,True
+ai-readiness-7,Investment Fund Managers,Criteria-based evaluation,True
+dd-checklist-1,Financial and Investment Analysts,Planning & allocation,True
+dd-checklist-2,Financial and Investment Analysts,Structured completion,True
+dd-checklist-3,Investment Fund Managers,Structured completion,True
+dd-checklist-4,Financial and Investment Analysts,Planning & allocation,True
+dd-checklist-6,Investment Fund Managers,Data analysis & reporting,True
+dd-checklist-8,Financial and Investment Analysts,Reconciliation & exceptions,True
+dd-checklist-9,Investment Fund Managers,"Process, policy & control design",True
+journal-entry-prep-1,Accountants and Auditors,Data analysis & reporting,True
+journal-entry-prep-2,Accountants and Auditors,Reconciliation & exceptions,True
+journal-entry-prep-3,Accountants and Auditors,Structured completion,True
+journal-entry-prep-4,Accountants and Auditors,Structured completion,True
+journal-entry-prep-5,Accountants and Auditors,Data analysis & reporting,True
+journal-entry-prep-6,Financial Managers,Criteria-based evaluation,True
+journal-entry-prep-7,Treasurers and Controllers,Reconciliation & exceptions,True
+journal-entry-prep-8,Treasurers and Controllers,Transaction / case package,True
+journal-entry-prep-9,Accountants and Auditors,Reconciliation & exceptions,True
+journal-entry-prep-10,Accountants and Auditors,Transaction / case package,True
+journal-entry-1,Accountants and Auditors,Structured completion,True
+journal-entry-2,Accountants and Auditors,Transaction / case package,True
+journal-entry-3,Accountants and Auditors,Structured completion,True
+journal-entry-4,Accountants and Auditors,Structured completion,True
+journal-entry-5,Accountants and Auditors,Data analysis & reporting,True
+journal-entry-6,Treasurers and Controllers,Transaction / case package,True
+journal-entry-7,Financial Managers,Criteria-based evaluation,True
+anthropics-reconciliation-1,Accountants and Auditors,Reconciliation & exceptions,True
+anthropics-reconciliation-2,Accountants and Auditors,Reconciliation & exceptions,True
+anthropics-reconciliation-3,Accountants and Auditors,Reconciliation & exceptions,True
+anthropics-reconciliation-4,Accountants and Auditors,Reconciliation & exceptions,True
+anthropics-reconciliation-5,Accountants and Auditors,Reconciliation & exceptions,True
+anthropics-reconciliation-6,Accountants and Auditors,Reconciliation & exceptions,True
+anthropics-reconciliation-7,Treasurers and Controllers,Reconciliation & exceptions,True
+anthropics-reconciliation-8,Financial Managers,Data analysis & reporting,True
+sox-testing-2,Accountants and Auditors,Criteria-based evaluation,True
+sox-testing-3,Financial Managers,Criteria-based evaluation,True
+sox-testing-4,Financial Managers,"Process, policy & control design",True
+sox-testing-5,Financial Managers,Criteria-based evaluation,True
+sox-testing-6,Treasurers and Controllers,"Process, policy & control design",True
+client-onboarding-5,Personal Financial Advisors,Transaction / case package,True
+client-onboarding-7,Financial Managers,"Process, policy & control design",True
+client-onboarding-12,Financial Managers,"Process, policy & control design",True
+client-reporting-delivery-1,Financial Managers,"Process, policy & control design",True
+client-reporting-delivery-6,Financial and Investment Analysts,"Process, policy & control design",True
+client-reporting-delivery-7,Tax Preparers,Reconciliation & exceptions,True
+client-reporting-delivery-9,Financial and Investment Analysts,Data analysis & reporting,True
+client-review-prep-1,Personal Financial Advisors,Data analysis & reporting,True
+client-review-prep-2,Personal Financial Advisors,Data analysis & reporting,True
+client-review-prep-3,Personal Financial Advisors,Option evaluation & recommendation,True
+client-review-prep-4,Personal Financial Advisors,Data analysis & reporting,True
+client-review-prep-5,Personal Financial Advisors,Option evaluation & recommendation,True
+client-review-prep-6,Personal Financial Advisors,Criteria-based evaluation,True
+crm-client-lifecycle-6,Personal Financial Advisors,"Process, policy & control design",True
+fee-billing-6,Treasurers and Controllers,Reconciliation & exceptions,True
+fee-billing-11,Financial Managers,Quantitative modeling,True
+fee-billing-12,Financial Managers,Data analysis & reporting,True
+fee-billing-14,Personal Financial Advisors,Criteria-based evaluation,True
+fee-billing-16,Financial Managers,Reconciliation & exceptions,True
+financial-planning-integration-1,Financial Managers,"Process, policy & control design",True
+financial-planning-integration-2,Investment Fund Managers,"Process, policy & control design",True
+financial-planning-integration-4,Personal Financial Advisors,Structured completion,True
+financial-planning-integration-5,Personal Financial Advisors,Reconciliation & exceptions,True
+financial-planning-integration-6,Financial Managers,"Process, policy & control design",True
+financial-planning-integration-7,Financial Managers,"Process, policy & control design",True
+financial-planning-integration-9,Personal Financial Advisors,Data analysis & reporting,True
+financial-planning-workflow-1,Personal Financial Advisors,Quantitative modeling,True
+financial-planning-workflow-2,Personal Financial Advisors,Quantitative modeling,True
+financial-planning-workflow-3,Personal Financial Advisors,Quantitative modeling,True
+financial-planning-workflow-4,Personal Financial Advisors,Option evaluation & recommendation,True
+financial-planning-workflow-5,Personal Financial Advisors,Quantitative modeling,True
+financial-planning-workflow-6,Personal Financial Advisors,Quantitative modeling,True
+financial-planning-workflow-7,Personal Financial Advisors,Option evaluation & recommendation,True
+financial-planning-workflow-8,Personal Financial Advisors,Quantitative modeling,True
+financial-planning-workflow-9,Personal Financial Advisors,Criteria-based evaluation,True
+financial-planning-workflow-10,Personal Financial Advisors,Instruction & presentation,True
+financial-planning-workflow-11,Personal Financial Advisors,Quantitative modeling,True
+financial-planning-workflow-12,Personal Financial Advisors,Quantitative modeling,True
+financial-planning-workflow-13,Personal Financial Advisors,Quantitative modeling,True
+next-best-action-5,Financial Managers,"Process, policy & control design",True
+next-best-action-9,Personal Financial Advisors,"Process, policy & control design",True
+order-management-advisor-2,Investment Fund Managers,Planning & allocation,True
+order-management-advisor-5,Financial Managers,Reconciliation & exceptions,True
+order-management-advisor-7,Investment Fund Managers,Planning & allocation,True
+order-management-advisor-9,Financial Managers,Reconciliation & exceptions,True
+order-management-advisor-10,Personal Financial Advisors,Criteria-based evaluation,True
+portfolio-management-systems-4,Investment Fund Managers,"Process, policy & control design",True
+portfolio-management-systems-5,Investment Fund Managers,Option evaluation & recommendation,True
+portfolio-management-systems-6,Investment Fund Managers,"Process, policy & control design",True
+portfolio-management-systems-7,Personal Financial Advisors,Technical specification & design,True
+portfolio-management-systems-8,Financial Managers,"Process, policy & control design",True
+portfolio-management-systems-9,Personal Financial Advisors,Criteria-based evaluation,True
+portfolio-management-systems-10,Personal Financial Advisors,Reconciliation & exceptions,True
+portfolio-management-systems-11,Accountants and Auditors,Reconciliation & exceptions,True
+portfolio-management-systems-12,Treasurers and Controllers,Reconciliation & exceptions,True
+portfolio-management-systems-14,Financial and Investment Analysts,Technical implementation,True
+portfolio-management-systems-15,Financial Managers,"Process, policy & control design",True
+proposal-generation-1,Personal Financial Advisors,Structured completion,True
+proposal-generation-2,Personal Financial Advisors,Data analysis & reporting,True
+proposal-generation-3,Personal Financial Advisors,Option evaluation & recommendation,True
+proposal-generation-4,Personal Financial Advisors,Option evaluation & recommendation,True
+proposal-generation-5,Personal Financial Advisors,Quantitative modeling,True
+proposal-generation-6,Personal Financial Advisors,Option evaluation & recommendation,True
+proposal-generation-7,Personal Financial Advisors,Quantitative modeling,True
+proposal-generation-10,Personal Financial Advisors,Artifact revision,True
+account-maintenance-2,Personal Financial Advisors,Transaction / case package,True
+account-maintenance-6,Financial Managers,Transaction / case package,True
+account-maintenance-8,Accountants and Auditors,Reconciliation & exceptions,True
+account-maintenance-10,Financial Managers,Structured completion,True
+account-maintenance-11,"Fraud Examiners, Investigators and Analysts",Investigation & adjudication,True
+account-opening-compliance-5,Financial Managers,Criteria-based evaluation,True
+account-transfers-3,Financial Managers,Criteria-based evaluation,True
+account-transfers-4,Personal Financial Advisors,Option evaluation & recommendation,True
+account-transfers-5,Personal Financial Advisors,Quantitative modeling,True
+corporate-actions-6,Accountants and Auditors,Structured completion,True
+corporate-actions-9,Financial Managers,Investigation & adjudication,True
+corporate-actions-10,Personal Financial Advisors,Option evaluation & recommendation,True
+corporate-actions-12,Accountants and Auditors,Reconciliation & exceptions,True
+corporate-actions-14,Financial and Investment Analysts,Data analysis & reporting,True
+joellewis-reconciliation-1,Financial Managers,"Process, policy & control design",True
+joellewis-reconciliation-4,Financial Managers,Reconciliation & exceptions,True
+joellewis-reconciliation-7,Accountants and Auditors,Reconciliation & exceptions,True
+joellewis-reconciliation-8,Financial Managers,Reconciliation & exceptions,True
+joellewis-reconciliation-9,Financial Managers,Reconciliation & exceptions,True
+joellewis-reconciliation-10,Accountants and Auditors,Reconciliation & exceptions,True
+joellewis-reconciliation-11,Financial and Investment Analysts,Reconciliation & exceptions,True
+stp-automation-1,Financial Managers,Data analysis & reporting,True
+stp-automation-2,Financial Managers,"Process, policy & control design",True
+stp-automation-7,Financial Managers,"Process, policy & control design",True
+stp-automation-8,Financial Managers,"Process, policy & control design",True
+stp-automation-11,Financial Managers,"Process, policy & control design",True
+workflow-automation-1,Financial Managers,"Process, policy & control design",True
+workflow-automation-7,Financial Managers,"Process, policy & control design",True
+advertising-compliance-5,Investment Fund Managers,Criteria-based evaluation,True
+advertising-compliance-13,Financial and Investment Analysts,Criteria-based evaluation,True
+advice-standards-4,Personal Financial Advisors,Criteria-based evaluation,True
+advice-standards-5,Financial Managers,Criteria-based evaluation,True
+anti-money-laundering-8,Financial Examiners,Criteria-based evaluation,True
+anti-money-laundering-12,"Fraud Examiners, Investigators and Analysts",Investigation & adjudication,True
+conflicts-of-interest-8,Investment Fund Managers,"Process, policy & control design",True
+fee-disclosure-7,Financial Managers,Criteria-based evaluation,True
+fee-disclosure-10,Personal Financial Advisors,Data analysis & reporting,True
+fiduciary-standards-2,Personal Financial Advisors,Criteria-based evaluation,True
+fiduciary-standards-10,Personal Financial Advisors,"Process, policy & control design",True
+gips-compliance-3,Financial and Investment Analysts,Criteria-based evaluation,True
+gips-compliance-4,Financial and Investment Analysts,Data analysis & reporting,True
+gips-compliance-5,Investment Fund Managers,Criteria-based evaluation,True
+gips-compliance-6,Financial and Investment Analysts,Artifact revision,True
+gips-compliance-14,Accountants and Auditors,Criteria-based evaluation,True
+gips-compliance-15,Accountants and Auditors,Criteria-based evaluation,True
+investment-suitability-1,Personal Financial Advisors,Criteria-based evaluation,True
+investment-suitability-2,Financial Managers,Criteria-based evaluation,True
+investment-suitability-5,Personal Financial Advisors,Criteria-based evaluation,True
+investment-suitability-6,Financial and Investment Analysts,Criteria-based evaluation,True
+investment-suitability-8,Personal Financial Advisors,Criteria-based evaluation,True
+investment-suitability-9,Financial Managers,Criteria-based evaluation,True
+know-your-customer-7,Personal Financial Advisors,Criteria-based evaluation,True
+private-placements-1,Personal Financial Advisors,Criteria-based evaluation,True
+reg-bi-2,Personal Financial Advisors,Option evaluation & recommendation,True
+reg-bi-4,Personal Financial Advisors,Stakeholder communication,True
+regulatory-reporting-10,Financial Managers,Structured completion,True
+market-data-1,Financial Managers,Option evaluation & recommendation,True
+market-data-5,Investment Fund Managers,Option evaluation & recommendation,True
+market-data-7,Financial Quantitative Analysts,Option evaluation & recommendation,True
+market-data-10,Treasurers and Controllers,"Process, policy & control design",True
+market-data-11,Financial Quantitative Analysts,Criteria-based evaluation,True
+reference-data-3,Financial Managers,"Process, policy & control design",True
+reference-data-7,Treasurers and Controllers,"Process, policy & control design",True
+exchange-connectivity-1,Financial Managers,Option evaluation & recommendation,True
+exchange-connectivity-7,Financial and Investment Analysts,Technical specification & design,True
+margin-operations-3,Financial Managers,Criteria-based evaluation,True
+margin-operations-5,Financial Managers,"Process, policy & control design",True
+margin-operations-6,Financial Risk Specialists,Quantitative modeling,True
+margin-operations-8,Loan Officers,Criteria-based evaluation,True
+margin-operations-9,Personal Financial Advisors,Option evaluation & recommendation,True
+margin-operations-10,Personal Financial Advisors,Option evaluation & recommendation,True
+margin-operations-11,Financial Risk Specialists,Quantitative modeling,True
+operational-risk-1,Financial Managers,"Process, policy & control design",True
+operational-risk-2,Financial Managers,"Process, policy & control design",True
+operational-risk-4,Accountants and Auditors,Reconciliation & exceptions,True
+operational-risk-5,Financial Managers,Reconciliation & exceptions,True
+operational-risk-7,Financial Risk Specialists,Criteria-based evaluation,True
+operational-risk-8,Financial Managers,"Process, policy & control design",True
+operational-risk-10,Financial Risk Specialists,Option evaluation & recommendation,True
+operational-risk-15,Accountants and Auditors,Criteria-based evaluation,True
+operational-risk-16,Financial Managers,Investigation & adjudication,True
+order-lifecycle-3,Financial Risk Specialists,Technical specification & design,True
+order-lifecycle-10,Financial Managers,"Process, policy & control design",True
+pre-trade-compliance-7,Investment Fund Managers,"Process, policy & control design",True
+pre-trade-compliance-10,Financial Risk Specialists,Criteria-based evaluation,True
+pre-trade-compliance-11,Personal Financial Advisors,Criteria-based evaluation,True
+settlement-clearing-1,Financial Managers,"Process, policy & control design",True
+settlement-clearing-2,Financial Managers,"Process, policy & control design",True
+settlement-clearing-5,Treasurers and Controllers,Option evaluation & recommendation,True
+settlement-clearing-6,Financial Managers,Reconciliation & exceptions,True
+settlement-clearing-8,Financial Managers,Option evaluation & recommendation,True
+trade-execution-3,Financial Managers,"Process, policy & control design",True
+trade-execution-5,Investment Fund Managers,Planning & allocation,True
+trade-execution-6,Financial and Investment Analysts,Data analysis & reporting,True
+trade-execution-11,Financial Quantitative Analysts,Quantitative modeling,True
+trade-execution-12,Financial Managers,Data analysis & reporting,True
+trade-execution-13,Financial Managers,Option evaluation & recommendation,True
+trade-execution-15,Financial Quantitative Analysts,Quantitative modeling,True
+trade-execution-17,Financial Managers,Option evaluation & recommendation,True
+trade-execution-18,Financial Managers,Criteria-based evaluation,True
+alternatives-1,Financial and Investment Analysts,Quantitative modeling,True
+alternatives-2,Investment Fund Managers,Quantitative modeling,True
+alternatives-3,Investment Fund Managers,Planning & allocation,True
+alternatives-4,Financial Risk Specialists,Criteria-based evaluation,True
+alternatives-5,Investment Fund Managers,Quantitative modeling,True
+alternatives-6,Investment Fund Managers,Quantitative modeling,True
+alternatives-7,Personal Financial Advisors,Quantitative modeling,True
+alternatives-8,Investment Fund Managers,Criteria-based evaluation,True
+alternatives-9,Financial Managers,Data analysis & reporting,True
+asset-allocation-1,Personal Financial Advisors,Quantitative modeling,True
+asset-allocation-3,Investment Fund Managers,Quantitative modeling,True
+asset-allocation-4,Investment Fund Managers,Quantitative modeling,True
+asset-allocation-5,Financial and Investment Analysts,Planning & allocation,True
+asset-allocation-6,Financial Quantitative Analysts,Quantitative modeling,True
+asset-allocation-7,Investment Fund Managers,Quantitative modeling,True
+asset-allocation-8,Investment Fund Managers,Quantitative modeling,True
+asset-allocation-9,Investment Fund Managers,Quantitative modeling,True
+asset-allocation-10,Financial Risk Specialists,Quantitative modeling,True
+asset-allocation-11,Investment Fund Managers,"Process, policy & control design",True
+bet-sizing-1,Investment Fund Managers,Quantitative modeling,True
+bet-sizing-2,Investment Fund Managers,Option evaluation & recommendation,True
+bet-sizing-3,Financial Risk Specialists,Quantitative modeling,True
+bet-sizing-4,Financial Quantitative Analysts,Quantitative modeling,True
+bet-sizing-5,Investment Fund Managers,Quantitative modeling,True
+bet-sizing-7,Financial and Investment Analysts,Quantitative modeling,True
+bet-sizing-8,Personal Financial Advisors,Quantitative modeling,True
+bet-sizing-10,Investment Fund Managers,"Process, policy & control design",True
+commodities-1,Personal Financial Advisors,Quantitative modeling,True
+commodities-2,Financial and Investment Analysts,Data analysis & reporting,True
+commodities-3,Investment Fund Managers,Quantitative modeling,True
+commodities-4,Financial and Investment Analysts,Option evaluation & recommendation,True
+commodities-5,Treasurers and Controllers,Option evaluation & recommendation,True
+commodities-6,Financial and Investment Analysts,Data analysis & reporting,True
+commodities-8,Investment Fund Managers,Option evaluation & recommendation,True
+currencies-and-fx-1,Investment Fund Managers,Option evaluation & recommendation,True
+currencies-and-fx-2,Investment Fund Managers,Quantitative modeling,True
+currencies-and-fx-3,Treasurers and Controllers,Quantitative modeling,True
+currencies-and-fx-4,Financial and Investment Analysts,Option evaluation & recommendation,True
+currencies-and-fx-6,Financial and Investment Analysts,Quantitative modeling,True
+currencies-and-fx-7,Investment Fund Managers,Quantitative modeling,True
+currencies-and-fx-8,Personal Financial Advisors,Quantitative modeling,True
+currencies-and-fx-9,Financial Managers,Option evaluation & recommendation,True
+currencies-and-fx-10,Financial and Investment Analysts,Option evaluation & recommendation,True
+debt-management-1,Personal Financial Advisors,Option evaluation & recommendation,True
+debt-management-2,Loan Officers,Quantitative modeling,True
+debt-management-3,Loan Officers,Quantitative modeling,True
+debt-management-4,Credit Counselors,Option evaluation & recommendation,True
+debt-management-5,Personal Financial Advisors,Option evaluation & recommendation,True
+debt-management-6,Personal Financial Advisors,Quantitative modeling,True
+digital-assets-1,Financial and Investment Analysts,Quantitative modeling,True
+digital-assets-2,Personal Financial Advisors,Option evaluation & recommendation,True
+digital-assets-3,Financial and Investment Analysts,Quantitative modeling,True
+digital-assets-4,Financial Risk Specialists,Criteria-based evaluation,True
+digital-assets-5,Financial Quantitative Analysts,Quantitative modeling,True
+digital-assets-6,Financial and Investment Analysts,Quantitative modeling,True
+digital-assets-7,Financial Risk Specialists,Option evaluation & recommendation,True
+digital-assets-8,Financial Managers,Option evaluation & recommendation,True
+digital-assets-9,Accountants and Auditors,Criteria-based evaluation,True
+diversification-1,Personal Financial Advisors,Quantitative modeling,True
+diversification-2,Investment Fund Managers,Quantitative modeling,True
+diversification-3,Financial Risk Specialists,Quantitative modeling,True
+diversification-4,Investment Fund Managers,Quantitative modeling,True
+diversification-5,Personal Financial Advisors,Quantitative modeling,True
+diversification-6,Financial and Investment Analysts,Quantitative modeling,True
+diversification-7,Financial Quantitative Analysts,Quantitative modeling,True
+diversification-8,Financial and Investment Analysts,Quantitative modeling,True
+diversification-9,Investment Fund Managers,Quantitative modeling,True
+diversification-10,Personal Financial Advisors,Quantitative modeling,True
+emergency-fund-1,Personal Financial Advisors,Quantitative modeling,True
+emergency-fund-2,Credit Counselors,Option evaluation & recommendation,True
+emergency-fund-4,Personal Financial Advisors,Option evaluation & recommendation,True
+emergency-fund-5,Personal Financial Advisors,Quantitative modeling,True
+emergency-fund-7,Personal Financial Advisors,Planning & allocation,True
+emergency-fund-8,Personal Financial Advisors,Quantitative modeling,True
+emergency-fund-9,Personal Financial Advisors,Quantitative modeling,True
+equity-compensation-1,Personal Financial Advisors,Quantitative modeling,True
+equity-compensation-2,Personal Financial Advisors,Option evaluation & recommendation,True
+equity-compensation-3,Personal Financial Advisors,Quantitative modeling,True
+equity-compensation-4,Accountants and Auditors,Option evaluation & recommendation,True
+equity-compensation-5,Personal Financial Advisors,Option evaluation & recommendation,True
+equity-compensation-6,Personal Financial Advisors,Option evaluation & recommendation,True
+equity-compensation-7,Personal Financial Advisors,Option evaluation & recommendation,True
+equity-compensation-8,Personal Financial Advisors,"Process, policy & control design",True
+equity-compensation-9,Personal Financial Advisors,Option evaluation & recommendation,True
+equity-compensation-10,Personal Financial Advisors,Planning & allocation,True
+equity-compensation-11,Personal Financial Advisors,Criteria-based evaluation,True
+estate-gifting-1,Personal Financial Advisors,Quantitative modeling,True
+estate-gifting-2,Personal Financial Advisors,Option evaluation & recommendation,True
+estate-gifting-3,Personal Financial Advisors,Planning & allocation,True
+estate-gifting-4,Personal Financial Advisors,Quantitative modeling,True
+estate-gifting-5,Personal Financial Advisors,Option evaluation & recommendation,True
+estate-gifting-6,Personal Financial Advisors,Quantitative modeling,True
+estate-gifting-7,Financial Managers,Reconciliation & exceptions,True
+estate-gifting-8,Personal Financial Advisors,Option evaluation & recommendation,True
+estate-gifting-9,Personal Financial Advisors,Option evaluation & recommendation,True
+estate-gifting-10,Personal Financial Advisors,Criteria-based evaluation,True
+factor-investing-1,Financial and Investment Analysts,Quantitative modeling,True
+factor-investing-2,Financial and Investment Analysts,Quantitative modeling,True
+factor-investing-3,Investment Fund Managers,Option evaluation & recommendation,True
+factor-investing-4,Investment Fund Managers,Quantitative modeling,True
+factor-investing-5,Financial Risk Specialists,Data analysis & reporting,True
+factor-investing-6,Financial Quantitative Analysts,Criteria-based evaluation,True
+factor-investing-7,Investment Fund Managers,Criteria-based evaluation,True
+factor-investing-8,Investment Fund Managers,Criteria-based evaluation,True
+finance-psychology-1,Personal Financial Advisors,Stakeholder communication,True
+finance-psychology-2,Personal Financial Advisors,Option evaluation & recommendation,True
+finance-psychology-3,Personal Financial Advisors,Option evaluation & recommendation,True
+finance-psychology-4,Personal Financial Advisors,Option evaluation & recommendation,True
+finance-psychology-5,Personal Financial Advisors,Criteria-based evaluation,True
+finance-psychology-6,Personal Financial Advisors,Criteria-based evaluation,True
+finance-psychology-7,Personal Financial Advisors,"Process, policy & control design",True
+finance-psychology-8,Personal Financial Advisors,Planning & allocation,True
+finance-psychology-9,Personal Financial Advisors,Option evaluation & recommendation,True
+finance-psychology-11,Personal Financial Advisors,Stakeholder communication,True
+finance-psychology-12,Personal Financial Advisors,Stakeholder communication,True
+finance-psychology-13,Personal Financial Advisors,Stakeholder communication,True
+finance-psychology-14,Personal Financial Advisors,"Process, policy & control design",True
+finance-psychology-15,Personal Financial Advisors,Option evaluation & recommendation,True
+fixed-income-municipal-1,Personal Financial Advisors,Quantitative modeling,True
+fixed-income-municipal-2,Personal Financial Advisors,Quantitative modeling,True
+fixed-income-municipal-3,Credit Analysts,Criteria-based evaluation,True
+fixed-income-municipal-4,Credit Analysts,Criteria-based evaluation,True
+fixed-income-municipal-5,Investment Fund Managers,Option evaluation & recommendation,True
+fixed-income-municipal-6,Financial and Investment Analysts,Option evaluation & recommendation,True
+fixed-income-municipal-7,Personal Financial Advisors,Option evaluation & recommendation,True
+fixed-income-municipal-8,Personal Financial Advisors,Quantitative modeling,True
+fixed-income-municipal-9,Personal Financial Advisors,Criteria-based evaluation,True
+fixed-income-municipal-10,Credit Analysts,Criteria-based evaluation,True
+fixed-income-municipal-11,Investment Fund Managers,Option evaluation & recommendation,True
+fixed-income-sovereign-1,Investment Fund Managers,Quantitative modeling,True
+fixed-income-sovereign-3,Financial Risk Specialists,Quantitative modeling,True
+fixed-income-sovereign-4,Financial and Investment Analysts,Quantitative modeling,True
+fixed-income-sovereign-5,Financial and Investment Analysts,Quantitative modeling,True
+fixed-income-sovereign-6,Financial Risk Specialists,Quantitative modeling,True
+fixed-income-sovereign-7,Financial and Investment Analysts,Quantitative modeling,True
+fixed-income-sovereign-9,Personal Financial Advisors,Quantitative modeling,True
+fixed-income-sovereign-10,Treasurers and Controllers,Option evaluation & recommendation,True
+fixed-income-sovereign-11,Financial Quantitative Analysts,Criteria-based evaluation,True
+fixed-income-sovereign-12,Accountants and Auditors,Quantitative modeling,True
+fixed-income-structured-1,Investment Fund Managers,Quantitative modeling,True
+fixed-income-structured-2,Financial Quantitative Analysts,Quantitative modeling,True
+fixed-income-structured-3,Credit Analysts,Quantitative modeling,True
+fixed-income-structured-5,Financial and Investment Analysts,Quantitative modeling,True
+fixed-income-structured-6,Financial Risk Specialists,Quantitative modeling,True
+fixed-income-structured-7,Personal Financial Advisors,Option evaluation & recommendation,True
+fixed-income-structured-8,Accountants and Auditors,Quantitative modeling,True
+forward-risk-1,Financial Risk Specialists,Quantitative modeling,True
+forward-risk-2,Investment Fund Managers,Quantitative modeling,True
+forward-risk-3,Financial Managers,Quantitative modeling,True
+forward-risk-4,Financial Quantitative Analysts,Quantitative modeling,True
+forward-risk-5,Financial Risk Specialists,Quantitative modeling,True
+forward-risk-6,Financial Risk Specialists,Quantitative modeling,True
+forward-risk-7,Personal Financial Advisors,Quantitative modeling,True
+forward-risk-8,Financial Risk Specialists,Quantitative modeling,True
+forward-risk-9,Financial Risk Specialists,Quantitative modeling,True
+fund-vehicles-1,Personal Financial Advisors,Quantitative modeling,True
+fund-vehicles-2,Personal Financial Advisors,Quantitative modeling,True
+fund-vehicles-4,Investment Fund Managers,Option evaluation & recommendation,True
+fund-vehicles-5,Personal Financial Advisors,Quantitative modeling,True
+fund-vehicles-6,Investment Fund Managers,Option evaluation & recommendation,True
+fund-vehicles-7,Financial and Investment Analysts,Option evaluation & recommendation,True
+fund-vehicles-8,Financial and Investment Analysts,Criteria-based evaluation,True
+fund-vehicles-9,Investment Fund Managers,Option evaluation & recommendation,True
+historical-risk-1,Financial and Investment Analysts,Data analysis & reporting,True
+historical-risk-2,Financial and Investment Analysts,Data analysis & reporting,True
+historical-risk-3,Financial Risk Specialists,Data analysis & reporting,True
+historical-risk-4,Financial and Investment Analysts,Data analysis & reporting,True
+historical-risk-5,Financial and Investment Analysts,Data analysis & reporting,True
+historical-risk-6,Personal Financial Advisors,Data analysis & reporting,True
+historical-risk-7,Investment Fund Managers,Data analysis & reporting,True
+historical-risk-8,Treasurers and Controllers,Criteria-based evaluation,True
+historical-risk-9,Financial Quantitative Analysts,Quantitative modeling,True
+insurance-planning-1,Personal Financial Advisors,Quantitative modeling,True
+insurance-planning-2,Personal Financial Advisors,Option evaluation & recommendation,True
+insurance-planning-3,Personal Financial Advisors,Quantitative modeling,True
+insurance-planning-4,Personal Financial Advisors,Option evaluation & recommendation,True
+insurance-planning-5,Personal Financial Advisors,Option evaluation & recommendation,True
+insurance-planning-6,Personal Financial Advisors,Criteria-based evaluation,True
+insurance-planning-7,Personal Financial Advisors,Criteria-based evaluation,True
+insurance-planning-10,Personal Financial Advisors,Option evaluation & recommendation,True
+insurance-planning-11,Personal Financial Advisors,Quantitative modeling,True
+investment-policy-1,Personal Financial Advisors,"Process, policy & control design",True
+investment-policy-2,Financial and Investment Analysts,Option evaluation & recommendation,True
+investment-policy-3,Investment Fund Managers,"Process, policy & control design",True
+investment-policy-4,Investment Fund Managers,"Process, policy & control design",True
+investment-policy-5,Investment Fund Managers,"Process, policy & control design",True
+investment-policy-6,Financial and Investment Analysts,"Process, policy & control design",True
+investment-policy-7,Personal Financial Advisors,"Process, policy & control design",True
+lending-1,Loan Officers,Quantitative modeling,True
+lending-2,Loan Officers,Option evaluation & recommendation,True
+lending-3,Credit Counselors,Option evaluation & recommendation,True
+lending-4,Loan Officers,Quantitative modeling,True
+lending-5,Personal Financial Advisors,Quantitative modeling,True
+lending-6,Loan Officers,Criteria-based evaluation,True
+lending-7,Loan Officers,Quantitative modeling,True
+lending-8,Financial and Investment Analysts,Quantitative modeling,True
+lending-9,Loan Officers,Quantitative modeling,True
+lending-10,Loan Officers,Quantitative modeling,True
+lending-11,Loan Officers,Option evaluation & recommendation,True
+performance-attribution-1,Investment Fund Managers,Data analysis & reporting,True
+performance-attribution-2,Financial and Investment Analysts,Data analysis & reporting,True
+performance-attribution-3,Financial and Investment Analysts,Data analysis & reporting,True
+performance-attribution-4,Investment Fund Managers,Data analysis & reporting,True
+performance-attribution-5,Investment Fund Managers,Data analysis & reporting,True
+performance-attribution-6,Financial and Investment Analysts,Quantitative modeling,True
+performance-attribution-7,Personal Financial Advisors,Data analysis & reporting,True
+performance-attribution-8,Investment Fund Managers,Data analysis & reporting,True
+performance-metrics-1,Financial and Investment Analysts,Data analysis & reporting,True
+performance-metrics-2,Financial and Investment Analysts,Data analysis & reporting,True
+performance-metrics-3,Personal Financial Advisors,Option evaluation & recommendation,True
+performance-metrics-4,Investment Fund Managers,Data analysis & reporting,True
+performance-metrics-5,Financial and Investment Analysts,Data analysis & reporting,True
+performance-metrics-6,Investment Fund Managers,Data analysis & reporting,True
+performance-metrics-7,Financial and Investment Analysts,Data analysis & reporting,True
+performance-metrics-8,Financial and Investment Analysts,Quantitative modeling,True
+performance-reporting-1,Personal Financial Advisors,Data analysis & reporting,True
+performance-reporting-2,Financial and Investment Analysts,Data analysis & reporting,True
+performance-reporting-3,Financial and Investment Analysts,Data analysis & reporting,True
+performance-reporting-4,Financial Risk Specialists,Data analysis & reporting,True
+performance-reporting-5,Financial and Investment Analysts,Data analysis & reporting,True
+performance-reporting-6,Financial and Investment Analysts,Data analysis & reporting,True
+performance-reporting-7,Personal Financial Advisors,Quantitative modeling,True
+performance-reporting-9,Investment Fund Managers,Data analysis & reporting,True
+performance-reporting-10,Financial and Investment Analysts,Criteria-based evaluation,True
+rebalancing-1,Personal Financial Advisors,Data analysis & reporting,True
+rebalancing-2,Investment Fund Managers,"Process, policy & control design",True
+rebalancing-3,Personal Financial Advisors,Option evaluation & recommendation,True
+rebalancing-4,Personal Financial Advisors,Option evaluation & recommendation,True
+rebalancing-5,Personal Financial Advisors,Planning & allocation,True
+rebalancing-6,Personal Financial Advisors,Quantitative modeling,True
+rebalancing-7,Financial Quantitative Analysts,Quantitative modeling,True
+rebalancing-9,Personal Financial Advisors,Data analysis & reporting,True
+rebalancing-10,Investment Fund Managers,Planning & allocation,True
+retirement-decumulation-1,Personal Financial Advisors,Quantitative modeling,True
+retirement-decumulation-2,Personal Financial Advisors,Quantitative modeling,True
+retirement-decumulation-3,Personal Financial Advisors,Criteria-based evaluation,True
+retirement-decumulation-4,Personal Financial Advisors,Quantitative modeling,True
+retirement-decumulation-5,Personal Financial Advisors,Quantitative modeling,True
+retirement-decumulation-6,Personal Financial Advisors,Quantitative modeling,True
+retirement-decumulation-7,Personal Financial Advisors,"Process, policy & control design",True
+retirement-decumulation-8,Personal Financial Advisors,Option evaluation & recommendation,True
+retirement-decumulation-9,Personal Financial Advisors,Quantitative modeling,True
+retirement-decumulation-10,Personal Financial Advisors,Quantitative modeling,True
+savings-goals-1,Personal Financial Advisors,Quantitative modeling,True
+savings-goals-2,Personal Financial Advisors,Quantitative modeling,True
+savings-goals-3,Credit Counselors,Quantitative modeling,True
+savings-goals-4,Personal Financial Advisors,Planning & allocation,True
+savings-goals-5,Personal Financial Advisors,Quantitative modeling,True
+savings-goals-6,Personal Financial Advisors,Quantitative modeling,True
+savings-goals-7,Personal Financial Advisors,Quantitative modeling,True
+savings-goals-8,Personal Financial Advisors,Quantitative modeling,True
+tax-efficiency-1,Personal Financial Advisors,Quantitative modeling,True
+tax-efficiency-2,Investment Fund Managers,Quantitative modeling,True
+tax-efficiency-3,Personal Financial Advisors,Option evaluation & recommendation,True
+tax-efficiency-4,Personal Financial Advisors,Quantitative modeling,True
+tax-efficiency-5,Personal Financial Advisors,Planning & allocation,True
+tax-efficiency-6,Personal Financial Advisors,Option evaluation & recommendation,True
+tax-efficiency-7,Accountants and Auditors,Quantitative modeling,True
+tax-efficiency-8,Personal Financial Advisors,Option evaluation & recommendation,True
+tax-loss-harvesting-1,Personal Financial Advisors,Quantitative modeling,True
+tax-loss-harvesting-2,Investment Fund Managers,Option evaluation & recommendation,True
+tax-loss-harvesting-3,Personal Financial Advisors,Option evaluation & recommendation,True
+tax-loss-harvesting-4,Accountants and Auditors,Criteria-based evaluation,True
+tax-loss-harvesting-5,Accountants and Auditors,Quantitative modeling,True
+tax-loss-harvesting-6,Investment Fund Managers,Planning & allocation,True
+tax-loss-harvesting-7,Financial and Investment Analysts,Planning & allocation,True
+tax-loss-harvesting-8,Personal Financial Advisors,Quantitative modeling,True
+tax-loss-harvesting-9,Personal Financial Advisors,Criteria-based evaluation,True
+tax-loss-harvesting-10,Personal Financial Advisors,Criteria-based evaluation,True
+tax-loss-harvesting-11,Personal Financial Advisors,Reconciliation & exceptions,True
+tax-loss-harvesting-12,Personal Financial Advisors,Data analysis & reporting,True
+volatility-modeling-1,Financial Risk Specialists,Quantitative modeling,True
+volatility-modeling-3,Financial Quantitative Analysts,Quantitative modeling,True
+volatility-modeling-4,Investment Fund Managers,Quantitative modeling,True
+volatility-modeling-5,Financial Quantitative Analysts,Quantitative modeling,True
+volatility-modeling-6,Financial Risk Specialists,Option evaluation & recommendation,True
+volatility-modeling-7,Financial and Investment Analysts,Reconciliation & exceptions,True
+volatility-modeling-8,Treasurers and Controllers,Quantitative modeling,True
+volatility-modeling-9,Financial Risk Specialists,Quantitative modeling,True
+finance-sentiment-1,Financial and Investment Analysts,Data analysis & reporting,False
+finance-sentiment-2,Investment Fund Managers,Data analysis & reporting,False
+finance-sentiment-6,Financial and Investment Analysts,Data analysis & reporting,False
+finance-sentiment-8,Financial Risk Specialists,Data analysis & reporting,False
+fintel-data-1,Financial and Investment Analysts,Data analysis & reporting,False
+fintel-data-2,Investment Fund Managers,Option evaluation & recommendation,False
+fintel-data-4,Financial Risk Specialists,Data analysis & reporting,False
+fintel-data-5,Investment Fund Managers,Data analysis & reporting,False
+fintel-data-8,Financial and Investment Analysts,Research & source synthesis,False
+fintel-data-9,Financial and Investment Analysts,Reconciliation & exceptions,False
+fintel-data-10,Financial Quantitative Analysts,Data analysis & reporting,False
+fintel-data-11,Investment Fund Managers,Data analysis & reporting,False
+fintel-data-12,Credit Analysts,Data analysis & reporting,False
+hormuz-strait-3,Insurance Underwriters,Criteria-based evaluation,False
+hormuz-strait-7,Financial and Investment Analysts,Data analysis & reporting,False
+hormuz-strait-9,Financial Risk Specialists,Data analysis & reporting,False
+hyperliquid-reader-3,Financial Quantitative Analysts,Data analysis & reporting,False
+hyperliquid-reader-5,Financial and Investment Analysts,Data analysis & reporting,False
+hyperliquid-reader-6,Financial Risk Specialists,Data analysis & reporting,False
+hyperliquid-reader-7,Financial and Investment Analysts,Data analysis & reporting,False
+hyperliquid-reader-8,Investment Fund Managers,Data analysis & reporting,False
+tradingview-mcp-1,Financial and Investment Analysts,Data analysis & reporting,False
+tradingview-mcp-2,Investment Fund Managers,Criteria-based evaluation,False
+tradingview-mcp-3,Financial Quantitative Analysts,Quantitative modeling,False
+tradingview-mcp-4,Financial and Investment Analysts,Data analysis & reporting,False
+tradingview-mcp-6,Financial and Investment Analysts,Data analysis & reporting,False
+tradingview-mcp-9,Financial and Investment Analysts,Data analysis & reporting,False
+tradingview-mcp-10,Financial and Investment Analysts,Data analysis & reporting,False
+tradingview-reader-2,Investment Fund Managers,Criteria-based evaluation,False
+tradingview-reader-3,Financial Quantitative Analysts,Data analysis & reporting,False
+tradingview-reader-4,Financial and Investment Analysts,Data analysis & reporting,False
+tradingview-reader-6,Financial Risk Specialists,Data analysis & reporting,False
+tradingview-reader-7,Financial and Investment Analysts,Research & source synthesis,False
+tradingview-reader-8,Financial and Investment Analysts,Data analysis & reporting,False
+etf-premium-2,Investment Fund Managers,Option evaluation & recommendation,True
+etf-premium-3,Financial and Investment Analysts,Data analysis & reporting,True
+etf-premium-4,Financial and Investment Analysts,Data analysis & reporting,True
+etf-premium-5,Financial Quantitative Analysts,Quantitative modeling,True
+options-payoff-3,Financial and Investment Analysts,Option evaluation & recommendation,True
+options-payoff-4,Personal Financial Advisors,Quantitative modeling,True
+options-payoff-5,Investment Fund Managers,Quantitative modeling,True
+options-payoff-6,Personal Financial Advisors,Quantitative modeling,True
+options-payoff-7,Financial Risk Specialists,Quantitative modeling,False
+saas-valuation-compression-1,Investment Fund Managers,Quantitative modeling,True
+saas-valuation-compression-2,Treasurers and Controllers,Quantitative modeling,True
+saas-valuation-compression-3,Treasurers and Controllers,Data analysis & reporting,True
+saas-valuation-compression-4,Financial and Investment Analysts,Quantitative modeling,True
+saas-valuation-compression-5,Financial Managers,Quantitative modeling,True
+saas-valuation-compression-6,Financial and Investment Analysts,Quantitative modeling,True
+saas-valuation-compression-7,Financial and Investment Analysts,Data analysis & reporting,True
+stock-correlation-1,Financial and Investment Analysts,Data analysis & reporting,True
+stock-correlation-3,Financial Risk Specialists,Quantitative modeling,True
+stock-correlation-4,Investment Fund Managers,Data analysis & reporting,True
+stock-correlation-5,Financial Risk Specialists,Data analysis & reporting,True
+stock-correlation-6,Financial and Investment Analysts,Data analysis & reporting,True
+stock-correlation-7,Financial Quantitative Analysts,Data analysis & reporting,True
+stock-liquidity-1,Investment Fund Managers,Data analysis & reporting,True
+stock-liquidity-3,Financial Risk Specialists,Data analysis & reporting,True
+stock-liquidity-4,Financial and Investment Analysts,Data analysis & reporting,True
+stock-liquidity-5,Financial Quantitative Analysts,Quantitative modeling,True
+stock-liquidity-7,Treasurers and Controllers,Quantitative modeling,True
+stock-liquidity-8,Personal Financial Advisors,Quantitative modeling,True
+skill-creator-5,Financial and Investment Analysts,Criteria-based evaluation,False
+discord-reader-1,Financial and Investment Analysts,Research & source synthesis,False
+discord-reader-3,Financial Quantitative Analysts,Data analysis & reporting,False
+discord-reader-5,Financial and Investment Analysts,Data analysis & reporting,False
+discord-reader-6,Financial Examiners,Investigation & adjudication,False
+linkedin-reader-1,Financial and Investment Analysts,Research & source synthesis,False
+linkedin-reader-2,Investment Fund Managers,Research & source synthesis,False
+linkedin-reader-5,Financial Quantitative Analysts,Criteria-based evaluation,False
+opencli-reader-1,Financial and Investment Analysts,Data analysis & reporting,False
+opencli-reader-3,Financial and Investment Analysts,Research & source synthesis,False
+opencli-reader-4,Financial and Investment Analysts,Data analysis & reporting,False
+opencli-reader-5,Financial Quantitative Analysts,Option evaluation & recommendation,False
+opencli-reader-6,Financial Quantitative Analysts,Research & source synthesis,False
+opencli-reader-10,Financial and Investment Analysts,Research & source synthesis,False
+telegram-reader-1,Financial and Investment Analysts,Research & source synthesis,False
+telegram-reader-3,Financial and Investment Analysts,Research & source synthesis,False
+telegram-reader-4,Financial Quantitative Analysts,Structured completion,False
+telegram-reader-5,Financial and Investment Analysts,Research & source synthesis,False
+twitter-reader-1,Financial and Investment Analysts,Research & source synthesis,False
+twitter-reader-2,Investment Fund Managers,Research & source synthesis,False
+twitter-reader-3,Financial and Investment Analysts,Research & source synthesis,False
+twitter-reader-5,Financial and Investment Analysts,Criteria-based evaluation,False
+twitter-reader-6,Financial and Investment Analysts,Research & source synthesis,False
+twitter-reader-8,Financial and Investment Analysts,Research & source synthesis,False
+twitter-reader-9,Personal Financial Advisors,Research & source synthesis,False
+twitter-reader-10,Financial and Investment Analysts,Research & source synthesis,False
+yc-reader-1,Financial and Investment Analysts,Research & source synthesis,False
+yc-reader-9,Financial and Investment Analysts,Research & source synthesis,False
+startup-analysis-1,Investment Fund Managers,Option evaluation & recommendation,True
+generative-ui-1,Financial and Investment Analysts,Data analysis & reporting,False
+audit-support-2,Compliance Managers,"Process, policy & control design",True
+advisor-dashboards-4,Compliance Managers,Data analysis & reporting,True
+data-quality-3,Compliance Managers,Criteria-based evaluation,True
+data-quality-9,Compliance Officers,Reconciliation & exceptions,True
+kyc-doc-parse-1,Compliance Officers,Structured completion,True
+kyc-doc-parse-2,Compliance Officers,Structured completion,True
+kyc-doc-parse-3,Compliance Officers,Structured completion,True
+kyc-doc-parse-4,Compliance Officers,Structured completion,True
+kyc-doc-parse-5,Compliance Officers,Structured completion,True
+kyc-doc-parse-6,Compliance Officers,Structured completion,True
+kyc-rules-1,Compliance Officers,Criteria-based evaluation,True
+kyc-rules-2,Compliance Managers,Criteria-based evaluation,True
+kyc-rules-3,Compliance Officers,Criteria-based evaluation,True
+kyc-rules-4,Compliance Officers,Criteria-based evaluation,True
+kyc-rules-5,Compliance Officers,Criteria-based evaluation,True
+kyc-rules-6,Compliance Managers,Criteria-based evaluation,True
+kyc-rules-7,Compliance Officers,Criteria-based evaluation,True
+client-report-4,Compliance Officers,Criteria-based evaluation,True
+investment-proposal-9,Compliance Managers,Criteria-based evaluation,True
+sox-testing-1,Compliance Managers,Planning & allocation,True
+client-onboarding-4,Compliance Officers,"Process, policy & control design",True
+client-onboarding-8,Compliance Managers,"Process, policy & control design",True
+client-onboarding-13,Compliance Officers,Criteria-based evaluation,True
+client-reporting-delivery-8,Compliance Managers,Criteria-based evaluation,True
+client-review-prep-7,Compliance Managers,Criteria-based evaluation,True
+crm-client-lifecycle-3,Compliance Managers,"Process, policy & control design",True
+fee-billing-7,Compliance Managers,Criteria-based evaluation,True
+fee-billing-8,Compliance Officers,Criteria-based evaluation,True
+fee-billing-9,Compliance Managers,Criteria-based evaluation,True
+fee-billing-15,Compliance Officers,Criteria-based evaluation,True
+financial-planning-integration-8,Compliance Managers,"Process, policy & control design",True
+next-best-action-4,Compliance Managers,"Process, policy & control design",True
+order-management-advisor-4,Compliance Managers,"Process, policy & control design",True
+order-management-advisor-11,Compliance Managers,Criteria-based evaluation,True
+order-management-advisor-12,Compliance Officers,Criteria-based evaluation,True
+proposal-generation-8,Compliance Managers,Criteria-based evaluation,True
+account-maintenance-14,Compliance Officers,Criteria-based evaluation,True
+account-maintenance-16,Compliance Officers,Criteria-based evaluation,True
+account-opening-compliance-1,Compliance Managers,"Process, policy & control design",True
+account-opening-compliance-2,Compliance Managers,"Process, policy & control design",True
+account-opening-compliance-3,Compliance Officers,Investigation & adjudication,True
+account-opening-compliance-4,Compliance Officers,Criteria-based evaluation,True
+account-opening-compliance-6,Compliance Officers,Criteria-based evaluation,True
+account-opening-compliance-7,Compliance Managers,"Process, policy & control design",True
+account-opening-compliance-8,Compliance Managers,"Process, policy & control design",True
+account-opening-compliance-9,Compliance Managers,"Process, policy & control design",True
+account-opening-compliance-10,Compliance Managers,Criteria-based evaluation,True
+account-opening-compliance-11,Compliance Managers,Criteria-based evaluation,True
+account-opening-compliance-12,Compliance Officers,Criteria-based evaluation,True
+account-opening-workflow-4,Compliance Officers,Criteria-based evaluation,True
+account-opening-workflow-6,Compliance Managers,"Process, policy & control design",True
+account-transfers-10,Compliance Officers,Criteria-based evaluation,True
+joellewis-reconciliation-12,Compliance Managers,Criteria-based evaluation,True
+stp-automation-10,Compliance Managers,"Process, policy & control design",True
+workflow-automation-2,Compliance Officers,"Process, policy & control design",True
+workflow-automation-11,Compliance Managers,"Process, policy & control design",True
+advertising-compliance-1,Compliance Managers,Criteria-based evaluation,True
+advertising-compliance-3,Compliance Managers,Criteria-based evaluation,True
+advertising-compliance-4,Compliance Managers,Criteria-based evaluation,True
+advertising-compliance-6,Compliance Managers,Criteria-based evaluation,True
+advertising-compliance-9,Compliance Officers,Criteria-based evaluation,True
+advertising-compliance-10,Compliance Officers,Criteria-based evaluation,True
+advertising-compliance-11,Compliance Managers,"Process, policy & control design",True
+advice-standards-3,Compliance Managers,Criteria-based evaluation,True
+advice-standards-8,Compliance Officers,Criteria-based evaluation,True
+advice-standards-9,Compliance Officers,Criteria-based evaluation,True
+anti-money-laundering-1,Compliance Officers,Investigation & adjudication,True
+anti-money-laundering-2,Compliance Officers,Investigation & adjudication,True
+anti-money-laundering-3,Compliance Officers,Investigation & adjudication,True
+anti-money-laundering-4,Compliance Officers,Criteria-based evaluation,True
+anti-money-laundering-5,Compliance Officers,Criteria-based evaluation,True
+anti-money-laundering-6,Compliance Officers,Criteria-based evaluation,True
+anti-money-laundering-7,Compliance Managers,"Process, policy & control design",True
+anti-money-laundering-9,Compliance Managers,Planning & allocation,True
+anti-money-laundering-11,Compliance Officers,Investigation & adjudication,True
+anti-money-laundering-13,Compliance Managers,"Process, policy & control design",True
+books-and-records-1,Compliance Managers,"Process, policy & control design",True
+books-and-records-2,Compliance Officers,Reconciliation & exceptions,True
+books-and-records-3,Compliance Managers,"Process, policy & control design",True
+books-and-records-4,Compliance Officers,"Process, policy & control design",True
+books-and-records-5,Compliance Managers,"Process, policy & control design",True
+books-and-records-7,Compliance Managers,"Process, policy & control design",True
+books-and-records-9,Compliance Officers,Reconciliation & exceptions,True
+client-disclosures-1,Compliance Managers,"Process, policy & control design",True
+client-disclosures-2,Compliance Managers,Criteria-based evaluation,True
+client-disclosures-3,Compliance Managers,Criteria-based evaluation,True
+client-disclosures-4,Compliance Managers,Criteria-based evaluation,True
+client-disclosures-5,Compliance Officers,Investigation & adjudication,True
+client-disclosures-6,Compliance Officers,Research & source synthesis,True
+client-disclosures-7,Compliance Managers,Investigation & adjudication,True
+client-disclosures-8,Compliance Officers,Criteria-based evaluation,True
+client-disclosures-9,Compliance Managers,Criteria-based evaluation,True
+client-disclosures-10,Compliance Managers,Criteria-based evaluation,True
+client-disclosures-11,Compliance Managers,"Process, policy & control design",True
+client-disclosures-12,Compliance Officers,Research & source synthesis,True
+client-disclosures-13,Compliance Managers,Criteria-based evaluation,True
+conflicts-of-interest-1,Compliance Managers,Criteria-based evaluation,True
+conflicts-of-interest-2,Compliance Managers,Option evaluation & recommendation,True
+conflicts-of-interest-3,Compliance Managers,Option evaluation & recommendation,True
+conflicts-of-interest-6,Compliance Managers,Criteria-based evaluation,True
+conflicts-of-interest-7,Compliance Managers,Investigation & adjudication,True
+conflicts-of-interest-9,Compliance Officers,Criteria-based evaluation,True
+conflicts-of-interest-10,Compliance Managers,Option evaluation & recommendation,True
+conflicts-of-interest-11,Compliance Managers,Criteria-based evaluation,True
+examination-readiness-1,Compliance Managers,Criteria-based evaluation,True
+examination-readiness-2,Compliance Managers,"Process, policy & control design",True
+examination-readiness-3,Compliance Officers,Criteria-based evaluation,True
+examination-readiness-4,Compliance Managers,Criteria-based evaluation,True
+examination-readiness-5,Compliance Managers,Criteria-based evaluation,True
+examination-readiness-7,Compliance Managers,Planning & allocation,True
+examination-readiness-8,Compliance Managers,Criteria-based evaluation,True
+fee-disclosure-1,Compliance Managers,Criteria-based evaluation,True
+fee-disclosure-2,Compliance Managers,Criteria-based evaluation,True
+fee-disclosure-3,Compliance Officers,Criteria-based evaluation,True
+fee-disclosure-4,Compliance Managers,Criteria-based evaluation,True
+fee-disclosure-5,Compliance Officers,Criteria-based evaluation,True
+fee-disclosure-6,Compliance Managers,Criteria-based evaluation,True
+fee-disclosure-11,Compliance Managers,Criteria-based evaluation,True
+fiduciary-standards-1,Compliance Managers,Criteria-based evaluation,True
+fiduciary-standards-3,Compliance Managers,Criteria-based evaluation,True
+fiduciary-standards-8,Compliance Managers,"Process, policy & control design",True
+fiduciary-standards-9,Compliance Managers,Criteria-based evaluation,True
+fiduciary-standards-11,Compliance Managers,Criteria-based evaluation,True
+gips-compliance-2,Compliance Managers,"Process, policy & control design",True
+gips-compliance-8,Compliance Managers,Investigation & adjudication,True
+gips-compliance-10,Compliance Managers,Criteria-based evaluation,True
+gips-compliance-12,Compliance Managers,Criteria-based evaluation,True
+gips-compliance-13,Compliance Managers,"Process, policy & control design",True
+investment-suitability-3,Compliance Officers,Criteria-based evaluation,True
+investment-suitability-4,Compliance Managers,"Process, policy & control design",True
+investment-suitability-11,Compliance Officers,Criteria-based evaluation,True
+know-your-customer-1,Compliance Officers,Criteria-based evaluation,True
+know-your-customer-2,Compliance Officers,Criteria-based evaluation,True
+know-your-customer-3,Compliance Officers,Criteria-based evaluation,True
+know-your-customer-4,Compliance Officers,Criteria-based evaluation,True
+know-your-customer-5,Compliance Officers,Criteria-based evaluation,True
+know-your-customer-6,Compliance Officers,Criteria-based evaluation,True
+know-your-customer-8,Compliance Officers,Criteria-based evaluation,True
+know-your-customer-9,Compliance Managers,"Process, policy & control design",True
+know-your-customer-10,Compliance Managers,"Process, policy & control design",True
+privacy-data-security-1,Compliance Managers,Criteria-based evaluation,True
+privacy-data-security-2,Compliance Managers,"Process, policy & control design",True
+privacy-data-security-3,Compliance Managers,Investigation & adjudication,True
+privacy-data-security-5,Compliance Managers,Criteria-based evaluation,True
+privacy-data-security-13,Compliance Managers,"Process, policy & control design",True
+privacy-data-security-14,Compliance Managers,Investigation & adjudication,True
+private-placements-4,Compliance Managers,"Process, policy & control design",True
+private-placements-6,Compliance Officers,Criteria-based evaluation,True
+private-placements-11,Compliance Managers,Criteria-based evaluation,True
+reg-bi-3,Compliance Officers,Criteria-based evaluation,True
+reg-bi-6,Compliance Managers,Criteria-based evaluation,True
+reg-bi-7,Compliance Managers,"Process, policy & control design",True
+reg-bi-9,Compliance Managers,Criteria-based evaluation,True
+reg-bi-11,Compliance Officers,Investigation & adjudication,True
+regulatory-reporting-1,Compliance Managers,Structured completion,True
+regulatory-reporting-2,Compliance Managers,Criteria-based evaluation,True
+regulatory-reporting-5,Compliance Managers,Structured completion,True
+regulatory-reporting-6,Compliance Managers,Structured completion,True
+regulatory-reporting-11,Compliance Officers,Reconciliation & exceptions,True
+regulatory-reporting-12,Compliance Managers,Investigation & adjudication,True
+regulatory-reporting-17,Compliance Managers,Criteria-based evaluation,True
+regulatory-reporting-18,Compliance Managers,Structured completion,True
+regulatory-reporting-19,Compliance Officers,Structured completion,True
+regulatory-reporting-20,Compliance Managers,Planning & allocation,True
+sales-practices-1,Compliance Officers,Investigation & adjudication,True
+sales-practices-3,Compliance Officers,Reconciliation & exceptions,True
+sales-practices-4,Compliance Officers,Investigation & adjudication,True
+sales-practices-5,Compliance Officers,Criteria-based evaluation,True
+sales-practices-7,Compliance Managers,"Process, policy & control design",True
+sales-practices-8,Compliance Officers,Investigation & adjudication,True
+sales-practices-9,Compliance Officers,Criteria-based evaluation,True
+sales-practices-10,Compliance Officers,Criteria-based evaluation,True
+sales-practices-11,Compliance Officers,Investigation & adjudication,True
+market-data-3,Compliance Managers,Reconciliation & exceptions,True
+market-data-9,Compliance Officers,Criteria-based evaluation,True
+reference-data-5,Compliance Managers,"Process, policy & control design",True
+reference-data-8,Compliance Managers,"Process, policy & control design",True
+exchange-connectivity-6,Compliance Officers,"Process, policy & control design",True
+exchange-connectivity-11,Compliance Managers,Criteria-based evaluation,True
+margin-operations-7,Compliance Officers,Criteria-based evaluation,True
+margin-operations-12,Compliance Officers,Data analysis & reporting,True
+operational-risk-14,Compliance Managers,Criteria-based evaluation,True
+order-lifecycle-6,Compliance Managers,"Process, policy & control design",True
+post-trade-compliance-1,Compliance Managers,"Process, policy & control design",True
+post-trade-compliance-3,Compliance Officers,Investigation & adjudication,True
+post-trade-compliance-4,Compliance Officers,Investigation & adjudication,True
+post-trade-compliance-5,Compliance Officers,Investigation & adjudication,True
+post-trade-compliance-6,Compliance Officers,Investigation & adjudication,True
+post-trade-compliance-7,Compliance Officers,Investigation & adjudication,True
+post-trade-compliance-8,Compliance Officers,Investigation & adjudication,True
+post-trade-compliance-9,Compliance Officers,Data analysis & reporting,True
+post-trade-compliance-10,Compliance Managers,Reconciliation & exceptions,True
+post-trade-compliance-11,Compliance Officers,Data analysis & reporting,True
+post-trade-compliance-12,Compliance Officers,Investigation & adjudication,True
+post-trade-compliance-13,Compliance Managers,"Process, policy & control design",True
+post-trade-compliance-14,Compliance Officers,Reconciliation & exceptions,True
+post-trade-compliance-15,Compliance Managers,Data analysis & reporting,True
+post-trade-compliance-16,Compliance Officers,Criteria-based evaluation,True
+post-trade-compliance-17,Compliance Managers,Data analysis & reporting,True
+pre-trade-compliance-1,Compliance Managers,Technical specification & design,True
+pre-trade-compliance-2,Compliance Officers,Structured completion,True
+pre-trade-compliance-3,Compliance Managers,Investigation & adjudication,True
+pre-trade-compliance-4,Compliance Officers,"Process, policy & control design",True
+pre-trade-compliance-5,Compliance Officers,Technical implementation,True
+pre-trade-compliance-6,Compliance Officers,Criteria-based evaluation,True
+pre-trade-compliance-8,Compliance Officers,Criteria-based evaluation,True
+pre-trade-compliance-9,Compliance Officers,Criteria-based evaluation,True
+pre-trade-compliance-12,Compliance Officers,Criteria-based evaluation,True
+pre-trade-compliance-13,Compliance Officers,Criteria-based evaluation,True
+pre-trade-compliance-14,Compliance Managers,Criteria-based evaluation,True
+pre-trade-compliance-15,Compliance Managers,Data analysis & reporting,True
+pre-trade-compliance-16,Compliance Officers,Criteria-based evaluation,True
+pre-trade-compliance-18,Compliance Managers,Data analysis & reporting,True
+pre-trade-compliance-19,Compliance Managers,"Process, policy & control design",True
+settlement-clearing-7,Compliance Officers,Option evaluation & recommendation,True
+settlement-clearing-12,Compliance Managers,"Process, policy & control design",True
+trade-execution-1,Compliance Managers,Criteria-based evaluation,True
+trade-execution-2,Compliance Managers,Criteria-based evaluation,True
+trade-execution-8,Compliance Officers,Data analysis & reporting,True
+trade-execution-16,Compliance Officers,Investigation & adjudication,True
+bet-sizing-6,Compliance Officers,Criteria-based evaluation,True
+insurance-planning-8,Compliance Managers,Criteria-based evaluation,True
+insurance-planning-12,Compliance Managers,Criteria-based evaluation,True
+stock-liquidity-6,Compliance Officers,Data analysis & reporting,True

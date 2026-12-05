@@ -1,12 +1,14 @@
 """One task's TASK.md: everything the stages produced, as a document for people. The pipeline does not read it.
 
 The sections follow the five stages: seed, workspace files, evidence graph, the task statement (with the reference
-attempt and the statement fix), deliverable requirements, rubric, the teacher's trajectory, admission. The document
+attempt and the statement fix), deliverable requirements, the checklist that decides admission and the rubric that
+is only recorded, the teacher's trajectory, admission. The document
 is written in Chinese, like the README and the summary.
 """
 from __future__ import annotations
 
 import json
+import re
 from pathlib import Path
 
 from .admission import FIXED_CRITERIA
@@ -72,18 +74,27 @@ def write(task_dir: Path) -> Path:
                         out.append(f"- 第 {e['entry']} 条没改（{e['by']}）：{e['reason']}")
                     else:
                         out.append(f"- {e['problem']}")
-            out += ["", "交接说明：", "", note.read_text().strip() if note.exists() else "（没留下）", ""]
+            text = re.sub(r"^#{1,3} ", "#### ", note.read_text().strip(), flags=re.M) if note.exists() else "（没留下）"
+            out += ["", "交接说明：", "", text, ""]          # its headings sit below this document's
         out += ["## 5. 交付要求", ""]
         out += ["- " + json.dumps(d, ensure_ascii=False) for d in spec["deliverable_files_spec"]]
         scores = {r["criterion_id"]: r for r in (admission or {}).get("criteria", [])}
-        out += ["", "## 6. 评分标准", ""]
+        out += ["", "## 6. 题面清单和细节标准", ""]
+        checklist = [r for cid, r in scores.items() if cid.startswith("s")]
+        if checklist:
+            out += ["### 题面清单（决定收不收：题面切成的每一行都要做到）", ""]
+            for r in checklist:
+                out.append(f"- **{r['criterion_id']}** “{' '.join(r.get('line', '').split())}” → {_met(r['met'])}"
+                           f"{'，写错' if r.get('wrong') else ''}\n  - judge 的理由：{r['reason']}")
+            out.append("")
+        out += ["### 细节标准（rubric，只记录，不决定收不收）", ""]
         if "reference_attempt_used" in spec:
-            out += [f"写评分标准时{'参考了试做' if spec['reference_attempt_used'] else '没有参考试做（试做没做完或没留交接说明）'}。", ""]
+            out += [f"写细节标准时{'参考了试做' if spec['reference_attempt_used'] else '没有参考试做（试做没做完或没留交接说明）'}。", ""]
         outline = {o["id"]: o for o in spec.get("outline", [])}
         for c in spec["rubric_json"]["criteria"]:
             s = scores.get(c["criterion_id"])
             mark = "" if not s else f" → {_met(s['met'])}{'，写错' if s.get('wrong') else ''}"
-            out.append(f"- **{c['criterion_id']}**{c['description']}{mark}")
+            out.append(f"- **{c['criterion_id']}** {c['description']}{mark}")
             if c.get("expected_value") is not None:
                 found = "" if not s else f"；程序在交付物里{'找到' if s.get('program_search') else '没找到'}这个数"
                 out.append(f"  - 程序算出的期望数字：{c['formula']} = {c['expected_value']:,.6g} {c['unit']}{found}")
@@ -98,16 +109,10 @@ def write(task_dir: Path) -> Path:
                 out.append(f"  - judge 的理由：{s['reason']}")
                 if s.get("quote"):
                     out.append(f"  - judge 摘的交付物原文：“{' '.join(s['quote'].split())}”")
-        # some specifications also record what the rubric test (docs/design.md, section 8) loosened
-        # ("criteria_rewritten") or dropped (criteria_dropped with by "rubric test")
-        if spec.get("criteria_rewritten"):
-            out += ["", "检验评分标准时放宽的标准（上面列的是放宽后的）："]
-            out += [f"- **{w['criterion_id']}** 原文：{' '.join(w['before'].split())}\n  - 原因：{w['reason']}"
-                    for w in spec["criteria_rewritten"]]
         if spec.get("criteria_dropped"):
-            out += ["", "去掉的标准（不打分）："]
-            out += [f"- **{d['criterion_id']}**（{'检验时' if d.get('by') == 'rubric test' else '程序'}去掉）"
-                    f"{' '.join(d['description'].split())}\n  - 原因：{d['reason']}" for d in spec["criteria_dropped"]]
+            out += ["", "程序去掉的标准（不打分）："]
+            out += [f"- **{d['criterion_id']}** {' '.join(d['description'].split())}\n  - 原因：{d['reason']}"
+                    for d in spec["criteria_dropped"]]
         out.append("")
 
     runs = sorted(p.parent.name for p in (task_dir / "runs").glob("*/result.json")) if (task_dir / "runs").exists() else []
@@ -136,7 +141,7 @@ def write(task_dir: Path) -> Path:
                 f"细节标准满足 {admission.get('detail_coverage')}（只记录）",
                 f"- 写错并否决（交付物原文已核对，出处是工作区文件或交付物本身）：{', '.join(admission.get('wrong', [])) or '无'}",
                 f"- 判为写错、但原文没找到或出处不是文件（不否决，留给人看）："
-                f"{', '.join(admission.get('wrong_not_shown', admission.get('wrong_quote_not_found', []))) or '无'}",
+                f"{', '.join(admission.get('wrong_not_shown', [])) or '无'}",
                 "- 每题都有的两条固定标准："]
         for f in FIXED_CRITERIA:
             r = rows.get(f["criterion_id"], {})

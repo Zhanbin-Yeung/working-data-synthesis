@@ -59,7 +59,7 @@ from . import agents, llm, prompt
 from .agents import SANDBOX_IMAGE
 from .workspace import file_text
 
-SCALES =[1, 1e3, 1e6, 1e-3, 1e-6, 100, 0.01]     # thousands for millions, a percentage as a fraction, and so on
+SCALES = [1, 1e3, 1e6, 1e-3, 1e-6, 100, 0.01]     # thousands for millions, a percentage as a fraction, and so on
 # The two criteria every task carries besides its own. What a task's criteria cannot ask about, because they are
 # written before the deliverables exist, is what the deliverables say on their own: f1 holds their summaries and
 # conclusions to their own figures, f2 holds what they give as a file's content to the file. The second half of f2
@@ -112,8 +112,7 @@ def admit(task_dir: Path, run_name: str, cfg: dict) -> dict:
         judges = cfg["judges"]
         with ThreadPoolExecutor(len(judges)) as ex:
             each = list(ex.map(lambda j: _judge_by_agent(task_dir, run_dir, spec, graph, rendered, cfg, j), judges))
-        sources = {f["workspace_path"]: file_text(task_dir / "workspace" / f["workspace_path"])
-                   for f in spec["reference_files_spec"]}
+        sources = [f["workspace_path"] for f in spec["reference_files_spec"]]
         judged = _merge(each, rendered, sources)
         report |= _score(asked, criteria, judged, search)
         report |= _wrong(judged)
@@ -449,15 +448,15 @@ def _judge_by_agent(task_dir: Path, run_dir: Path, spec: dict, graph: dict, rend
         found = json.loads((trial / "artifacts" / "workspace" / "output" / "judgment.json").read_text())
     except (OSError, ValueError):
         raise RuntimeError(f"the judge agent ({judge['model']}) left no readable judgment.json") from None
-    out = {key: [x for x in found.get(key) or [] if llm.conforms(x, JUDGE_SCHEMA["properties"][key]["items"])]
-           for key in ("scores",)}
+    item = JUDGE_SCHEMA["properties"]["scores"]["items"]
+    scores = [x for x in found.get("scores") or [] if llm.conforms(x, item)]
     tokens, cost = agents.usage(trial, judge, cfg)
-    return {**out, "model": judge["model"],
+    return {"scores": scores, "model": judge["model"],
             "usage": {"input_tokens": tokens["input_tokens"], "output_tokens": tokens["output_tokens"],
                       "cache_write_tokens": 0, "cache_read_tokens": tokens["cache_read_tokens"], "cost_usd": cost}}
 
 
-def _verify(s: dict, text: str, sources: dict[str, str]) -> str:
+def _verify(s: dict, text: str, sources: list[str]) -> str:
     """What a judge's score amounts to as a "wrong" (module note, point 4): "veto", "unchecked" (flagged, but its
     quote is not in the deliverables or it does not name a workspace file or a deliverable), or "" (not flagged)."""
     if not s.get("wrong"):
@@ -469,7 +468,7 @@ def _verify(s: dict, text: str, sources: dict[str, str]) -> str:
     return "veto" if _quote_found(str(s.get("quote") or ""), text) and by_file else "unchecked"
 
 
-def _merge(each: list[dict], rendered: dict[str, str], sources: dict[str, str]) -> dict:
+def _merge(each: list[dict], rendered: dict[str, str], sources: list[str]) -> dict:
     """The judges' scores as one (see the module note, point 3): met if any judge finds it met; wrong if any judge's
     wrong is a veto (_verify), with that judge's quote and source. The reason gives every judge's verdict and reason,
     and each row keeps the verdicts by judge. Usage is summed."""
@@ -482,7 +481,7 @@ def _merge(each: list[dict], rendered: dict[str, str], sources: dict[str, str]) 
         level = {m: _verify(s, text, sources) for m, s in by.items()}
         top = min(by, key=lambda m: order[level[m]])
         scores.append({"criterion_id": cid, "met": any(s.get("met") is True for s in by.values()),
-                       "wrong": level[top] == "veto", "flagged": level[top] == "unchecked",
+                       "wrong": level[top] == "veto", "unchecked": level[top] == "unchecked",
                        **{k: by[top].get(k, "") if level[top] else "" for k in ("quote", "shown_by", "shown_in")},
                        "reason": " | ".join(f"[{m}: {'met' if s.get('met') is True else 'not met'}"
                                             f"{', wrong (' + level[m] + ')' if level[m] else ''}] {s.get('reason', 'not scored')}"
@@ -517,10 +516,6 @@ def _score(asked: list[dict], criteria: list[dict], judged: dict, search: dict[s
             "judge_and_program_disagree": disagree, "criteria": rows}
 
 
-def _squash(s: str) -> str:
-    return re.sub(r"\s+", " ", re.sub(r"[`*]", "", s)).strip().lower()
-
-
 def _quote_found(quote: str, text: str) -> bool:
     """Whether a quote is in a text, both compared with whitespace and case squashed, Markdown marks dropped and
     punctuation at the ends ignored. A quote of fewer than 6 characters does not count; one the judge joined from
@@ -538,4 +533,4 @@ def _wrong(judged: dict) -> dict:
     """The veto: criteria whose wrong vetoes, and criteria flagged wrong that do not (listed for a person)."""
     rows = judged["scores"]
     return {"wrong": [s["criterion_id"] for s in rows if s.get("wrong")],
-            "wrong_not_shown": [s["criterion_id"] for s in rows if s.get("flagged")]}
+            "wrong_not_shown": [s["criterion_id"] for s in rows if s.get("unchecked")]}

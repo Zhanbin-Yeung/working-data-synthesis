@@ -52,8 +52,8 @@ def run_task(seed_: dict, cfg: dict, log=print) -> dict:
                 missing = handed_in_nothing(task_dir, "initial")
                 if missing:              # a required file missing or not opening: one more run, nothing changed
                     stage = "4 teacher (rerun)"
-                    r = teacher.run(task_dir, "final", cfg)
-                    run = "final"
+                    r = teacher.run(task_dir, "rerun", cfg)
+                    run = "rerun"
                     log(f"[{task_id}] stage 4: {missing} not handed in, run once more: "
                         f"{'finished' if r['finished'] else 'did not finish'}, {r['tool_calls']} tool calls")
                 stage = "5 admission"
@@ -133,7 +133,7 @@ def row(task_dir: Path) -> dict:
     adm, cost, err = load("admission.json"), load("cost.json"), load("error.json")
     fix = load("reference/fix.json")
     runs = [json.loads(p.read_text()) for p in sorted((task_dir / "runs").glob("*/result.json"))
-            if p.parent.name in ("initial", "final")] if (task_dir / "runs").exists() else []
+            if p.parent.name in ("initial", "rerun")] if (task_dir / "runs").exists() else []
     kept = next((r for r in runs if adm and r["run"] == adm["run"]), None)
     criteria = spec["rubric_json"]["criteria"] if spec else []
     return {
@@ -187,7 +187,7 @@ def summarize() -> Path:
               ("出了题（走完第 3 阶段）", len(built)), ("打了分（走完第 5 阶段）", len(judged)),
               ("通过准入", states["admitted"]),
               ("出错或没跑完", states["error"] + states["unfinished"])]
-    out = ["# GraphForge 复现：汇总", "", f"共 {n} 条 seed 进入第 2 阶段。数字都是从各题的文件夹里读出来的。", "",
+    out = ["# 汇总", "", f"共 {n} 条 seed 进入第 2 阶段。数字都是从各题的文件夹里读出来的。", "",
            "## 漏斗", "", "| 阶段 | 数量 | 占比 |", "|---|---|---|"]
     out += [f"| {name} | {k} | {k / n:.0%} |" for name, k in funnel] + [""]
 

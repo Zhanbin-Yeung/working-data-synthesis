@@ -10,7 +10,7 @@ A seed fixes what kind of work a task will be before any file is retrieved:
     evidence            passages that support the work demand, and where they come from
 
 GraphForge retrieves professional passages for each (occupation, DWA) pair and keeps only the work demands those
-passages support. Here the direction is the other way round, as in WorkFactory's skill route: the passages are public
+passages support. Here the direction is the other way round, as in the skill route of WorkFactory (arXiv 2610.37161): the passages are public
 skill documents (SKILL.md files in GitHub repositories) that describe professional workflows, and the occupation is
 found for them. Three steps, each written to data/graphforge/ and done once:
 

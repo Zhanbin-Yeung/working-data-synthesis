@@ -4,8 +4,11 @@
 每道题都从官方网站下载的真实文件出发，比如 10-K、监管规则、政府预算。agent 只拿到题面和文件，要交出 Excel、Word 或 PowerPoint 文件。
 只有交付物经程序检查和两个 judge 审过的轨迹才收下，收下的轨迹就是产品。
 
-阶段名和字段名都用论文和 O\*NET 的叫法。哪些地方和论文不同、为什么，见 [docs/design.md](docs/design.md)。
-一道录取题从头到尾的全部产出见 [examples/cim-builder-5](examples/cim-builder-5/README.md)。
+阶段名和字段名都用论文和 O\*NET 的叫法：DWA 是 O\*NET 的细分工作活动（Detailed Work Activity）；execution pattern 是论文划分的
+16 种工作方式，如定量建模、对账与例外处理；Q 是论文按 rubric 加权算出的分数。哪些地方和论文不同、为什么，见 [docs/design.md](docs/design.md)。
+
+- 一道录取题从头到尾的全部产出：[examples/pre-trade-compliance-1](examples/pre-trade-compliance-1/README.md)
+- 全部结果的数据表，以及从表重新计算的脚本：[results/](results/README.md)
 
 ## 结果
 
@@ -26,7 +29,15 @@
 | evidence graph | 115 个事实，48 条跨文件的边 |
 | 题面 | 597 词 |
 | teacher 做题 | 43 次工具调用（20–119 次），13 分钟。GraphForge 公开的金融类轨迹平均 58 次 |
-| 已知花费（不含 teacher） | $2–5，主要取决于试做用哪个模型 |
+| 已知花费（不含 teacher） | 中位 $3.4（$1.3–9.0），主要取决于试做用哪个模型 |
+
+**录取的轨迹质量如何。** 详见 [results/](results/README.md)：
+
+| 测的是什么 | 结果 |
+|---|---|
+| 两个 judge 判得是否一致（2,592 条标准） | 一致率 94.9%，Cohen's κ = 0.74 |
+| 录取的轨迹对不对：录取后独立盲审，逐条核对交付物里的 44 万条数字、公式和引用 | 33 道里 29 道没有实质错误、要求全部做到（88%），其中 18 道带页码、条款号这类小错 |
+| 轨迹有多长（录取的 33 条） | 中位 9.5 万 token，平均 40 次工具调用 |
 
 **没录取的 8 道。** 7 道是交付物里有写错的地方，1 道是题面有一行没做到（同时有几种原因的，按主要的一种算）：
 
@@ -50,8 +61,8 @@
 3. **模型写的标准不能当判错的证据。** journal-entry-prep-10 的一条标准，把"同一天、同一合同号才算一对冲销"当成唯一答案。
    交付物按题面允许的另一种配对方式数出 47 对，因此被判为写错。所以"写错"只认工作区文件或交付物本身作为证据。
 4. **试做能找出题面的毛病。** 41 道里有 14 道，试做的模型报告了做不了的地方，比如缺文件、题面和文件矛盾，题面据此改了对应的一行。
-5. **judge 会漏掉小错，漏多少取决于用哪个模型。** 在同样 5 道题的交付物上，Gemini + DeepSeek 抓到 4 处核实过的错误，
-   Sonnet + DeepSeek 一处没抓到。之前 Opus 在 3 处里也一处没抓到。所以 judge 用 Gemini 和 DeepSeek 两家一起打。
+5. **judge 会漏掉错误，漏多少取决于用哪个模型。** 在同样 5 道题的交付物上，Gemini + DeepSeek 抓到 4 处核实过的错误，
+   Sonnet + DeepSeek 一处没抓到。录取后的盲审也一样：前一组录取的 18 道里 1 道有问题，后一组的 15 道里 3 道。所以 judge 用 Gemini 和 DeepSeek 两家一起打。
 
 ## 流程
 
@@ -87,7 +98,7 @@ flowchart LR
 
 ```bash
 pip install -e ".[dev]"
-uv tool install harbor
+uv tool install harbor==0.25.0
 docker build -t datasyn-sandbox:0.5 docker/sandbox
 ```
 
@@ -98,9 +109,14 @@ DEEPSEEK_API_KEY=...      # 单次调用（seed、题面、rubric）、search ag
 GEMINI_API_KEY=...        # 另一个 judge；可以在配置的 gemini.keys 里再列几个 key 一起用
 ANTHROPIC_API_KEY=...     # 试做，以及 teacher 的备选
 OPENAI_API_KEY=...        # teacher
+OPENAI_BASE_URL=...       # 只在单次调用用 gpt-* 模型时需要；teacher 的接口写在配置里
 ```
 
-**数据**放在 `data/raw/onet/`（不进 git），来自 O\*NET 31.0 数据库的两张表：`task_statements_31_0.csv` 和 `tasks_to_dwas.csv`。
+teacher 的接口（配置里 `teacher.base_url`）现在指向本机的一个代理，由 `datasyn forward` 转给容器。
+直接用 OpenAI 的接口时，改成 `https://api.openai.com/v1`，不需要 `datasyn forward`。
+
+**数据**放在 `data/raw/onet/`（不进 git）：从 [O\*NET 数据库](https://www.onetcenter.org/database.html)下载 31.0 版的
+Task Statements 和 Tasks to DWAs 两张表，存成 `task_statements_31_0.csv` 和 `tasks_to_dwas.csv`。
 技能文档由第 1 阶段自己从 GitHub 下载。
 
 ```bash
@@ -153,14 +169,15 @@ src/datasyn/
   harbor_agents/         Gemini CLI 的接入和下载工具
 docker/sandbox/          沙箱镜像
 examples/                一道录取题的全部产出
+results/                 全部结果的数据表、盲审，以及重新计算的脚本
 tests/                   程序逻辑的单元测试（pytest）
 docs/design.md           设计说明
 ```
 
 ## 局限
 
-- **小错不保证查出。** 一份交付物引用上百个数字，judge 只能抽查。录取的 33 道里有 15 道是用 Sonnet + DeepSeek 打的分，
-  这一组后来测出漏检很多，所以这些题里可能留有没查出的小错。
+- **错误不保证查出。** 一份交付物引用上百个数字，judge 只能抽查。录取后的盲审在 33 道里查出 3 道有实质错误、1 道漏了一项要求，
+  其中 3 道是 Sonnet + DeepSeek 打的分（这一组录取了 15 道）。盲审本身也会漏，所以真实的比例可能更高。
 - **样本小，来源不完全一样。** 41 道题里，31 道的工作区由早一版的 search agent（Codex + DeepSeek，没有搜索引擎）建，5 道由 Gemini CLI 加
   Google 搜索建，5 道由现在的设置建。
 - **交付类型偏窄。** 题面提示词允许 6 种文件类型（xlsx、docx、pdf、pptx、csv、md），实际只出现了 xlsx、docx、pptx。

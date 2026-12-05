@@ -27,14 +27,12 @@ import json
 import logging
 import re
 import shutil
+import warnings
 from datetime import date, timedelta
+from functools import lru_cache
 from pathlib import Path
 
-import warnings
-
 from bs4 import BeautifulSoup, XMLParsedAsHTMLWarning
-from functools import lru_cache
-
 from pypdf import PdfReader
 from pypdf.generic import ContentStream
 
@@ -90,8 +88,7 @@ def build(seed: dict, task_dir: Path, cfg: dict) -> dict:
         manifest |= {"case": str(found.get("case", "")), "files": files,
                      "sufficient": verdict, "sufficient_reason": found.get("sufficient_reason", ""),
                      "scope": str(found.get("scope") or "") if verdict == "narrower" else "",
-                     "left_out": left_out, "not_found": found.get("not_found", []),
-                     "request_would_state": found.get("request_would_state", [])}
+                     "left_out": left_out, "not_found": found.get("not_found", [])}
         if verdict not in ("yes", "narrower") or (verdict == "narrower" and not manifest["scope"].strip()):
             manifest["status"] = ("dropped: the search agent could not find sufficient files "
                                   f"({manifest['sufficient_reason']})")

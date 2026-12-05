@@ -1,0 +1,46 @@
+{
+ "seed_id": "pre-trade-compliance-1",
+ "status": "ok",
+ "occupation": {
+  "soc_code": "11-9199.02",
+  "title": "Compliance Managers"
+ },
+ "dwa": {
+  "id": "4.A.2.b.2.b.2",
+  "name": "Develop computer or information systems."
+ },
+ "work_demand": "Design and implement a prioritized automated pre-trade compliance rule engine that enforces account and household concentration limits, asset-class ranges, IPS constraints, and hard/soft blocks, within stated latency targets while returning complete violation diagnostics to advisers. The professional hands over the rule engine design and implementation, including rule priority ordering, block classifications, caching architecture, and the diagnostic output specification.",
+ "execution_pattern": "Technical specification & design",
+ "input_file_family": [
+  "XLSX",
+  "CSV",
+  "DOCX",
+  "JSON"
+ ],
+ "needed_inputs": [
+  "investment policy statements",
+  "household and account mapping file",
+  "security master with sector and issuer classifications",
+  "current portfolio holdings and positions report",
+  "historical order and trade blotters",
+  "restricted and watch list records",
+  "compliance rule catalog with thresholds and block types",
+  "custodian account documentation and agreements"
+ ],
+ "evidence": {
+  "source": "joellewis/finance_skills@5c498eac:plugins/trading-operations/skills/pre-trade-compliance/SKILL.md",
+  "license": "MIT",
+  "passages": [
+   "The pre-trade compliance system intercepts orders after generation by the portfolio management system or order entry interface and before routing to custodians or execution venues. The system evaluates each order against a set of rules",
+   "Rules should be organized by priority to ensure that the most critical checks are evaluated first and that rule interactions are handled correctly. A typical priority ordering is: (1) account status checks",
+   "Parallel evaluation is preferred for advisory workflows where orders are reviewed before submission and the compliance team benefits from seeing the full picture."
+  ],
+  "passages_not_found": 0
+ },
+ "derived_from": {
+  "situation_id": "joellewis/finance_skills/pre-trade-compliance#1",
+  "role": "RIA Chief Compliance Officer",
+  "objective": "Design and implement a prioritized pre-trade rule engine that enforces account and household concentration limits, asset-class ranges, IPS constraints, and hard/soft blocks within latency targets while giving advisers complete diagnostics."
+ },
+ "reason": "DWA 4.A.2.b.2.b.2 (\"Verify that software technology is in place to adequately provide oversight and monitoring in all required areas\") best captures building the compliance rule engine that enforces limits and produces pre-trade oversight, and the work is mainly technical specification and design since the deliverable is a rule-engine architecture with priority ordering, block types, latency targets, and diagnostics."
+}

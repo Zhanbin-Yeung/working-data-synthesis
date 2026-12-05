@@ -1,0 +1,16 @@
+[
+  {
+    "kind": "missing",
+    "request": "securities-lending eligibility, program-size and collateral requirements",
+    "file": "psers_securities_lending_policy_2024-05.pdf",
+    "file_says": "",
+    "did": "Specified rules SL-01 to SL-03 from the policy text (eligibility, program size defined as cash collateral outstanding, liquid collateral) with the approved Maximum Program Size and minimum collateral ratio left as pending parameters that fail closed until loaded."
+  },
+  {
+    "kind": "missing",
+    "request": "public-market single active manager limits, passive-manager exceptions and the Fund NAV definition",
+    "file": "psers_public_markets_asset_class_policy_2024-05.pdf",
+    "file_says": "",
+    "did": "Specified the passive exception (PU-02) and the Fund NAV definition from the policy text, but the Board Resolution limits for passive managers and the Total Fund Report that supplies Fund NAV are not in any file, so those are pending parameters and a documented proxy."
+  }
+]

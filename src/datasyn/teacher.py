@@ -133,8 +133,9 @@ def _run(task_dir: Path, run_name: str, cfg: dict, t: dict) -> dict:
 
 
 def to_messages(atif: dict) -> list[dict]:
-    """Harbor's trajectory (a list of steps) as chat messages: system and user messages, assistant messages with
-    their reasoning and tool calls, and one tool message per tool result."""
+    """Harbor's trajectory as chat messages. Harbor records a run in ATIF (its Agent Trajectory Interchange Format),
+    a list of steps; they become system and user messages, assistant messages with their reasoning and tool calls,
+    and one tool message per tool result."""
     messages = []
     for step in atif.get("steps", []):
         if step.get("source") != "agent":

@@ -1,0 +1,2351 @@
+{
+ "nodes": [
+  {
+   "id": "n1",
+   "file": "psers_investment_policy_statement_2025-10.pdf",
+   "fact": "The IPS (adopted October 23, 2025) states that Board members, employees and agents are fiduciaries who must invest for the exclusive benefit of members and beneficiaries under 24 Pa.C.S. §8521(e), consistent with the duties of prudence and loyalty.",
+   "quote": "Pursuant to the Board’s enabling legislation, the members of the Board, employees of \nthe Board, and their agents are fiduciaries to the System’s members and beneficiaries \nand must invest and manage the fund for exclusive benefit of the System’s members \nand beneficiaries. 24 Pa. C. S. §8521(e).  As such, they must act consistent with the \nduty of prudence as well as the duty of loyalty. ",
+   "values": [],
+   "use": "Fiduciary override / statutory prudence rule in the engine"
+  },
+  {
+   "id": "n2",
+   "file": "psers_investment_policy_statement_2025-10.pdf",
+   "fact": "The IPS requires trustees to exercise the judgment, skill and care of a prudent person, not in regard to speculation but in regard to the permanent disposition of the fund.",
+   "quote": "that degree of judgment, skill \nand care under the circumstances then prevailing which persons of prudence, discretion \nand intelligence who are familiar with such matters exercise in the management of their \nown affairs not in regard to speculation,",
+   "values": [],
+   "use": "Basis for the statutory prudence hard block"
+  },
+  {
+   "id": "n3",
+   "file": "psers_investment_policy_statement_2025-10.pdf",
+   "fact": "For the asset allocation effective December 1, 2024, the Equity Exposure target is 44.00% with a range of +/- 5%.",
+   "quote": "(Effective December 1, 2024) \n \nASSET CLASS TARGET ALLOCATION RANGE \nEquity Exposure 44.00% +/- 5% ",
+   "values": [
+    {
+     "name": "Equity Exposure target",
+     "value": 44.0,
+     "unit": "%",
+     "period": "effective 2024-12-01"
+    },
+    {
+     "name": "Equity Exposure range",
+     "value": 5.0,
+     "unit": "percentage points",
+     "period": "effective 2024-12-01"
+    }
+   ],
+   "use": "Top-level equity exposure range check"
+  },
+  {
+   "id": "n4",
+   "file": "psers_investment_policy_statement_2025-10.pdf",
+   "fact": "Public Equity has a 32.00% target with a +/- 5% range.",
+   "quote": "Public Equity 32.00% +/- 5%",
+   "values": [
+    {
+     "name": "Public Equity target",
+     "value": 32.0,
+     "unit": "%",
+     "period": "effective 2024-12-01"
+    },
+    {
+     "name": "Public Equity range",
+     "value": 5.0,
+     "unit": "percentage points",
+     "period": "effective 2024-12-01"
+    }
+   ],
+   "use": "Public equity asset-class range check"
+  },
+  {
+   "id": "n5",
+   "file": "psers_investment_policy_statement_2025-10.pdf",
+   "fact": "U.S. Equity has a 20.00% target and Non-U.S. Equity a 12.00% target, each with a +/- 5% range.",
+   "quote": "U.S. Equity 20.00% +/- 5% \nNon-U.S. Equity 12.00% +/- 5% ",
+   "values": [
+    {
+     "name": "U.S. Equity target",
+     "value": 20.0,
+     "unit": "%",
+     "period": "effective 2024-12-01"
+    },
+    {
+     "name": "U.S. Equity range",
+     "value": 5.0,
+     "unit": "percentage points",
+     "period": "effective 2024-12-01"
+    },
+    {
+     "name": "Non-U.S. Equity target",
+     "value": 12.0,
+     "unit": "%",
+     "period": "effective 2024-12-01"
+    },
+    {
+     "name": "Non-U.S. Equity range",
+     "value": 5.0,
+     "unit": "percentage points",
+     "period": "effective 2024-12-01"
+    }
+   ],
+   "use": "Regional equity sub-class range checks"
+  },
+  {
+   "id": "n6",
+   "file": "psers_investment_policy_statement_2025-10.pdf",
+   "fact": "Private Equity has a 12.00% target with a +/- 4% range.",
+   "quote": "Private Equity 12.00% +/- 4%",
+   "values": [
+    {
+     "name": "Private Equity target",
+     "value": 12.0,
+     "unit": "%",
+     "period": "effective 2024-12-01"
+    },
+    {
+     "name": "Private Equity range",
+     "value": 4.0,
+     "unit": "percentage points",
+     "period": "effective 2024-12-01"
+    }
+   ],
+   "use": "Private equity range check"
+  },
+  {
+   "id": "n7",
+   "file": "psers_investment_policy_statement_2025-10.pdf",
+   "fact": "Fixed Income Exposure has a 34.00% target with a +/- 5% range.",
+   "quote": "Fixed Income Exposure 34.00% +/- 5%",
+   "values": [
+    {
+     "name": "Fixed Income Exposure target",
+     "value": 34.0,
+     "unit": "%",
+     "period": "effective 2024-12-01"
+    },
+    {
+     "name": "Fixed Income Exposure range",
+     "value": 5.0,
+     "unit": "percentage points",
+     "period": "effective 2024-12-01"
+    }
+   ],
+   "use": "Top-level fixed income range check"
+  },
+  {
+   "id": "n8",
+   "file": "psers_investment_policy_statement_2025-10.pdf",
+   "fact": "Within Public Fixed Income (27.00% target, +/- 5%), Investment Grade targets 16.00% (+/- 5%), Credit-Related 4.00% (+/- 3%) and Inflation Protected 7.00% (+/- 5%).",
+   "quote": "Public Fixed Income 27.00% +/- 5% \nInvestment Grade 16.00% +/- 5% \nCredit-Related 4.00% +/- 3% \nInflation Protected 7.00% +/- 5% ",
+   "values": [
+    {
+     "name": "Public Fixed Income target",
+     "value": 27.0,
+     "unit": "%",
+     "period": "effective 2024-12-01"
+    },
+    {
+     "name": "Public Fixed Income range",
+     "value": 5.0,
+     "unit": "percentage points",
+     "period": "effective 2024-12-01"
+    },
+    {
+     "name": "Investment Grade target",
+     "value": 16.0,
+     "unit": "%",
+     "period": "effective 2024-12-01"
+    },
+    {
+     "name": "Investment Grade range",
+     "value": 5.0,
+     "unit": "percentage points",
+     "period": "effective 2024-12-01"
+    },
+    {
+     "name": "Credit-Related target",
+     "value": 4.0,
+     "unit": "%",
+     "period": "effective 2024-12-01"
+    },
+    {
+     "name": "Credit-Related range",
+     "value": 3.0,
+     "unit": "percentage points",
+     "period": "effective 2024-12-01"
+    },
+    {
+     "name": "Inflation Protected target",
+     "value": 7.0,
+     "unit": "%",
+     "period": "effective 2024-12-01"
+    },
+    {
+     "name": "Inflation Protected range",
+     "value": 5.0,
+     "unit": "percentage points",
+     "period": "effective 2024-12-01"
+    }
+   ],
+   "use": "Fixed income sub-class range checks"
+  },
+  {
+   "id": "n9",
+   "file": "psers_investment_policy_statement_2025-10.pdf",
+   "fact": "Private Fixed Income targets 7.00% (no range shown) and Private Credit 7.00% with a +/- 2% range.",
+   "quote": "Private Fixed Income 7.00%  \nPrivate Credit 7.00% +/- 2% ",
+   "values": [
+    {
+     "name": "Private Fixed Income target",
+     "value": 7.0,
+     "unit": "%",
+     "period": "effective 2024-12-01"
+    },
+    {
+     "name": "Private Credit target",
+     "value": 7.0,
+     "unit": "%",
+     "period": "effective 2024-12-01"
+    },
+    {
+     "name": "Private Credit range",
+     "value": 2.0,
+     "unit": "percentage points",
+     "period": "effective 2024-12-01"
+    }
+   ],
+   "use": "Private credit range check"
+  },
+  {
+   "id": "n10",
+   "file": "psers_investment_policy_statement_2025-10.pdf",
+   "fact": "Real Asset Exposure has a 22.00% target (+/- 5%) and Public Real Assets an 11.00% target (+/- 3%).",
+   "quote": "Real Asset Exposure 22.00% +/- 5% \nPublic Real Assets 11.00% +/- 3% ",
+   "values": [
+    {
+     "name": "Real Asset Exposure target",
+     "value": 22.0,
+     "unit": "%",
+     "period": "effective 2024-12-01"
+    },
+    {
+     "name": "Real Asset Exposure range",
+     "value": 5.0,
+     "unit": "percentage points",
+     "period": "effective 2024-12-01"
+    },
+    {
+     "name": "Public Real Assets target",
+     "value": 11.0,
+     "unit": "%",
+     "period": "effective 2024-12-01"
+    },
+    {
+     "name": "Public Real Assets range",
+     "value": 3.0,
+     "unit": "percentage points",
+     "period": "effective 2024-12-01"
+    }
+   ],
+   "use": "Real asset range checks"
+  },
+  {
+   "id": "n11",
+   "file": "psers_investment_policy_statement_2025-10.pdf",
+   "fact": "Public real asset sub-classes target Infrastructure 5.00% (+/- 3%), Commodities 4.00% (+/- 3%) and Real Estate 2.00% (+/- 3%).",
+   "quote": "Infrastructure 5.00% +/- 3% \nCommodities 4.00% +/- 3% \nReal Estate 2.00% +/- 3% ",
+   "values": [
+    {
+     "name": "Infrastructure target",
+     "value": 5.0,
+     "unit": "%",
+     "period": "effective 2024-12-01"
+    },
+    {
+     "name": "Infrastructure range",
+     "value": 3.0,
+     "unit": "percentage points",
+     "period": "effective 2024-12-01"
+    },
+    {
+     "name": "Commodities target",
+     "value": 4.0,
+     "unit": "%",
+     "period": "effective 2024-12-01"
+    },
+    {
+     "name": "Commodities range",
+     "value": 3.0,
+     "unit": "percentage points",
+     "period": "effective 2024-12-01"
+    },
+    {
+     "name": "Real Estate target",
+     "value": 2.0,
+     "unit": "%",
+     "period": "effective 2024-12-01"
+    },
+    {
+     "name": "Real Estate range",
+     "value": 3.0,
+     "unit": "percentage points",
+     "period": "effective 2024-12-01"
+    }
+   ],
+   "use": "Public real asset sub-class range checks"
+  },
+  {
+   "id": "n12",
+   "file": "psers_investment_policy_statement_2025-10.pdf",
+   "fact": "Private Real Assets target 11.00% (+/- 3%), split into Private Infrastructure 5.00% (+/- 2%) and Private Real Estate 6.00% (+/- 2%).",
+   "quote": "Private Real Assets 11.00% +/- 3% \nInfrastructure 5.00% +/- 2% \nReal Estate 6.00% +/- 2% ",
+   "values": [
+    {
+     "name": "Private Real Assets target",
+     "value": 11.0,
+     "unit": "%",
+     "period": "effective 2024-12-01"
+    },
+    {
+     "name": "Private Real Assets range",
+     "value": 3.0,
+     "unit": "percentage points",
+     "period": "effective 2024-12-01"
+    },
+    {
+     "name": "Private Infrastructure target",
+     "value": 5.0,
+     "unit": "%",
+     "period": "effective 2024-12-01"
+    },
+    {
+     "name": "Private Infrastructure range",
+     "value": 2.0,
+     "unit": "percentage points",
+     "period": "effective 2024-12-01"
+    },
+    {
+     "name": "Private Real Estate target",
+     "value": 6.0,
+     "unit": "%",
+     "period": "effective 2024-12-01"
+    },
+    {
+     "name": "Private Real Estate range",
+     "value": 2.0,
+     "unit": "percentage points",
+     "period": "effective 2024-12-01"
+    }
+   ],
+   "use": "Private real asset range checks"
+  },
+  {
+   "id": "n13",
+   "file": "psers_investment_policy_statement_2025-10.pdf",
+   "fact": "Opportunistic has a 0.00% target with a permissible 0% to 5% range.",
+   "quote": "Opportunistic 0.00% 0% - 5%",
+   "values": [
+    {
+     "name": "Opportunistic target",
+     "value": 0.0,
+     "unit": "%",
+     "period": "effective 2024-12-01"
+    },
+    {
+     "name": "Opportunistic minimum",
+     "value": 0.0,
+     "unit": "%",
+     "period": "effective 2024-12-01"
+    },
+    {
+     "name": "Opportunistic maximum",
+     "value": 5.0,
+     "unit": "%",
+     "period": "effective 2024-12-01"
+    }
+   ],
+   "use": "Opportunistic one-sided range check"
+  },
+  {
+   "id": "n14",
+   "file": "psers_investment_policy_statement_2025-10.pdf",
+   "fact": "Net Leverage targets 0.00% with a range of 10 to -10%; Cash targets 4.50%, Explicit Leverage -4.50%, and the allocation totals 100.00%.",
+   "quote": "Net Leverage 0.00% 10 to -10% \nCash 4.50%  \nExplicit Leverage -4.50%  \n 100.00%  ",
+   "values": [
+    {
+     "name": "Net Leverage target",
+     "value": 0.0,
+     "unit": "%",
+     "period": "effective 2024-12-01"
+    },
+    {
+     "name": "Net Leverage upper bound",
+     "value": 10.0,
+     "unit": "%",
+     "period": "effective 2024-12-01"
+    },
+    {
+     "name": "Net Leverage lower bound",
+     "value": -10.0,
+     "unit": "%",
+     "period": "effective 2024-12-01"
+    },
+    {
+     "name": "Cash target",
+     "value": 4.5,
+     "unit": "%",
+     "period": "effective 2024-12-01"
+    },
+    {
+     "name": "Explicit Leverage target",
+     "value": -4.5,
+     "unit": "%",
+     "period": "effective 2024-12-01"
+    },
+    {
+     "name": "Total allocation",
+     "value": 100.0,
+     "unit": "%",
+     "period": "effective 2024-12-01"
+    }
+   ],
+   "use": "Leverage/cash constraint and totals reconciliation"
+  },
+  {
+   "id": "n15",
+   "file": "psers_investment_policy_statement_2025-10.pdf",
+   "fact": "The IPS sets the Public Equity range band at a symmetrical 16% of its target, rounded to a whole percentage point.",
+   "quote": "• The Public Equity allocation has a symmetrical Range equivalent to 16% of its \nTarget rounded to a whole percentage point. U.S. and Non-U.S. ranges were set \nat 100% of the band set for the Public Equity allocation. ",
+   "values": [
+    {
+     "name": "Public Equity range as share of target",
+     "value": 16.0,
+     "unit": "% of target",
+     "period": "effective 2024-12-01"
+    }
+   ],
+   "use": "Explains derivation of range widths for rule configuration"
+  },
+  {
+   "id": "n16",
+   "file": "psers_investment_policy_statement_2025-10.pdf",
+   "fact": "Private Equity, Private Credit, Private Real Estate and Private Infrastructure each carry a symmetrical range of 30% from target because of their illiquid component.",
+   "quote": "• The Private Equity, Private Credit, Private Real Estate, and Private Infrastructure \nasset classes, each with a significant illiquid component, have a symmetrical \nRange of 30% from its Target allocation, rounded to a whole percentage point. \nThe Ranges for these asset classes are wider to reflect the dominant influence of \npublic market fluctuations on their proportion.  ",
+   "values": [
+    {
+     "name": "Private asset class range as share of target",
+     "value": 30.0,
+     "unit": "% of target",
+     "period": "effective 2024-12-01"
+    }
+   ],
+   "use": "Private markets range-width rationale"
+  },
+  {
+   "id": "n17",
+   "file": "psers_investment_policy_statement_2025-10.pdf",
+   "fact": "The Net Leverage Range is 10% (allowing removal of leverage and cash build) to -10% (allowing additional Economic Exposure through Asset Allocation Leverage).",
+   "quote": "• The Net Leverage Range has a Range of 10%, which allows for removal of \nLeverage and accumulation of a position in Cash, to –-10%, which allows for \nadditional Economic Exposure through usage of Asset Allocation Leverage (as \ndefined in the Leverage Policy).",
+   "values": [
+    {
+     "name": "Net Leverage range upper bound",
+     "value": 10.0,
+     "unit": "%",
+     "period": "effective 2024-12-01"
+    },
+    {
+     "name": "Net Leverage range lower bound",
+     "value": -10.0,
+     "unit": "%",
+     "period": "effective 2024-12-01"
+    }
+   ],
+   "use": "Net leverage boundary rule"
+  },
+  {
+   "id": "n18",
+   "file": "psers_investment_policy_statement_2025-10.pdf",
+   "fact": "The IPS applies a symmetrical 5% range to Total Equity, Total Fixed Income and Total Real Asset Exposures across public and private components.",
+   "quote": "• The Range for Total Equity, Total Fixed Income, and Total Real Asset Exposures \nwill be a symmetrical 5% for each broad asset class which includes exposure to \npublic and private asset classes.  These Ranges provide overall limits to these \nexposures while providing flexibility to accommodate wider market swings. ",
+   "values": [
+    {
+     "name": "Broad exposure range",
+     "value": 5.0,
+     "unit": "percentage points",
+     "period": "effective 2024-12-01"
+    }
+   ],
+   "use": "Broad-exposure limit that overrides sub-class flexibility"
+  },
+  {
+   "id": "n19",
+   "file": "psers_investment_policy_statement_2025-10.pdf",
+   "fact": "Policy weights are adjusted under the toggle feature in 50 basis point increments (to the nearest 0.50%) on a quarterly basis as private markets economic exposure moves.",
+   "quote": "Adjustments to the policy \nweight will be completed in 50 basis point increments (adjustment will be made to the nearest 0.50%) on a \nquarterly basis.",
+   "values": [
+    {
+     "name": "Toggle increment",
+     "value": 50.0,
+     "unit": "basis points",
+     "period": "quarterly"
+    },
+    {
+     "name": "Rounding",
+     "value": 0.5,
+     "unit": "%",
+     "period": "quarterly"
+    }
+   ],
+   "use": "Dynamic target calculation for range tests (toggled vs untoggled)"
+  },
+  {
+   "id": "n20",
+   "file": "psers_investment_policy_statement_2025-10.pdf",
+   "fact": "IOP must review asset allocation conformance monthly or more frequently, initiate rebalancing to bring all percentages inside the Ranges, or promptly seek Board approval to remain outside them.",
+   "quote": "IOP will ensure conformance with the asset allocation set by the Board through monthly, \nor more frequent, review. In conducting rebalancing activities, the Board expects IOP to \noperate under the following principles: \n• IOP must initiate rebalancing transactions to bring all percentages to values \ninside the Ranges or promptly seek Board approval to remain outside the \nRanges. ",
+   "values": [],
+   "use": "Pre-trade rebalancing trigger and soft-block escalation path"
+  },
+  {
+   "id": "n21",
+   "file": "psers_investment_policy_statement_2025-10.pdf",
+   "fact": "The performance objective is to exceed the actuarial rate, currently 7.00%, net of fees and investment expenses.",
+   "quote": "The performance objectives are to: (1) exceed the return of the Policy Index, net of fees \nand investment expenses; and (2) exceed the actuarial rate (currently 7.00%), net of \nfees and investment expenses, over a reasonably longer time horizon.  The Policy ",
+   "values": [
+    {
+     "name": "Actuarial assumed rate",
+     "value": 7.0,
+     "unit": "%",
+     "period": "as of October 2025"
+    }
+   ],
+   "use": "Long-horizon objective; not a pre-trade limit but referenced in IPS diagnostics"
+  },
+  {
+   "id": "n22",
+   "file": "psers_investment_policy_statement_2025-10.pdf",
+   "fact": "Board reporting includes a quarterly Moneyline Report comparing month-end asset allocation to Board targets and monthly Cash Liquidity reports covering cash, liquidity profile, subscription-line exposure and unfunded commitments.",
+   "quote": "• Moneyline Report that presents the month-end Asset Allocation of the System \nas compared to the Asset Allocation plan targets approved by the Board. \n \nOn a monthly basis, the Board is provided via the Board’s governance platform: \n \n• Cash Liquidity reports which include current and forecasted cash, the liquidity \nprofile of the fund, subscription line exposure (updated quarterly), and ",
+   "values": [],
+   "use": "Defines report outputs / diagnostics cadence for the engine"
+  },
+  {
+   "id": "n23",
+   "file": "psers_investment_policy_statement_2025-10.pdf",
+   "fact": "Allocations are expressed as Economic Exposure, which includes Asset Allocation Leverage as defined in the Leverage Policy.",
+   "quote": "The table below sets forth Targets and Ranges for each Asset Class and sub-asset \nclass. Allocations are in the form of Economic Exposure, which includes Asset \nAllocation Leverage as defined in the Leverage Policy. ",
+   "values": [],
+   "use": "Defines the exposure measure the range engine must compute"
+  },
+  {
+   "id": "n24",
+   "file": "psers_investment_policy_statement_2025-10.pdf",
+   "fact": "Except for Explicitly Levered Portfolios, cash held in each Investment Manager's portfolio is treated as fully invested and included in that manager's asset class.",
+   "quote": "• For purposes of this analysis, and with the exception of Explicitly Levered \nPortfolios, as defined in the Leverage Policy, cash and cash equivalents held in \neach Investment Manager’s portfolio will be considered fully invested based on \nthat advisor’s objectives (i.e. cash in an equity Investment Manager’s account will \nbe considered as part of Public Equity in the table above). ",
+   "values": [],
+   "use": "Cash-treatment rule when aggregating exposures for range tests"
+  },
+  {
+   "id": "n25",
+   "file": "psers_public_markets_asset_class_policy_2024-05.pdf",
+   "fact": "The Public Markets Asset Class Policy applies to Public Equity, Public Fixed Income, Public Commodities, Public Real Estate, Public Infrastructure, Absolute Return and Cash.",
+   "quote": "The Public Markets Asset Class Policy (“Policy”) applies to investments within the \nPublic Equity , Public Fixed Income, Public Commodities, Public Real Estate, \nPublic Infrastructure, Absolute Return , and Cash  asset classes (the “Portfolios”) \nwithin the Pennsylvania, Public School Employees’ Retirement System (“PSERS”) \nDefined Benefit Fund (the “Fund”). ",
+   "values": [],
+   "use": "Scope of public-markets rules in the engine"
+  },
+  {
+   "id": "n26",
+   "file": "psers_public_markets_asset_class_policy_2024-05.pdf",
+   "fact": "Cash assets are mostly short-duration fixed income managed consistent with rules governing money market funds (SEC Rule 2a7); the portion outside those parameters is Enhanced Cash.",
+   "quote": "consistent with rules governing money market funds (SEC Rule 2a7).  A small \nportion of these fixed income assets  fall outside of these parameters to provide \nenhanced risk adjusted returns and diversification to the overall Fund. These \nassets are referred to as Enhanced Cash.   ",
+   "values": [],
+   "use": "Links cash sleeve to SEC Rule 2a-7 constraints"
+  },
+  {
+   "id": "n27",
+   "file": "psers_public_markets_asset_class_policy_2024-05.pdf",
+   "fact": "Enhanced Cash shall not exceed the lower of $1.0 billion or 30% of the combined Cash and Enhanced Cash Composite.",
+   "quote": "Enhanced Cash shall not exceed the lower of $1.0 billion or the amount equal to \n30% of the combined Cash and Enhanced Cash Composite. ",
+   "values": [
+    {
+     "name": "Enhanced Cash cap",
+     "value": 1.0,
+     "unit": "USD billions",
+     "period": "May 2024"
+    },
+    {
+     "name": "Enhanced Cash composite share cap",
+     "value": 30.0,
+     "unit": "%",
+     "period": "May 2024"
+    }
+   ],
+   "use": "Enhanced Cash concentration hard block"
+  },
+  {
+   "id": "n28",
+   "file": "psers_public_markets_asset_class_policy_2024-05.pdf",
+   "fact": "Single security, sector/industry and country concentration limits are not set in the policy; they shall be defined in the manager guidelines.",
+   "quote": "Single security, sector / industry, and country concentration limits shall be \ndefined in the manager guidelines where applicable. ",
+   "values": [],
+   "use": "Boundary: security/sector limits require manager guideline data absent from public files"
+  },
+  {
+   "id": "n29",
+   "file": "psers_public_markets_asset_class_policy_2024-05.pdf",
+   "fact": "The allocation to a single active External Manager mandate within each asset class is limited on an ongoing basis to a percentage of Fund NAV shown in the tracking-error table.",
+   "quote": "The allocation to a single active External Manager mandate, within each asset \nclass, is limited on an ongoing basis  to a percentage of the Fund’s NAV as \nshown in the table above in Section VIII. A.   ",
+   "values": [],
+   "use": "Single-manager concentration rule in public markets"
+  },
+  {
+   "id": "n30",
+   "file": "psers_public_markets_asset_class_policy_2024-05.pdf",
+   "fact": "A single External Manager of a passive exposure, including the directed beta overlay program, is not subject to the concentration limits but is limited by Board Resolution.",
+   "quote": "The allocation to a single External Manager of a passive exposure, including \nthe directed beta overlay program , is not subject to the concentration limits \nabove but shall be limited by Board Resolution. ",
+   "values": [],
+   "use": "Passive-manager exemption in the concentration rule"
+  },
+  {
+   "id": "n31",
+   "file": "psers_public_markets_asset_class_policy_2024-05.pdf",
+   "fact": "The CIO has discretion over timing and reduction of an over-limit External Manager exposure but is not permitted to allocate additional exposure to portfolios above the limit.",
+   "quote": "The CIO shall have discretion on the timing and reduction of  any External \nManager exposure exceeding the limit  and will communicate any such over -\nallocation to the Board .  Lastly, the CIO is not permitted to allocate additional \nexposure to portfolios with allocations above the limit.  ",
+   "values": [],
+   "use": "Hard block on adding to an over-limit account"
+  },
+  {
+   "id": "n32",
+   "file": "psers_public_markets_asset_class_policy_2024-05.pdf",
+   "fact": "Fund NAV for concentration testing is the Total Fund Net Asset Value from the most recent finalized Total Fund Report.",
+   "quote": "**Fund NAV is the Total Fund Net Asset Value, as sourced from the most recent finalized Total  \nFund Report. ",
+   "values": [],
+   "use": "Defines the denominator for manager concentration tests"
+  },
+  {
+   "id": "n33",
+   "file": "psers_public_markets_asset_class_policy_2024-05.pdf",
+   "fact": "The tracking-error expectation range for U.S. Equity is 0-150 bps, Non-U.S. Equity 0-400 bps and Global Equity 0-250 bps.",
+   "quote": "0-150 \n0-400 \n0-250 ",
+   "values": [
+    {
+     "name": "U.S. Equity tracking error ceiling",
+     "value": 150.0,
+     "unit": "bps",
+     "period": "May 2024"
+    },
+    {
+     "name": "Non-U.S. Equity tracking error ceiling",
+     "value": 400.0,
+     "unit": "bps",
+     "period": "May 2024"
+    },
+    {
+     "name": "Global Equity tracking error ceiling",
+     "value": 250.0,
+     "unit": "bps",
+     "period": "May 2024"
+    }
+   ],
+   "use": "Tracking-error soft-limit thresholds"
+  },
+  {
+   "id": "n34",
+   "file": "psers_public_markets_asset_class_policy_2024-05.pdf",
+   "fact": "Realized tracking error above the expected ranges is not treated as a policy violation but as an indication of market events to be communicated to the Investment Committee.",
+   "quote": "of the expected outcomes for an asset class, sub -asset class, or specific \ninvestment manager mandate.  Instances of realized tracking error in excess of \nthese ranges shall not be considered a policy violation, but rather an indication \nof market events to be communicated to the Investment Committee through the \nestablished reporting channels. ",
+   "values": [],
+   "use": "Soft-limit treatment for tracking-error breaches"
+  },
+  {
+   "id": "n35",
+   "file": "psers_private_markets_asset_class_policy_2024-03.pdf",
+   "fact": "The Private Markets Asset Class Policy applies to Private Equity, Private Real Estate, Private Credit, Private Infrastructure and Private Commodities.",
+   "quote": "This Private Markets Asset Class Policy (the “Policy”) applies to investments within \nthe Private Equity, Private Real Estate, Private Credit, Private Infrastructure, and \nPrivate Commodities  portfolios (the “Portfolio s”) within the Pennsylvania Public  \nSchool Employees’ Retirement System (“PSERS”) Defined Benefit Fund (the \n“Fund”). ",
+   "values": [],
+   "use": "Scope of private-markets rules"
+  },
+  {
+   "id": "n36",
+   "file": "psers_private_markets_asset_class_policy_2024-03.pdf",
+   "fact": "Table I sets co-investment and secondary authorized limits of $1,500M Private Equity, $500M Private Credit, $500M Private Real Estate, $1,000M Private Infrastructure and $250M Private Commodities, with per-investment limits of $75M/$75M/$75M/$150M/$75M.",
+   "quote": "         Table I: Co-Investment and Secondary Investments Authorized Limits \n \n Portfolio \n Private  Equity Private  Credit Private Real Estate Private Infrastructure Private Commodities \nAuthorized Limit \n($M) 1,500 500 500 1,000 250 \nPer Investment  75 75 75 150 75 ",
+   "values": [
+    {
+     "name": "Private Equity authorized limit",
+     "value": 1500.0,
+     "unit": "USD millions",
+     "period": "March 2024"
+    },
+    {
+     "name": "Private Credit authorized limit",
+     "value": 500.0,
+     "unit": "USD millions",
+     "period": "March 2024"
+    },
+    {
+     "name": "Private Real Estate authorized limit",
+     "value": 500.0,
+     "unit": "USD millions",
+     "period": "March 2024"
+    },
+    {
+     "name": "Private Infrastructure authorized limit",
+     "value": 1000.0,
+     "unit": "USD millions",
+     "period": "March 2024"
+    },
+    {
+     "name": "Private Commodities authorized limit",
+     "value": 250.0,
+     "unit": "USD millions",
+     "period": "March 2024"
+    },
+    {
+     "name": "Private Equity per-investment limit",
+     "value": 75.0,
+     "unit": "USD millions",
+     "period": "March 2024"
+    },
+    {
+     "name": "Private Credit per-investment limit",
+     "value": 75.0,
+     "unit": "USD millions",
+     "period": "March 2024"
+    },
+    {
+     "name": "Private Real Estate per-investment limit",
+     "value": 75.0,
+     "unit": "USD millions",
+     "period": "March 2024"
+    },
+    {
+     "name": "Private Infrastructure per-investment limit",
+     "value": 150.0,
+     "unit": "USD millions",
+     "period": "March 2024"
+    },
+    {
+     "name": "Private Commodities per-investment limit",
+     "value": 75.0,
+     "unit": "USD millions",
+     "period": "March 2024"
+    }
+   ],
+   "use": "Co-investment/secondary headroom rule"
+  },
+  {
+   "id": "n37",
+   "file": "psers_private_markets_asset_class_policy_2024-03.pdf",
+   "fact": "Co-investment and secondary available capital equals the applicable Table I authorized limit minus contributed capital and unfunded commitments plus return of principal.",
+   "quote": "Applicable Portfolio Authorized Limit (per Table I) \n(-) \nContributed Capital \n(-) \nUnfunded Commitments \n(+) \nReturn of Principal \n(=) \nAvailable Capital ",
+   "values": [],
+   "use": "Formula the engine uses to compute remaining co-investment capacity"
+  },
+  {
+   "id": "n38",
+   "file": "psers_private_markets_asset_class_policy_2024-03.pdf",
+   "fact": "A commitment to a commingled vehicle is limited to the lesser of 30% of the expected vehicle size or Authorized Limit A of Total Fund NAV; separate accounts/funds-of-one and co-investment vehicles are excluded.",
+   "quote": "I. A commitment to a commingled vehicle is limited to the lesser of (i) 30% of \nthe expected size of the commingled vehicle or (ii) Authorized Limit ( A) of \nthe Total Fund Net Asset Value as  sourced from the most recent finalized  \nTotal Fund Report at the time of recommendation.  ",
+   "values": [
+    {
+     "name": "Commingled vehicle size limit",
+     "value": 30.0,
+     "unit": "% of expected vehicle size",
+     "period": "March 2024"
+    }
+   ],
+   "use": "Private markets commitment concentration hard block"
+  },
+  {
+   "id": "n39",
+   "file": "psers_private_markets_asset_class_policy_2024-03.pdf",
+   "fact": "Maximum total exposure (net asset value plus unfunded commitments) to all investments sponsored by a single External Manager within a Portfolio is limited to Authorized Limit B of Total Fund NAV.",
+   "quote": "II. Within a Portfolio, PSERS’ maximum total exposure (defined as net asset \nvalue plus unfunded commitments) to all investments sponsored by a single \nExternal Manager, is limited to (B) of the Total Fund Net Asset Value , as \nsourced from the most recent finalized Total Fund Report at  the time of \nrecommendation. ",
+   "values": [],
+   "use": "Private markets single-manager aggregate exposure rule"
+  },
+  {
+   "id": "n40",
+   "file": "psers_private_markets_asset_class_policy_2024-03.pdf",
+   "fact": "Table II sets Authorized Limit A at 1.5% and Authorized Limit B at 3.5% of Total Fund NAV for every private portfolio.",
+   "quote": "A 1.5% 1.5% 1.5% 1.5% 1.5% \nB 3.5% 3.5% 3.5% 3.5% 3.5% ",
+   "values": [
+    {
+     "name": "Authorized Limit A",
+     "value": 1.5,
+     "unit": "% of Total Fund NAV",
+     "period": "March 2024"
+    },
+    {
+     "name": "Authorized Limit B",
+     "value": 3.5,
+     "unit": "% of Total Fund NAV",
+     "period": "March 2024"
+    }
+   ],
+   "use": "Numeric thresholds for private manager exposure"
+  },
+  {
+   "id": "n41",
+   "file": "psers_private_markets_asset_class_policy_2024-03.pdf",
+   "fact": "A Table II breach caused by NAV growth of existing investments does not compel PSERS to reduce exposure; instead prospective investments that would breach a limit are not considered for recommendation absent Board authorization.",
+   "quote": "For the avoidance of doubt, the breaching of any limit outlined in Table II  due \nto NAV growth of existing investments does not compel PSERS to reduce \nexposure to cure the breach. Rather, prospective investments resulting in a \nbreach of any applicable authorized limit will not be considered for \nrecommendation, unless otherwise authorized by the Board. ",
+   "values": [],
+   "use": "Soft-block vs hard-block treatment of passive drift"
+  },
+  {
+   "id": "n42",
+   "file": "psers_private_markets_asset_class_policy_2024-03.pdf",
+   "fact": "Where it is unclear which limit applies, IOP seeks the opinion of the Head of Risk and Compliance for final determination.",
+   "quote": "In the event it is unclear as to which limit applies to a prospective investment, \nthe IOP will seek the opinion of the Head of Risk and Compliance  for final \ndetermination. Such opinion  shall be appended to the recommendation ",
+   "values": [],
+   "use": "Rule-ambiguity escalation / diagnostics routing"
+  },
+  {
+   "id": "n43",
+   "file": "psers_private_markets_asset_class_policy_2024-03.pdf",
+   "fact": "New Direct Real Estate Investments are not permitted; annual capital budgets in excess of $25 million require Board approval.",
+   "quote": "Investments. Annual capital budgets in excess of $25 million shall require \nBoard approval. Direct Real Estate Investments will be audited and appraised ",
+   "values": [
+    {
+     "name": "Direct real estate capital budget Board approval threshold",
+     "value": 25.0,
+     "unit": "USD millions",
+     "period": "March 2024"
+    }
+   ],
+   "use": "Investment-permission hard block and approval threshold"
+  },
+  {
+   "id": "n44",
+   "file": "psers_derivatives_and_leverage_policy_2025-10.pdf",
+   "fact": "The use of derivatives and leverage for speculative purposes is not allowed; use is speculative if inconsistent with the IPS, supporting policies, portfolio guidelines or other governing documents.",
+   "quote": "The use of derivatives and leverage for speculative purposes  is not allowed . \nDerivatives and leverage are considered speculative if their use is inconsistent with \nthe IPS and its supporting Policies, portfolio guidelines, or any other governing  \ndocuments. ",
+   "values": [],
+   "use": "Hard block for speculative derivatives"
+  },
+  {
+   "id": "n45",
+   "file": "psers_derivatives_and_leverage_policy_2025-10.pdf",
+   "fact": "Category A derivatives are cleared instruments that are generally standardized, exchange-traded and cleared through a clearinghouse.",
+   "quote": "• Category A derivatives are cleared instruments. An example  of a Category A \nderivative is a futures contract on the S&P 500. Common characteristics of \nCategory A derivatives are that they are generally standardized instruments \nwhich are exchange -traded, cleared through a clearinghouse , and subject to  \nregulation. ",
+   "values": [],
+   "use": "Instrument-eligibility block classifications"
+  },
+  {
+   "id": "n46",
+   "file": "psers_derivatives_and_leverage_policy_2025-10.pdf",
+   "fact": "Category B derivatives are non-cleared OTC instruments, customized for the parties and not cleared through a clearinghouse.",
+   "quote": "• Category B derivatives are non -cleared instruments. These are often also \nknown as OTC (over the counter) derivatives. An example of a Category  B \nderivative is a total return swap on an equity index. These  types of derivatives \nare customized, rather than standardized, for the parties engaged in a \ntransaction not cleared through a  clearinghouse. Internal trading on non -",
+   "values": [],
+   "use": "OTC instrument classification for counterparty controls"
+  },
+  {
+   "id": "n47",
+   "file": "psers_derivatives_and_leverage_policy_2025-10.pdf",
+   "fact": "Internal trading on non-cleared (Category B) instruments is prohibited until such time as approved by the PSERS Board.",
+   "quote": "Internal trading on non -\ncleared instruments are prohibited until such time as approved by the PSERS \nBoard.",
+   "values": [],
+   "use": "Hard block on internal OTC trading"
+  },
+  {
+   "id": "n48",
+   "file": "psers_derivatives_and_leverage_policy_2025-10.pdf",
+   "fact": "Asset Allocation Leverage, also known as Explicit Leverage, is economic exposure in excess of capital for asset allocation purposes and may be deployed within any Public Markets asset class and only in separate accounts.",
+   "quote": "• Asset Allocation Leverage , also known as Explicit Leverage, is economic \nexposure in excess of capital  for asset allocation purposes . Asset Allocation \nLeverage may be deployed within any Public Markets asset class and only in \nseparate accounts. In the Asset Allocation section of the IPS, Asset Allocation ",
+   "values": [],
+   "use": "Leverage test definitions"
+  },
+  {
+   "id": "n49",
+   "file": "psers_derivatives_and_leverage_policy_2025-10.pdf",
+   "fact": "Net Leverage is defined as the sum of the allocation to Cash and the allocation to Explicit Leverage (expressed as a negative number), bounded by the IPS Policy Range.",
+   "quote": "Leverage is known as Explicit Leverage. Net Leverage is defined as the sum \nof the allocation to Cash and the allocation to Explicit Leverage ( where the \nallocation to  Explicit Leverage is expressed as a negative number) . Net \nLeverage is bounded by a Policy Range as stipulated in the IPS.   ",
+   "values": [],
+   "use": "Net leverage calculation rule"
+  },
+  {
+   "id": "n50",
+   "file": "psers_derivatives_and_leverage_policy_2025-10.pdf",
+   "fact": "Strategy Leverage is economic exposure in excess of capital to achieve the return-risk characteristics of a specific fund, portfolio or strategy, limited by account guidelines or fund documentation.",
+   "quote": "• Strategy Leverage is defined as economic exposure in excess of capital for \npurposes of achieving the target return-risk characteristics of a specific fund, \nportfolio, or strategy.  Strategy Leverage can be taken in separate accounts \nand fund structures as limited by each separate account portfolio’s guidelines \nor governing fund documentation.   ",
+   "values": [],
+   "use": "Account-level leverage limit rule"
+  },
+  {
+   "id": "n51",
+   "file": "psers_derivatives_and_leverage_policy_2025-10.pdf",
+   "fact": "Borrowings by the Fund through a line of credit, pension obligation bond or similar facility are not permitted without prior approval of the Investment Committee.",
+   "quote": "Borrowings by the Fund through the incurrence or issuing of debt under a line of \ncredit, pension obligation bond, or other similar facility, shall not be permitted \nwithout the prior approval of the Investment Committee. ",
+   "values": [],
+   "use": "Hard block on fund-level borrowings"
+  },
+  {
+   "id": "n52",
+   "file": "psers_derivatives_and_leverage_policy_2025-10.pdf",
+   "fact": "Derivative counterparties (or parent guarantors) must be rated at least BBB- or Baa3 by at least one NRSRO.",
+   "quote": "• Counterparty (or its parent guarantor if the counterparty itself is an unrated \nsubsidiary) must be rated at least BBB- or Baa3  by at least one of the \nNationally Recognized Statistical Rating Organization’s.  ",
+   "values": [],
+   "use": "Counterparty eligibility hard block (rating floor)"
+  },
+  {
+   "id": "n53",
+   "file": "psers_derivatives_and_leverage_policy_2025-10.pdf",
+   "fact": "Applicable swap transactions must be approved by a Qualified Independent Representative duly authorized by PSERS under the QIR Policy.",
+   "quote": "• Applicable swap transactions  must be approved by a “Qualified \nIndependent Representative” (“QIR”)  duly authorized by PSERS , as \ndocumented in the QIR Policy.   ",
+   "values": [],
+   "use": "Swap approval control"
+  },
+  {
+   "id": "n54",
+   "file": "psers_derivatives_and_leverage_policy_2025-10.pdf",
+   "fact": "To avoid being the reporting party under CFTC parts 43, 45 and 46, swaps, FX forwards and FX swaps may only be transacted with fully or provisionally registered swap dealers.",
+   "quote": "• In order to ensure that PSERS is not the “reporting party”, under parts 43, \n45, and 46, of the Commodity Futures Trading Commission (“CFTC”) \nregulations, swaps, forward foreign exchange transactions, and foreign \nexchange swaps may only be transacted with parties that are fully \nRegistered Swap Dealers or Provisionally Registered Swap Dealers with \nthe CFTC. ",
+   "values": [],
+   "use": "Counterparty registration eligibility rule"
+  },
+  {
+   "id": "n55",
+   "file": "psers_derivatives_and_leverage_policy_2025-10.pdf",
+   "fact": "The policy's worked example starts with a $72 billion Fund, $6 billion of total return swap exposure, $1.5 billion of that exposure backed by assets and $5 billion of unencumbered cash.",
+   "quote": "• $72 billion in the Fund \n• $6 billion in exposure from total return swaps across a variety of asset classes \nsuch as Gold, Commodities, TIPS, REITs, and Public Infrastructure \n• $1.5 billion of that $6 billion in exposure is backed by assets \n• $5 billion of Cash that is not encumbered but available for investments and \nbenefit payments ",
+   "values": [
+    {
+     "name": "Fund size in example",
+     "value": 72.0,
+     "unit": "USD billions",
+     "period": "illustrative"
+    },
+    {
+     "name": "Total return swap exposure",
+     "value": 6.0,
+     "unit": "USD billions",
+     "period": "illustrative"
+    },
+    {
+     "name": "Asset-backed exposure",
+     "value": 1.5,
+     "unit": "USD billions",
+     "period": "illustrative"
+    },
+    {
+     "name": "Unencumbered cash",
+     "value": 5.0,
+     "unit": "USD billions",
+     "period": "illustrative"
+    }
+   ],
+   "use": "Worked example inputs for the net leverage calculation"
+  },
+  {
+   "id": "n56",
+   "file": "psers_derivatives_and_leverage_policy_2025-10.pdf",
+   "fact": "The example concludes that Asset Allocation Leverage is the remaining $4.5 billion of the $6 billion exposure and Net Leverage is $0.5 billion, equal to $5 billion of cash less $4.5 billion of Asset Allocation Leverage.",
+   "quote": "• Asset Allocation Leverage is the remaining $4.5 billion of that $6 billion in \nexposure  \n• Net Leverage is $0.5 billion, which equals the $5 billion of Cash less $4.5 \nbillion of Asset Allocation Leverage ",
+   "values": [
+    {
+     "name": "Asset Allocation Leverage",
+     "value": 4.5,
+     "unit": "USD billions",
+     "period": "illustrative"
+    },
+    {
+     "name": "Net Leverage",
+     "value": 0.5,
+     "unit": "USD billions",
+     "period": "illustrative"
+    },
+    {
+     "name": "Cash",
+     "value": 5.0,
+     "unit": "USD billions",
+     "period": "illustrative"
+    }
+   ],
+   "use": "Worked example output for net leverage"
+  },
+  {
+   "id": "n57",
+   "file": "psers_liquidity_policy_2024-05.pdf",
+   "fact": "The IC Dashboard reports liquidity available by asset class at different time intervals, for example liquidity available within 30 days.",
+   "quote": "Limitations on less liquid asset classes are driven by the top -down allocation \nand ranges which are included in the Asset Allocation within the IPS. Elements \nwithin the IC Dashboard related to the asset allocation include liquidity available \nby asset class at different time intervals (e.g., available liquidity within 30 days).   ",
+   "values": [
+    {
+     "name": "Liquidity horizon in dashboard",
+     "value": 30.0,
+     "unit": "days",
+     "period": "May 2024"
+    }
+   ],
+   "use": "Liquidity monitoring metric definition"
+  },
+  {
+   "id": "n58",
+   "file": "psers_liquidity_policy_2024-05.pdf",
+   "fact": "In a liquidity event the CIO may act without prior Board approval but must notify the full Board, the Board's General Investment Consultant, Executive Director and Chief Counsel within 24 hours.",
+   "quote": "time typically available for executing such  measures, Board approval  prior to \nexecution may not be  feasible; however, the full Board, the Board’s General \nInvestment Consultant, PSERS Executive Director, and PSERS Chief Counsel \nwill be notified by the CIO as soon as practicable after executing such measures \nand no later than within 24 hours.  The CIO will also provide a more formal report ",
+   "values": [
+    {
+     "name": "Notification deadline",
+     "value": 24.0,
+     "unit": "hours",
+     "period": "May 2024"
+    }
+   ],
+   "use": "Emergency override notification rule"
+  },
+  {
+   "id": "n59",
+   "file": "psers_liquidity_policy_2024-05.pdf",
+   "fact": "Contingency measures may include temporary suspension of one or more IPS Target Ranges so actual allocations may move beyond the stipulated ranges.",
+   "quote": "• Temporary suspension of one or more approved Target Ranges included \nin the IPS, to allow actual allocations to move (by way of market changes \nor actions directed by the CIO) beyond the range(s) stipulated in the IPS. ",
+   "values": [],
+   "use": "Override semantics for the rule engine"
+  },
+  {
+   "id": "n60",
+   "file": "psers_liquidity_policy_2024-05.pdf",
+   "fact": "Contingency measures may include temporary suspension of derivatives used for asset allocation, currency hedging or other strategy purposes even if allocations move outside Target Ranges.",
+   "quote": "• Temporary suspension of certain derivat ives used for asset allocation, \ncurrency hedging, or other strategy specific purposes, even where such \naction may bring actual allocations outside the Target Ranges stipulated \nwithin the IPS. ",
+   "values": [],
+   "use": "Derivative override semantics during a liquidity event"
+  },
+  {
+   "id": "n61",
+   "file": "psers_securities_lending_policy_2024-05.pdf",
+   "fact": "The Securities Lending Program covers lending of securities owned by the Fund in separately managed account portfolios and reinvestment of cash collateral posted as a result.",
+   "quote": "oversight of the Program.  This policy applies to the (1) lending of securities owned \nby the Fund in separately managed account portfolios (the “ Securities Lending” of \nthe Program) and (2) reinvestment of the cash collateral posted as a result of \nSecurities Lending (the “Reinvestment Side” of the Program). ",
+   "values": [],
+   "use": "Scope of securities-lending rules"
+  },
+  {
+   "id": "n62",
+   "file": "psers_securities_lending_policy_2024-05.pdf",
+   "fact": "Publicly traded assets held in separate accounts are eligible for securities lending; the Board or IOP may restrict lending for corporate governance, investment management or other purposes.",
+   "quote": "Publicly traded assets held in separate accounts in the Fund are eligible for \nSecurities Lending activities.  The Board or IOP may restrict lending for corporate \ngovernance, investment management, or other purposes.  ",
+   "values": [],
+   "use": "Eligible-collateral/loan inventory rule"
+  },
+  {
+   "id": "n63",
+   "file": "psers_securities_lending_policy_2024-05.pdf",
+   "fact": "The Maximum Program Size is recommended by the Allocation Implementation Committee and approved by the CIO, measured as total cash collateral outstanding at any one time from securities lending.",
+   "quote": "The Maximum Program Size will be recommended by the Allocation Implementation \nCommittee (“AIC”) and approved by the CIO.  The size of the Program is determined \nas the total amount of cash collateral outstanding at any one time as a result of \nSecurities Lending.  ",
+   "values": [],
+   "use": "Securities-lending size limit definition"
+  },
+  {
+   "id": "n64",
+   "file": "sec_rule_2a-7_money_market_funds_ecfr_2026-11-01.xml",
+   "fact": "Rule 2a-7 prohibits a money market fund from acquiring any instrument with a remaining maturity greater than 397 calendar days.",
+   "quote": "<P>(i) Acquire any instrument with a remaining maturity of greater than 397 calendar days;</P>",
+   "values": [
+    {
+     "name": "Maximum remaining maturity",
+     "value": 397.0,
+     "unit": "calendar days",
+     "period": "eCFR as of 2026-11-01"
+    }
+   ],
+   "use": "Cash-sleeve eligibility hard block"
+  },
+  {
+   "id": "n65",
+   "file": "sec_rule_2a-7_money_market_funds_ecfr_2026-11-01.xml",
+   "fact": "Rule 2a-7 caps dollar-weighted average portfolio maturity (WAM) at 60 calendar days.",
+   "quote": "<P>(ii) Maintain a dollar-weighted average portfolio maturity (“WAM”) that exceeds 60 calendar days, with the dollar-weighted average based on the percentage of each security's market value in the portfolio; or</P>",
+   "values": [
+    {
+     "name": "WAM limit",
+     "value": 60.0,
+     "unit": "calendar days",
+     "period": "eCFR as of 2026-11-01"
+    }
+   ],
+   "use": "Money market WAM constraint"
+  },
+  {
+   "id": "n66",
+   "file": "sec_rule_2a-7_money_market_funds_ecfr_2026-11-01.xml",
+   "fact": "Rule 2a-7 caps dollar-weighted average life (WAL) at 120 calendar days.",
+   "quote": "<P>(iii) Maintain a dollar-weighted average portfolio maturity that exceeds 120 calendar days, determined without reference to the exceptions in paragraph (i) of this section regarding interest rate readjustments (“WAL”) and with the dollar-weighted average based on the percentage of each security's market value in the portfolio.</P>",
+   "values": [
+    {
+     "name": "WAL limit",
+     "value": 120.0,
+     "unit": "calendar days",
+     "period": "eCFR as of 2026-11-01"
+    }
+   ],
+   "use": "Money market WAL constraint"
+  },
+  {
+   "id": "n67",
+   "file": "sec_rule_2a-7_money_market_funds_ecfr_2026-11-01.xml",
+   "fact": "After such an event, the fund must provide its board a brief description of the facts and circumstances within four business days.",
+   "quote": "Following an event described in paragraph (f)(4)(i) of this section, the money market fund must provide its board of directors with a brief description of the facts and circumstances leading to such event within four business days",
+   "values": [
+    {
+     "name": "Description deadline",
+     "value": 4.0,
+     "unit": "business days",
+     "period": "eCFR as of 2026-11-01"
+    }
+   ],
+   "use": "Breach diagnostic delivery deadline"
+  },
+  {
+   "id": "n68",
+   "file": "sec_rule_2a-7_money_market_funds_ecfr_2026-11-01.xml",
+   "fact": "A government money market fund invests 99.5% or more of total assets in cash, government securities and/or fully collateralized repurchase agreements.",
+   "quote": "<P>(14) <I>Government money market fund</I> means a money market fund that invests 99.5 percent or more of its total assets in cash, government securities, and/or repurchase agreements that are collateralized fully.</P>",
+   "values": [
+    {
+     "name": "Government MMF asset threshold",
+     "value": 99.5,
+     "unit": "% of total assets",
+     "period": "eCFR as of 2026-11-01"
+    }
+   ],
+   "use": "Government fund classification test"
+  },
+  {
+   "id": "n69",
+   "file": "pa_24_pacs_8521_management_of_fund.pdf",
+   "fact": "Section 8521(a) gives the trustees exclusive control and management of the fund and full power to invest it, subject to the prudent-person standard and without speculation.",
+   "quote": "board shall be the trustees of the fund. Regardless of any other\nprovision of law governing the investments of funds under the\ncontrol of an administrative board of the State government, the\ntrustees shall have exclusive control and management of the\nsaid fund and full power to invest the same, in accordance with\nthe provisions of this section, subject, however, to the",
+   "values": [],
+   "use": "Statutory authority and prudence constraint"
+  },
+  {
+   "id": "n70",
+   "file": "pa_24_pacs_8521_management_of_fund.pdf",
+   "fact": "The State Treasurer is the custodian of the fund.",
+   "quote": "(c) Custodian of fund.-- The State Treasurer shall be the\ncustodian of the fund.",
+   "values": [],
+   "use": "Custody / asset-location rule"
+  },
+  {
+   "id": "n71",
+   "file": "pa_24_pacs_8521_management_of_fund.pdf",
+   "fact": "Board members, employees and agents stand in a fiduciary relationship to members regarding investments and disbursements and may not profit directly or indirectly.",
+   "quote": "(e) Fiduciary status of board.-- The members of the board,\nemployees of the board, and agents thereof shall stand in a\nfiduciary relationship to the members of the system regarding\nthe investments and disbursements of any of the moneys of the\nfund and shall not profit either directly or indirectly with",
+   "values": [],
+   "use": "Fiduciary conflict rule"
+  },
+  {
+   "id": "n72",
+   "file": "pa_24_pacs_8521_management_of_fund.pdf",
+   "fact": "The State Treasurer may keep on deposit an amount not exceeding 10% of the total amount in the fund for meeting disbursements.",
+   "quote": "excess of the receipts, there shall be kept available by the\nState Treasurer an amount, not exceeding 10% of the total amount\nin the fund, on deposit in any bank, savings bank or savings",
+   "values": [
+    {
+     "name": "Maximum fund amount on deposit",
+     "value": 10.0,
+     "unit": "% of total fund",
+     "period": "statute"
+    }
+   ],
+   "use": "Statutory bank-deposit concentration limit"
+  },
+  {
+   "id": "n73",
+   "file": "pa_24_pacs_8521_management_of_fund.pdf",
+   "fact": "Amounts deposited in any one bank or trust company may not exceed 25% of its paid-up capital and surplus (or 25% of unappropriated surplus for savings institutions).",
+   "quote": "adequate security for said deposit. The sum deposited in any\none bank or trust company shall not exceed 25% of the paid-up\ncapital and surplus of said bank or trust company or, in the\ncase of savings banks or savings and loan associations, shall\nnot exceed 25% of the unappropriated surplus.",
+   "values": [
+    {
+     "name": "Per-institution deposit limit",
+     "value": 25.0,
+     "unit": "% of capital and surplus",
+     "period": "statute"
+    }
+   ],
+   "use": "Statutory counterparty deposit limit"
+  },
+  {
+   "id": "n74",
+   "file": "pa_24_pacs_8521_management_of_fund.pdf",
+   "fact": "The board may make venture capital, private placement and other alternative investments that meet the prudence standard.",
+   "quote": "(h) Venture capital, private placement and alternative\ninvestments.-- The board in its prudent discretion may make any\nventure capital investment, private placement investment or\nother alternative investment of any kind, structure or manner\nwhich meets the standard of prudence set forth in subsection\n(a).",
+   "values": [],
+   "use": "Permissive authority for private markets"
+  },
+  {
+   "id": "n75",
+   "file": "pa_24_pacs_8521_management_of_fund.pdf",
+   "fact": "Where the board invests through a business organization, the Fund's liability is limited to the amount of its investment.",
+   "quote": "the laws of any jurisdiction, provided that, in any such case,\nthe liability of the Public School Employees' Retirement Fund\nshall be limited to the amount of its investment.",
+   "values": [],
+   "use": "Liability-limitation eligibility rule"
+  },
+  {
+   "id": "n76",
+   "file": "pa_24_pacs_8527_northern_ireland_investments.pdf",
+   "fact": "Section 8527 requires that fund assets invested in institutions doing business in or with Northern Ireland be invested subject to the annual affirmative-action determination.",
+   "quote": "(a) General rule.-- Notwithstanding any other provision of\nlaw, on and after the effective date of this section, any moneys\nor assets of the fund which shall remain or be invested in the\nstocks, securities or other obligations of any institution or\ncompany doing business in or with Northern Ireland or with\nagencies or instrumentalities thereof shall be invested subject",
+   "values": [],
+   "use": "Northern Ireland restriction trigger"
+  },
+  {
+   "id": "n77",
+   "file": "pa_24_pacs_8527_northern_ireland_investments.pdf",
+   "fact": "On or before January 1 of each year the board must determine whether institutions doing business in Northern Ireland have taken affirmative action to eliminate ethnic or religious discrimination.",
+   "quote": "(b) Annual review.-- On or before January 1 of each year,\nthe board shall determine the existence of affirmative action\ntaken by institutions or companies doing business in Northern\nIreland to eliminate ethnic or religious discrimination based\non actions taken for:",
+   "values": [
+    {
+     "name": "Annual review deadline",
+     "value": 1.0,
+     "unit": "month (January)",
+     "period": "annual"
+    }
+   ],
+   "use": "Annual refresh of the divestment restricted list"
+  },
+  {
+   "id": "n78",
+   "file": "pa_24_pacs_8527_northern_ireland_investments.pdf",
+   "fact": "Consistent with sound investment policy, the board shall invest so that investments in institutions doing business in or with Northern Ireland reflect the advances made in eliminating discrimination.",
+   "quote": "(c) Investments.-- Consistent with sound investment policy,\nthe board shall invest the assets of the fund in such a manner\nthat the investments in institutions doing business in or with\nNorthern Ireland shall reflect the advances made by the\ninstitutions in eliminating discrimination as established\npursuant to subsection (b).",
+   "values": [],
+   "use": "Substance of the Northern Ireland divestment restriction"
+  },
+  {
+   "id": "n79",
+   "file": "psers_compliance_charter.pdf",
+   "fact": "PSERS' Executive Director and Chief Counsel delegate all necessary power and authority to the Chief Compliance Officer to perform the duties in the Compliance Charter.",
+   "quote": "PSERS Executive Director and Chief Counsel hereby delegate all necessary power and authority to the \nCCO for the CCO  to perform the duties and responsibilities described in this Charter. This delegation \nincludes direct access to senior management, internal information, internal systems, contractors, ",
+   "values": [],
+   "use": "Authority for the compliance function owning the rule engine"
+  },
+  {
+   "id": "n80",
+   "file": "psers_compliance_charter.pdf",
+   "fact": "The CCO must regularly meet with the Chief Investment Officer and/or the CIO's designee on investment compliance related issues.",
+   "quote": "• Regularly meet with the Chief Investment Officer and/or the Chief Investment \nOfficer’s designee on investment compliance related issues. ",
+   "values": [],
+   "use": "Operating relationship between compliance and investment staff"
+  },
+  {
+   "id": "n81",
+   "file": "psers_acfr_fy2025.pdf",
+   "fact": "At June 30, 2025 and 2024 the System had no single issuer that exceeded 5% of total investments, excluding U.S. government and pooled investments.",
+   "quote": "issuer. As of June 30, 2025 and 2024, the System had \nno single issuer that exceeded 5% of total investments. ",
+   "values": [
+    {
+     "name": "Single-issuer concentration threshold",
+     "value": 5.0,
+     "unit": "% of total investments",
+     "period": "FY2025"
+    }
+   ],
+   "use": "Reference concentration test result for diagnostics validation"
+  },
+  {
+   "id": "n82",
+   "file": "psers_acfr_fy2025.pdf",
+   "fact": "The System did not participate in a securities lending program with a third-party agent in FY2025; the program had been suspended as of October 31, 2023.",
+   "quote": "The System did not participate in a securities lending \nprogram with a third party agent for the fiscal year \nended June 30, 2025. The System did participate in a \nsecurities lending program for part of the fiscal year \nended June 30, 2024 due to the program being \nsuspended as of October 31, 2023.  Under this program, ",
+   "values": [
+    {
+     "name": "Suspension date day",
+     "value": 31.0,
+     "unit": "day",
+     "period": "2023-10-31"
+    },
+    {
+     "name": "Suspension year",
+     "value": 2023.0,
+     "unit": "year",
+     "period": "2023-10-31"
+    }
+   ],
+   "use": "Securities-lending module status (inactive)"
+  },
+  {
+   "id": "n83",
+   "file": "psers_acfr_fy2025.pdf",
+   "fact": "As of June 30, 2025 and 2024, the fair value of loaned securities was $0.",
+   "quote": "As of June 30, 2025 and 2024, the fair value of loaned \nsecurities was $0. ",
+   "values": [
+    {
+     "name": "Fair value of loaned securities",
+     "value": 0.0,
+     "unit": "USD",
+     "period": "FY2025"
+    }
+   ],
+   "use": "Zero-balance check for lending limits"
+  },
+  {
+   "id": "n84",
+   "file": "psers_acfr_fy2025.pdf",
+   "fact": "Securities lending collateral was required to be not less than 102% of the fair value of securities loaned and was marked to market daily.",
+   "quote": "collateral, which was required to be in an amount not \nless than 102% of the fair value of any securities loaned. \nCollateral was marked-to-market daily. If the fair value of ",
+   "values": [
+    {
+     "name": "Required collateral",
+     "value": 102.0,
+     "unit": "% of loaned value",
+     "period": "FY2024 program"
+    }
+   ],
+   "use": "Collateralization limit for lending rules"
+  },
+  {
+   "id": "n85",
+   "file": "psers_acfr_fy2025.pdf",
+   "fact": "At June 30, 2025 derivative notionals included $325,765 thousand Treasury futures long, $405,868 thousand U.S. equity futures, $496,295 thousand commodity futures and $113,754 thousand FX forwards/spot.",
+   "quote": "  Treasury futures $ 325,765 $ 323,652 \n  U.S. equity futures  405,868  173,375 \n  Commodity futures  496,295  471,939 \nFutures contracts - short:\n  Treasury futures  717  6,894 \nForeign exchange forward and spot contracts, gross  113,754  7,040,217 ",
+   "values": [
+    {
+     "name": "Treasury futures long notional",
+     "value": 325765.0,
+     "unit": "USD thousands",
+     "period": "2025-06-30"
+    },
+    {
+     "name": "U.S. equity futures notional",
+     "value": 405868.0,
+     "unit": "USD thousands",
+     "period": "2025-06-30"
+    },
+    {
+     "name": "Commodity futures notional",
+     "value": 496295.0,
+     "unit": "USD thousands",
+     "period": "2025-06-30"
+    },
+    {
+     "name": "FX forwards/spot notional",
+     "value": 113754.0,
+     "unit": "USD thousands",
+     "period": "2025-06-30"
+    }
+   ],
+   "use": "Derivative exposure baseline for leverage monitoring"
+  },
+  {
+   "id": "n86",
+   "file": "psers_acfr_fy2025.pdf",
+   "fact": "Explicit leverage had a 4.5% target and was deployed mainly through total return swaps to gain exposure to fixed income and real assets.",
+   "quote": "Explicit leverage, with a target allocation of 4.5% was utilized in the asset allocation as a means of gaining exposure \nto a portion of the above fixed income and real assets asset classes. Leverage was deployed through use of \nderivative instruments (typically total return swaps) that allow the System to gain market exposure. ",
+   "values": [
+    {
+     "name": "Explicit leverage target",
+     "value": 4.5,
+     "unit": "%",
+     "period": "FY2025"
+    }
+   ],
+   "use": "Target-vs-actual leverage diagnostic"
+  },
+  {
+   "id": "n87",
+   "file": "psers_acfr_fy2025.pdf",
+   "fact": "A 4.5% cash target offsets the 4.5% explicit leverage target, producing a net leverage target of 0.0%.",
+   "quote": "Finally, the System had a 4.5% target allocation to cash, consisting of short-duration, liquid, high quality securities, \nresulting in a net leverage target of 0.0%(the net of the targets for explicit leverage and cash).",
+   "values": [
+    {
+     "name": "Cash target",
+     "value": 4.5,
+     "unit": "%",
+     "period": "FY2025"
+    },
+    {
+     "name": "Net leverage target",
+     "value": 0.0,
+     "unit": "%",
+     "period": "FY2025"
+    }
+   ],
+   "use": "Net leverage reconciliation"
+  },
+  {
+   "id": "n88",
+   "file": "psers_acfr_fy2025.pdf",
+   "fact": "At June 30, 2025 the Portfolio Summary shows leverage of $(2,359,807) thousand, cash and equivalents of $3,678,081 thousand and total pension investments of $81,217,140 thousand.",
+   "quote": "Leverage  (2,359,807)  (2.9) \nCash and Cash Equivalents  3,678,081  4.5 \nTotal Net Leverage  1,318,274  1.6 \nTotal Pension investments*  81,217,140  100.0 ",
+   "values": [
+    {
+     "name": "Leverage",
+     "value": -2359807.0,
+     "unit": "USD thousands",
+     "period": "2025-06-30"
+    },
+    {
+     "name": "Cash and cash equivalents",
+     "value": 3678081.0,
+     "unit": "USD thousands",
+     "period": "2025-06-30"
+    },
+    {
+     "name": "Total pension investments",
+     "value": 81217140.0,
+     "unit": "USD thousands",
+     "period": "2025-06-30"
+    }
+   ],
+   "use": "Reconciliation anchors for exposure calculations"
+  },
+  {
+   "id": "n89",
+   "file": "psers_acfr_fy2025.pdf",
+   "fact": "Over the past 20 fiscal years PSERS paid out $46.2 billion more in benefits than contributions received, an average negative external cash flow of about $2.3 billion per year.",
+   "quote": "the System has paid out $46.2 billion more in benefits than it has received in member and employer contributions \n(i.e., the System has experienced negative external cash flow). The average negative external cash flow was \napproximately $2.3 billion per year during this period. This annual funding deficiency represents the amount of ",
+   "values": [
+    {
+     "name": "Cumulative negative cash flow",
+     "value": 46.2,
+     "unit": "USD billions",
+     "period": "20 fiscal years to 2025"
+    },
+    {
+     "name": "Average annual negative cash flow",
+     "value": 2.3,
+     "unit": "USD billions",
+     "period": "20 fiscal years to 2025"
+    }
+   ],
+   "use": "Liquidity monitoring context"
+  },
+  {
+   "id": "n90",
+   "file": "psers_acfr_fy2025.pdf",
+   "fact": "The 10 largest equity holdings totaled $4,822,023 thousand at June 30, 2025, led by NVIDIA at $944,967 thousand.",
+   "quote": "NVIDIA Corporation 5,981 $ 944,967 \nMicrosoft Corporation 1,823  906,715 \nApple Inc. 3,663  751,557 \nAmazon.com, Inc. 2,317  508,395 \nMeta Platforms, Inc. 532  393,023 \nBroadcom Inc. 1,153  317,874 \nNextEra Energy, Inc. 3,878  269,196 \nTransurban Group 28,409  260,281 \nAlphabet, Inc. 1,427  251,548 \nBerkshire Hathaway Inc. 450  218,467 \nTotal of 10 Largest Holdings $ 4,822,023 ",
+   "values": [
+    {
+     "name": "Top 10 equity holdings",
+     "value": 4822023.0,
+     "unit": "USD thousands",
+     "period": "2025-06-30"
+    },
+    {
+     "name": "NVIDIA holding",
+     "value": 944967.0,
+     "unit": "USD thousands",
+     "period": "2025-06-30"
+    }
+   ],
+   "use": "Reference top-10 concentration diagnostic"
+  },
+  {
+   "id": "n91",
+   "file": "psers_acfr_fy2025.pdf",
+   "fact": "The TIPS portfolio may be levered using TIPS total return swaps up to 3:1.",
+   "quote": "manager is permitted to leverage the portfolio using \nTIPS total return swaps up to 3:1.",
+   "values": [
+    {
+     "name": "TIPS leverage limit",
+     "value": 3.0,
+     "unit": "x",
+     "period": "FY2025"
+    }
+   ],
+   "use": "Strategy leverage limit for inflation-protected sleeve"
+  },
+  {
+   "id": "n92",
+   "file": "psers_acfr_fy2025.pdf",
+   "fact": "IQ-EQ (formerly Constellation Advisers LLC) provides investment compliance services to PSERS as of June 30, 2025.",
+   "quote": "commenting on compliance with investment policies; Aksia, LLC, serves as private markets consultant; and IQ-EQ \n(f.k.a. Constellation Advisers LLC), provides investment compliance services. ",
+   "values": [],
+   "use": "Identifies the outsourced investment compliance service provider"
+  },
+  {
+   "id": "n93",
+   "file": "psers_acfr_fy2025.pdf",
+   "fact": "The actuarial assumed rate referenced in the ACFR investment objectives is currently 7.00%.",
+   "quote": "• to earn a long-term total return, net of fees, and investment and administrative expenses, that equals or \nexceeds the actuarial assumed rate approved by the Board (currently 7.00%);",
+   "values": [
+    {
+     "name": "Actuarial assumed rate",
+     "value": 7.0,
+     "unit": "%",
+     "period": "FY2025"
+    }
+   ],
+   "use": "Performance objective reference"
+  },
+  {
+   "id": "n94",
+   "file": "psers_asset_allocation_2026-06-30.pdf",
+   "fact": "Total Fund Market Value at June 30, 2026 was $89.2 billion.",
+   "quote": "Total Fund Market Value $89.2 Billion",
+   "values": [
+    {
+     "name": "Total Fund Market Value",
+     "value": 89.2,
+     "unit": "USD billions",
+     "period": "2026-06-30"
+    }
+   ],
+   "use": "Denominator for June 2026 concentration tests"
+  },
+  {
+   "id": "n95",
+   "file": "psers_asset_allocation_2026-06-30.pdf",
+   "fact": "At June 30, 2026 actual allocations were Public Equity $28.4B, Private Equity $9.1B, Public Fixed Income $22.4B, Private Credit $5.5B, Public Real Assets $10.0B, Private Real Assets $9.5B, Other $0.8B, Cash $5.8B and Explicit Leverage $(2.3)B, totaling $89.2B.",
+   "quote": "Actual 28.4 9.1 22.4 5.5 10.0 9.5 0.8 5.8 (2.3) 89.2 4.7 2.4 0.4",
+   "values": [
+    {
+     "name": "Public Equity",
+     "value": 28.4,
+     "unit": "USD billions",
+     "period": "2026-06-30"
+    },
+    {
+     "name": "Private Equity",
+     "value": 9.1,
+     "unit": "USD billions",
+     "period": "2026-06-30"
+    },
+    {
+     "name": "Public Fixed Income",
+     "value": 22.4,
+     "unit": "USD billions",
+     "period": "2026-06-30"
+    },
+    {
+     "name": "Private Credit",
+     "value": 5.5,
+     "unit": "USD billions",
+     "period": "2026-06-30"
+    },
+    {
+     "name": "Public Real Assets",
+     "value": 10.0,
+     "unit": "USD billions",
+     "period": "2026-06-30"
+    },
+    {
+     "name": "Private Real Assets",
+     "value": 9.5,
+     "unit": "USD billions",
+     "period": "2026-06-30"
+    },
+    {
+     "name": "Other",
+     "value": 0.8,
+     "unit": "USD billions",
+     "period": "2026-06-30"
+    },
+    {
+     "name": "Cash",
+     "value": 5.8,
+     "unit": "USD billions",
+     "period": "2026-06-30"
+    },
+    {
+     "name": "Explicit Leverage",
+     "value": -2.3,
+     "unit": "USD billions",
+     "period": "2026-06-30"
+    },
+    {
+     "name": "Total",
+     "value": 89.2,
+     "unit": "USD billions",
+     "period": "2026-06-30"
+    }
+   ],
+   "use": "Actual exposure inputs for June 2026 rule diagnostics"
+  },
+  {
+   "id": "n96",
+   "file": "psers_asset_allocation_2026-06-30.pdf",
+   "fact": "The IPS target row at June 30, 2026 is 32.0% Public Equity, 12.0% Private Equity, 27.0% Public Fixed Income, 7.0% Private Credit, 11.0% Public Real Assets, 11.0% Private Real Assets, 0.0% Other, 4.5% Cash, -4.5% Explicit Leverage and 100.0% total.",
+   "quote": "IPS Target (%) 32.0% 12.0% 27.0% 7.0% 11.0% 11.0% 0.0% 4.5% -4.5% 100.0%",
+   "values": [
+    {
+     "name": "Public Equity target",
+     "value": 32.0,
+     "unit": "%",
+     "period": "2026-06-30"
+    },
+    {
+     "name": "Private Equity target",
+     "value": 12.0,
+     "unit": "%",
+     "period": "2026-06-30"
+    },
+    {
+     "name": "Public Fixed Income target",
+     "value": 27.0,
+     "unit": "%",
+     "period": "2026-06-30"
+    },
+    {
+     "name": "Private Credit target",
+     "value": 7.0,
+     "unit": "%",
+     "period": "2026-06-30"
+    },
+    {
+     "name": "Public Real Assets target",
+     "value": 11.0,
+     "unit": "%",
+     "period": "2026-06-30"
+    },
+    {
+     "name": "Private Real Assets target",
+     "value": 11.0,
+     "unit": "%",
+     "period": "2026-06-30"
+    },
+    {
+     "name": "Other target",
+     "value": 0.0,
+     "unit": "%",
+     "period": "2026-06-30"
+    },
+    {
+     "name": "Cash target",
+     "value": 4.5,
+     "unit": "%",
+     "period": "2026-06-30"
+    },
+    {
+     "name": "Explicit Leverage target",
+     "value": -4.5,
+     "unit": "%",
+     "period": "2026-06-30"
+    },
+    {
+     "name": "Total",
+     "value": 100.0,
+     "unit": "%",
+     "period": "2026-06-30"
+    }
+   ],
+   "use": "Target denominators for range tests"
+  },
+  {
+   "id": "n97",
+   "file": "psers_asset_allocation_2026-06-30.pdf",
+   "fact": "At June 30, 2026 Equity was 1.91 percentage points below target, with a June-versus-low gap of 1.91 ppts and a June-versus-high gap of 0.09 ppts against a 44.00% target and +/- 5 range.",
+   "quote": "Equity (1.91) (1.91) (0.09) ± 5 44.00%",
+   "values": [
+    {
+     "name": "Equity over/under target",
+     "value": -1.91,
+     "unit": "percentage points",
+     "period": "2026-06-30"
+    },
+    {
+     "name": "Equity gap to range low",
+     "value": -1.91,
+     "unit": "percentage points",
+     "period": "2026-06-30"
+    },
+    {
+     "name": "Equity gap to range high",
+     "value": -0.09,
+     "unit": "percentage points",
+     "period": "2026-06-30"
+    },
+    {
+     "name": "Equity target",
+     "value": 44.0,
+     "unit": "%",
+     "period": "2026-06-30"
+    },
+    {
+     "name": "Equity range",
+     "value": 5.0,
+     "unit": "percentage points",
+     "period": "2026-06-30"
+    }
+   ],
+   "use": "Toggled-target variance computation example"
+  },
+  {
+   "id": "n98",
+   "file": "psers_asset_allocation_2026-06-30.pdf",
+   "fact": "Encumbered Cash was 3.21% and Gross Derivative Exposure 5.32% at June 30, 2026.",
+   "quote": "Encumbered Cash NA NA NA NA 3.21%\nGross Derivative Exposure NA NA NA NA 5.32%",
+   "values": [
+    {
+     "name": "Encumbered cash",
+     "value": 3.21,
+     "unit": "%",
+     "period": "2026-06-30"
+    },
+    {
+     "name": "Gross derivative exposure",
+     "value": 5.32,
+     "unit": "%",
+     "period": "2026-06-30"
+    }
+   ],
+   "use": "Derivative/collateral exposure monitoring"
+  },
+  {
+   "id": "n99",
+   "file": "psers_list_of_managers_2026-06-30.pdf",
+   "fact": "The List of Managers document is headed 'As of June 30, 2025', even though the file is dated June 30, 2026.",
+   "quote": "Pennsylvania Public School Employees’ Retirement System\nExternal Managers, Advisors, and Consultants\nAs of June 30, 2025",
+   "values": [],
+   "use": "Manager master data date discrepancy to flag"
+  },
+  {
+   "id": "n100",
+   "file": "psers_list_of_managers_2026-06-30.pdf",
+   "fact": "The Bank of New York Mellon Corporation is listed as Custodian Bank and BlackRock Solutions as the Risk Management System.",
+   "quote": "Custodian Bank\nThe Bank of New York Mellon Corporation",
+   "values": [],
+   "use": "System/custodian integrations for the rule engine"
+  },
+  {
+   "id": "n101",
+   "file": "psers_year_end_asset_listing_2025-06-30.pdf",
+   "fact": "Total pension investments at fair value were $81,369,863,816 at June 30, 2025.",
+   "quote": "PENSION INVESTMENTS AT FAIR VALUE - JUNE 30, 2025 81,369,863,816",
+   "values": [
+    {
+     "name": "Pension investments at fair value",
+     "value": 81369863816.0,
+     "unit": "USD",
+     "period": "2025-06-30"
+    }
+   ],
+   "use": "Position-level denominator for FY2025 diagnostics"
+  },
+  {
+   "id": "n102",
+   "file": "psers_year_end_asset_listing_2025-06-30.pdf",
+   "fact": "The asset listing shows total equity of $30,819,517,537 at June 30, 2025.",
+   "quote": "EQUITY TOTAL 30,819,517,537",
+   "values": [
+    {
+     "name": "Total equity",
+     "value": 30819517537.0,
+     "unit": "USD",
+     "period": "2025-06-30"
+    }
+   ],
+   "use": "Equity exposure lookup for range test"
+  },
+  {
+   "id": "n103",
+   "file": "psers_year_end_asset_listing_2025-06-30.pdf",
+   "fact": "Domestic equity was $20,353,933,424 at June 30, 2025.",
+   "quote": "DOMESTIC EQUITY 20,353,933,424",
+   "values": [
+    {
+     "name": "Domestic equity",
+     "value": 20353933424.0,
+     "unit": "USD",
+     "period": "2025-06-30"
+    }
+   ],
+   "use": "Regional equity exposure lookup"
+  },
+  {
+   "id": "n104",
+   "file": "psers_year_end_asset_listing_2025-06-30.pdf",
+   "fact": "Fixed income totaled $18,350,796,658 at June 30, 2025.",
+   "quote": "FIXED INCOME SUBTOTAL 18,350,796,658",
+   "values": [
+    {
+     "name": "Fixed income total",
+     "value": 18350796658.0,
+     "unit": "USD",
+     "period": "2025-06-30"
+    }
+   ],
+   "use": "Fixed income exposure lookup"
+  },
+  {
+   "id": "n105",
+   "file": "psers_year_end_asset_listing_2025-06-30.pdf",
+   "fact": "Short-term investments totaled $5,525,863,282 at June 30, 2025.",
+   "quote": "SHORT-TERM SUBTOTAL 5,525,863,282",
+   "values": [
+    {
+     "name": "Short-term investments",
+     "value": 5525863282.0,
+     "unit": "USD",
+     "period": "2025-06-30"
+    }
+   ],
+   "use": "Cash sleeve lookup for Rule 2a-7 style tests"
+  },
+  {
+   "id": "n106",
+   "file": "psers_year_end_asset_listing_2025-06-30.pdf",
+   "fact": "Real estate investments totaled $9,595,157,837 at June 30, 2025.",
+   "quote": "REAL ESTATE TOTAL 9,595,157,837",
+   "values": [
+    {
+     "name": "Real estate total",
+     "value": 9595157837.0,
+     "unit": "USD",
+     "period": "2025-06-30"
+    }
+   ],
+   "use": "Private real asset exposure lookup"
+  },
+  {
+   "id": "n107",
+   "file": "psers_year_end_asset_listing_2025-06-30.pdf",
+   "fact": "Alternative investments totaled $16,538,801,855 at June 30, 2025.",
+   "quote": "ALTERNATIVE INVESTMENTS TOTAL 16,538,801,855",
+   "values": [
+    {
+     "name": "Alternative investments",
+     "value": 16538801855.0,
+     "unit": "USD",
+     "period": "2025-06-30"
+    }
+   ],
+   "use": "Private markets exposure lookup"
+  },
+  {
+   "id": "n108",
+   "file": "psers_year_end_asset_listing_2025-06-30.pdf",
+   "fact": "Private Equity investments totaled $10,437,735,489 at June 30, 2025.",
+   "quote": "PRIVATE EQUITY TOTAL 10,437,735,489",
+   "values": [
+    {
+     "name": "Private Equity total",
+     "value": 10437735489.0,
+     "unit": "USD",
+     "period": "2025-06-30"
+    }
+   ],
+   "use": "Private equity exposure for the 12% target test"
+  },
+  {
+   "id": "n109",
+   "file": "psers_year_end_asset_listing_2025-06-30.pdf",
+   "fact": "Private Credit investments totaled $6,101,066,366 at June 30, 2025.",
+   "quote": "PRIVATE CREDIT 6,101,066,366",
+   "values": [
+    {
+     "name": "Private Credit total",
+     "value": 6101066366.0,
+     "unit": "USD",
+     "period": "2025-06-30"
+    }
+   ],
+   "use": "Private credit exposure for the 7% target test"
+  },
+  {
+   "id": "n110",
+   "file": "psers_form13f_2026-06-30.pdf",
+   "fact": "The June 30, 2026 Form 13F reports 1,759 information table entries with a total value of $20,588,888,050.",
+   "quote": "Form 13F Information Table Entry Total: \nForm 13F Information Table Value Total: \n1,759\n$20,588,888,050",
+   "values": [
+    {
+     "name": "13F entries",
+     "value": 1759.0,
+     "unit": "rows",
+     "period": "2026-06-30"
+    },
+    {
+     "name": "13F total value",
+     "value": 20588888050.0,
+     "unit": "USD",
+     "period": "2026-06-30"
+    }
+   ],
+   "use": "Holdings dataset size and value for diagnostics testing"
+  },
+  {
+   "id": "n111",
+   "file": "psers_form13f_2026-06-30.pdf",
+   "fact": "The 13F Grand Total line shows $20,588,888,050.00 of value and 229,978,446.00 shares, with the same share count in the voting-authority column.",
+   "quote": "Grand Total 20,588,888,050.00             229,978,446.00           229,978,446.00",
+   "values": [
+    {
+     "name": "Total value",
+     "value": 20588888050.0,
+     "unit": "USD",
+     "period": "2026-06-30"
+    },
+    {
+     "name": "Total shares",
+     "value": 229978446.0,
+     "unit": "shares",
+     "period": "2026-06-30"
+    }
+   ],
+   "use": "Control total for parsing and reconciliation"
+  }
+ ],
+ "edges": [
+  {
+   "source": "n3",
+   "target": "n95",
+   "relation": "derive",
+   "note": "Combine the June 30, 2026 Public Equity and Private Equity market values and express the total against the $89.2B Total Fund Market Value to test the IPS 44% Equity Exposure target and ±5-point band.",
+   "cross_file": true
+  },
+  {
+   "source": "n4",
+   "target": "n95",
+   "relation": "compare",
+   "note": "Express the June 30, 2026 Public Equity line as a percentage of Total Fund Market Value and test it against the IPS 32% target and ±5-point range.",
+   "cross_file": true
+  },
+  {
+   "source": "n6",
+   "target": "n95",
+   "relation": "compare",
+   "note": "Express the June 30, 2026 Private Equity line as a percentage of Total Fund Market Value and test it against the IPS 12% target and ±4-point range.",
+   "cross_file": true
+  },
+  {
+   "source": "n7",
+   "target": "n95",
+   "relation": "derive",
+   "note": "Add Public Fixed Income and Private Credit market values and test the total against the IPS 34% Fixed Income Exposure target and ±5-point range.",
+   "cross_file": true
+  },
+  {
+   "source": "n8",
+   "target": "n95",
+   "relation": "compare",
+   "note": "Test the June 30, 2026 Public Fixed Income line against the IPS 27% target and ±5-point range; the Investment Grade, Credit-Related and Inflation Protected sub-class targets need separate data because the allocation report shows only the aggregate line.",
+   "cross_file": true
+  },
+  {
+   "source": "n9",
+   "target": "n95",
+   "relation": "compare",
+   "note": "Test the June 30, 2026 Private Credit line against the IPS 7% target and ±2-point range; Private Fixed Income carries a 7% target with no stated range.",
+   "cross_file": true
+  },
+  {
+   "source": "n10",
+   "target": "n95",
+   "relation": "derive",
+   "note": "Add Public and Private Real Assets market values and test the total against the IPS 22% Real Asset Exposure target and ±5-point range; test the Public Real Assets line separately against its 11% target and ±3-point range.",
+   "cross_file": true
+  },
+  {
+   "source": "n12",
+   "target": "n95",
+   "relation": "compare",
+   "note": "Test the June 30, 2026 Private Real Assets line against the IPS 11% target and ±3-point range; the Private Infrastructure and Private Real Estate sub-targets need separate data.",
+   "cross_file": true
+  },
+  {
+   "source": "n13",
+   "target": "n95",
+   "relation": "compare",
+   "note": "Test the June 30, 2026 Other line against the IPS Opportunistic 0% target and 0%-5% permissible range, confirming that the line maps to Opportunistic.",
+   "cross_file": true
+  },
+  {
+   "source": "n14",
+   "target": "n95",
+   "relation": "derive",
+   "note": "Use the June 30, 2026 Cash and Explicit Leverage lines to compute Cash, Explicit Leverage and Net Leverage (Cash plus Explicit Leverage) against the IPS 4.5% cash target, -4.5% explicit leverage target and +10%/-10% Net Leverage range.",
+   "cross_file": true
+  },
+  {
+   "source": "n11",
+   "target": "n95",
+   "relation": "interpret",
+   "note": "The Public Real Assets sub-class targets (Infrastructure, Commodities and Real Estate) cannot be verified from the June 2026 aggregate Public Real Assets line; the engine must require sub-class data and flag the gap.",
+   "cross_file": true
+  },
+  {
+   "source": "n96",
+   "target": "n3",
+   "relation": "reconcile",
+   "note": "Reconcile every line of the June 30, 2026 target row to the IPS target schedule; the Public Equity and Private Equity lines must sum to the 44% Equity Exposure target and all targets must match within rounding.",
+   "cross_file": true
+  },
+  {
+   "source": "n97",
+   "target": "n3",
+   "relation": "reconcile",
+   "note": "Reproduce the reported Equity over/under-target and gap-to-range figures from the IPS 44% target and ±5-point band; any residual difference is a calibration or rounding discrepancy for the engine.",
+   "cross_file": true
+  },
+  {
+   "source": "n19",
+   "target": "n96",
+   "relation": "reconcile",
+   "note": "Check that every target in the June 30, 2026 allocation report sits on the IPS 50-basis-point quarterly toggle grid, and configure the engine to round target updates to the nearest 0.50%.",
+   "cross_file": true
+  },
+  {
+   "source": "n20",
+   "target": "n95",
+   "relation": "interpret",
+   "note": "Use the June 30, 2026 actual allocation to implement the IPS requirement that the IOP review conformance monthly or more frequently and initiate rebalancing or seek Board approval when a range is breached.",
+   "cross_file": true
+  },
+  {
+   "source": "n29",
+   "target": "n94",
+   "relation": "derive",
+   "note": "Convert the percentage-of-Fund-NAV limit for a single active External Manager into a dollar limit using the June 30, 2026 Total Fund Market Value.",
+   "cross_file": true
+  },
+  {
+   "source": "n32",
+   "target": "n94",
+   "relation": "derive",
+   "note": "Fund NAV for concentration testing must be the Total Fund Net Asset Value from the most recent finalized Total Fund Report; the June 30, 2026 Total Fund Market Value is the current NAV instance and its as-of date must be recorded.",
+   "cross_file": true
+  },
+  {
+   "source": "n30",
+   "target": "n99",
+   "relation": "interpret",
+   "note": "Use the manager roster to identify passive exposures, including the directed beta overlay, so that the Board Resolution limit rather than the active-manager concentration limit is applied.",
+   "cross_file": true
+  },
+  {
+   "source": "n99",
+   "target": "n29",
+   "relation": "interpret",
+   "note": "The roster is headed 'As of June 30, 2025' even though the file is dated June 30, 2026, so manager-level concentration tests must treat it as stale and raise a data-quality exception until refreshed.",
+   "cross_file": true
+  },
+  {
+   "source": "n31",
+   "target": "n39",
+   "relation": "compare",
+   "note": "Carry the public-market rule that the CIO may not add exposure above a manager limit into the private-market single-manager exposure rule: existing over-limit positions may be reduced but no new exposure may be approved.",
+   "cross_file": true
+  },
+  {
+   "source": "n41",
+   "target": "n31",
+   "relation": "compare",
+   "note": "Both policies distinguish a breach caused by NAV growth from a new investment that would breach a limit; the engine must soft-block new exposure while leaving NAV-driven overages as monitored exceptions rather than forced sales.",
+   "cross_file": true
+  },
+  {
+   "source": "n39",
+   "target": "n94",
+   "relation": "derive",
+   "note": "Convert the 3.5%-of-Total-Fund-NAV limit on aggregate exposure to a single private-market External Manager into a dollar ceiling.",
+   "cross_file": true
+  },
+  {
+   "source": "n38",
+   "target": "n94",
+   "relation": "derive",
+   "note": "Compute Authorized Limit A (1.5% of Total Fund NAV) in dollars so the commingled-vehicle rule can apply the lesser of 30% of expected vehicle size or that limit.",
+   "cross_file": true
+  },
+  {
+   "source": "n42",
+   "target": "n79",
+   "relation": "interpret",
+   "note": "The Head of Risk and Compliance's final determination on ambiguous limits sits within the CCO's delegated authority under the Compliance Charter; this fixes the escalation owner for rule-interpretation exceptions.",
+   "cross_file": true
+  },
+  {
+   "source": "n28",
+   "target": "n92",
+   "relation": "interpret",
+   "note": "Policy-level limits exclude single-security, sector/industry and country limits, which are set in manager guidelines and administered through IQ-EQ's investment compliance service; the engine must flag them as external dependencies rather than encode them.",
+   "cross_file": true
+  },
+  {
+   "source": "n2",
+   "target": "n44",
+   "relation": "interpret",
+   "note": "The IPS prudent-person standard, which rejects speculation, supplies the test for the Derivatives Policy's prohibition on speculative use; the engine should hard-block any use inconsistent with the IPS, supporting policies, portfolio guidelines or other governing documents.",
+   "cross_file": true
+  },
+  {
+   "source": "n45",
+   "target": "n85",
+   "relation": "interpret",
+   "note": "The Treasury, U.S. equity and commodity futures notionals in the ACFR are exchange-traded, cleared instruments and must be classified as Category A derivatives.",
+   "cross_file": true
+  },
+  {
+   "source": "n46",
+   "target": "n85",
+   "relation": "interpret",
+   "note": "The FX forwards/spot notionals in the ACFR are non-cleared OTC instruments and must be classified as Category B derivatives.",
+   "cross_file": true
+  },
+  {
+   "source": "n47",
+   "target": "n85",
+   "relation": "compare",
+   "note": "Test the prohibition on internal trading of Category B instruments against the FX forwards/spot exposure; any activity requires a Board-approval evidence field and must otherwise hard-block.",
+   "cross_file": true
+  },
+  {
+   "source": "n48",
+   "target": "n86",
+   "relation": "compare",
+   "note": "Asset Allocation Leverage may be used only in public-markets asset classes and separate accounts; the ACFR description of explicit leverage deployed mainly through total return swaps to fixed income and real assets must be checked against that constraint.",
+   "cross_file": true
+  },
+  {
+   "source": "n49",
+   "target": "n14",
+   "relation": "reconcile",
+   "note": "The Derivatives Policy's Net Leverage definition (Cash plus Explicit Leverage) must reconcile to the IPS cash target, explicit leverage target and +10%/-10% Net Leverage range.",
+   "cross_file": true
+  },
+  {
+   "source": "n49",
+   "target": "n95",
+   "relation": "derive",
+   "note": "Compute actual Net Leverage from the June 30, 2026 Cash and Explicit Leverage lines using the Derivatives Policy definition and test it against the IPS range.",
+   "cross_file": true
+  },
+  {
+   "source": "n50",
+   "target": "n91",
+   "relation": "interpret",
+   "note": "TIPS total return swap leverage up to 3:1 is Strategy Leverage governed by fund documentation, not Asset Allocation Leverage; the engine must classify it separately and exclude it from the IPS explicit leverage allocation.",
+   "cross_file": true
+  },
+  {
+   "source": "n51",
+   "target": "n69",
+   "relation": "interpret",
+   "note": "Prior Investment Committee approval of line-of-credit, pension obligation bond or similar borrowings must be read with the statute's exclusive trustee control and prudent-person standard; unapproved borrowing should hard-block.",
+   "cross_file": true
+  },
+  {
+   "source": "n56",
+   "target": "n14",
+   "relation": "compare",
+   "note": "The policy's worked example must reproduce the Net Leverage arithmetic used in the IPS target/range framework; use it as a calculation test vector for the engine.",
+   "cross_file": true
+  },
+  {
+   "source": "n52",
+   "target": "n85",
+   "relation": "interpret",
+   "note": "Counterparties or parent guarantors must be rated at least BBB-/Baa3 by an NRSRO; the ACFR shows derivative instrument notionals but no counterparty identifiers, so the engine needs a counterparty rating feed and must fail-safe when it is missing.",
+   "cross_file": true
+  },
+  {
+   "source": "n54",
+   "target": "n85",
+   "relation": "interpret",
+   "note": "Swaps, FX forwards and FX swaps may only be transacted with registered swap dealers; the ACFR's FX forwards/spot population must be matched to a dealer-registration reference source, with missing data flagged.",
+   "cross_file": true
+  },
+  {
+   "source": "n57",
+   "target": "n105",
+   "relation": "derive",
+   "note": "Populate the 30-day liquidity bucket from the FY2025 asset listing's short-term investments and cash-like assets to calibrate the Liquidity Policy's IC Dashboard horizon.",
+   "cross_file": true
+  },
+  {
+   "source": "n89",
+   "target": "n105",
+   "relation": "derive",
+   "note": "Compare average annual negative external cash flow with the FY2025 short-term investment balance to set a liquidity coverage threshold and stress trigger.",
+   "cross_file": true
+  },
+  {
+   "source": "n59",
+   "target": "n20",
+   "relation": "interpret",
+   "note": "A declared liquidity event can temporarily suspend IPS Target Ranges; the engine needs an override state that suppresses range-breach blocks while the contingency measure is in effect.",
+   "cross_file": true
+  },
+  {
+   "source": "n58",
+   "target": "n67",
+   "relation": "compare",
+   "note": "The Liquidity Policy's 24-hour Board notification and Rule 2a-7's four-business-day board description for specified events are separate escalation clocks and must be distinct diagnostic workflows.",
+   "cross_file": true
+  },
+  {
+   "source": "n61",
+   "target": "n101",
+   "relation": "interpret",
+   "note": "The Securities Lending Program covers securities owned by the Fund in separately managed accounts; the FY2025 asset listing must be used to identify the eligible lending universe.",
+   "cross_file": true
+  },
+  {
+   "source": "n63",
+   "target": "n83",
+   "relation": "compare",
+   "note": "Maximum Program Size is measured as total cash collateral outstanding; the ACFR's zero fair value of loaned securities at June 30, 2025 means current program size is zero and any new lending needs an approved maximum.",
+   "cross_file": true
+  },
+  {
+   "source": "n82",
+   "target": "n63",
+   "relation": "compare",
+   "note": "The program was suspended as of October 31, 2023; until reauthorized, the engine must treat the maximum program size as zero and hard-block new securities lending.",
+   "cross_file": true
+  },
+  {
+   "source": "n84",
+   "target": "n63",
+   "relation": "interpret",
+   "note": "The historical 102%-of-loaned-value collateral requirement must be parameterized for any restart and tested against loan-level collateral data.",
+   "cross_file": true
+  },
+  {
+   "source": "n69",
+   "target": "n1",
+   "relation": "interpret",
+   "note": "The IPS fiduciary duty and exclusive-benefit standard derive from 24 Pa.C.S. §8521; prudence-related rules should cite both the statute and the IPS.",
+   "cross_file": true
+  },
+  {
+   "source": "n76",
+   "target": "n1",
+   "relation": "interpret",
+   "note": "Section 8527 overlays an additional statutory Northern Ireland investment restriction on the IPS fiduciary framework; the engine must encode the annual affirmative-action determination as an eligibility gate.",
+   "cross_file": true
+  },
+  {
+   "source": "n77",
+   "target": "n79",
+   "relation": "interpret",
+   "note": "The January 1 annual Northern Ireland affirmative-action determination is a recurring compliance-calendar obligation that falls under the CCO's delegated authority in the Compliance Charter.",
+   "cross_file": true
+  },
+  {
+   "source": "n26",
+   "target": "n64",
+   "relation": "interpret",
+   "note": "PSERS cash is managed consistent with SEC Rule 2a-7, so the Rule's 397-day maximum maturity and its WAM/WAL limits become cash-portfolio rule parameters.",
+   "cross_file": true
+  },
+  {
+   "source": "n64",
+   "target": "n105",
+   "relation": "compare",
+   "note": "Test the FY2025 short-term investment portfolio for any instrument with remaining maturity greater than 397 calendar days.",
+   "cross_file": true
+  },
+  {
+   "source": "n65",
+   "target": "n105",
+   "relation": "compare",
+   "note": "Apply the Rule 2a-7 60-calendar-day dollar-weighted average portfolio maturity limit to the cash portfolio.",
+   "cross_file": true
+  },
+  {
+   "source": "n66",
+   "target": "n105",
+   "relation": "compare",
+   "note": "Apply the Rule 2a-7 120-calendar-day dollar-weighted average life limit to the cash portfolio.",
+   "cross_file": true
+  },
+  {
+   "source": "n27",
+   "target": "n105",
+   "relation": "derive",
+   "note": "Test the Enhanced Cash cap (lower of $1.0 billion or 30% of the combined Cash and Enhanced Cash Composite) against the FY2025 short-term investment base and record which constraint binds.",
+   "cross_file": true
+  },
+  {
+   "source": "n68",
+   "target": "n26",
+   "relation": "interpret",
+   "note": "The Rule 2a-7 government money-market-fund definition (99.5% of total assets in cash, government securities and/or fully collateralized repurchase agreements) is needed to classify PSERS cash between government and prime buckets and to police the Enhanced Cash boundary.",
+   "cross_file": true
+  },
+  {
+   "source": "n81",
+   "target": "n101",
+   "relation": "derive",
+   "note": "Convert the ACFR's 5%-of-total-investments single-issuer threshold into a dollar threshold using the FY2025 asset listing's total pension investments.",
+   "cross_file": true
+  },
+  {
+   "source": "n81",
+   "target": "n110",
+   "relation": "compare",
+   "note": "Aggregate the June 2026 Form 13F by issuer and test it against the 5% single-issuer threshold; the denominator must be total Fund investments, not the 13F total.",
+   "cross_file": true
+  },
+  {
+   "source": "n90",
+   "target": "n101",
+   "relation": "compare",
+   "note": "Express the ACFR's top-10 equity holdings, led by NVIDIA, against the FY2025 asset listing's total equity and total pension investments to calibrate the issuer-concentration diagnostic.",
+   "cross_file": true
+  },
+  {
+   "source": "n101",
+   "target": "n88",
+   "relation": "reconcile",
+   "note": "The asset listing's total pension investments ($81.37B) and the ACFR's total pension investments ($81.22B) at the same June 30, 2025 date differ; reconcile the basis before either is used as a concentration denominator.",
+   "cross_file": true
+  },
+  {
+   "source": "n101",
+   "target": "n110",
+   "relation": "compare",
+   "note": "The 13F total value ($20.59B) is only a subset of the asset listing's total pension investments; record the coverage ratio and never treat the 13F total as whole-fund exposure.",
+   "cross_file": true
+  },
+  {
+   "source": "n94",
+   "target": "n110",
+   "relation": "compare",
+   "note": "Compare the June 2026 13F value with the $89.2B Total Fund Market Value and the $28.4B Public Equity line to determine what portion of public equity the 13F covers.",
+   "cross_file": true
+  },
+  {
+   "source": "n98",
+   "target": "n85",
+   "relation": "compare",
+   "note": "Reconcile June 2026 gross derivative exposure (5.32%) and encumbered cash (3.21%) with the June 2025 derivative notionals in the ACFR to calibrate leverage and derivative-exposure diagnostics.",
+   "cross_file": true
+  },
+  {
+   "source": "n108",
+   "target": "n6",
+   "relation": "compare",
+   "note": "Express FY2025 Private Equity holdings as a share of total pension investments and compare with the IPS 12% target ±4 band; document classification differences from the June 2026 allocation report.",
+   "cross_file": true
+  },
+  {
+   "source": "n109",
+   "target": "n9",
+   "relation": "compare",
+   "note": "Express FY2025 Private Credit holdings as a share of total pension investments and compare with the IPS 7% target ±2 band.",
+   "cross_file": true
+  },
+  {
+   "source": "n102",
+   "target": "n4",
+   "relation": "compare",
+   "note": "Use total equity in the FY2025 asset listing as the available public-equity proxy against the IPS Public Equity 32% target ±5 band, reconciling to the June 2026 Public Equity line.",
+   "cross_file": true
+  },
+  {
+   "source": "n104",
+   "target": "n8",
+   "relation": "compare",
+   "note": "Test FY2025 fixed income against the IPS Public Fixed Income 27% target ±5 band after reconciling short-term investments and any cash-like items in the asset listing.",
+   "cross_file": true
+  },
+  {
+   "source": "n105",
+   "target": "n14",
+   "relation": "compare",
+   "note": "Use FY2025 short-term investments as the available cash proxy against the IPS 4.5% Cash target and the Net Leverage range.",
+   "cross_file": true
+  },
+  {
+   "source": "n103",
+   "target": "n5",
+   "relation": "compare",
+   "note": "Use domestic equity in the FY2025 asset listing as the available proxy for the IPS U.S. Equity 20% target ±5 band; non-U.S. equity is not separately shown, which is a data gap.",
+   "cross_file": true
+  }
+ ]
+}

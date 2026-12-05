@@ -1,0 +1,1153 @@
+{
+ "task_id": "pre-trade-compliance-1",
+ "task_type": "Develop computer or information systems.",
+ "prompt": "From: Chief Compliance Officer, Pennsylvania Public School Employees' Retirement System (PSERS)\nTo: Compliance Manager\nSubject: Technical specification and design for a prioritized pre-trade compliance rule engine\n\nThe Board of Trustees adopted the revised Investment Policy Statement on October 23, 2025. Our policy framework now covers asset-allocation targets and ranges, public- and private-market manager concentration limits, statutory fiduciary and Northern Ireland requirements, derivatives and leverage controls, liquidity monitoring, securities lending and Rule 2a-7 cash constraints. Compliance needs these policy-level requirements embedded in a prioritized automated pre-trade rule engine that returns complete violation diagnostics to advisers and operates within explicit latency targets.\n\nPlease prepare the technical specification and design package as a single editable document named psers_pretrade_compliance_rule_engine_specification.docx. It will be the controlled design artifact used by Compliance and the Investment Office to configure, test and obtain sign-off on the engine, so it must be implementation-ready.\n\nThe document must contain, at a minimum:\n\n1. Purpose, scope and exclusions. Define the policy-level rule universe, the users and the adviser-facing pre-trade workflow, and state the exclusions: household aggregation, security-level sector/industry/country limits sourced from manager guidelines (these remain with the external investment compliance service), order-blotter replay and current watch-list screening cannot be built from the available public record.\n\n2. Rule taxonomy and rule register. For every rule, give a unique ID, governing source and citation, precise parameter set, evaluation trigger, required data inputs, priority tier, block classification and diagnostic code. Cover:\n- IPS asset-class targets, ranges and rebalancing triggers, including the quarterly toggle and rounding convention;\n- public-market single active manager limits, passive-manager exceptions;\n- private-market authorized limits, per-investment limits, commingled-vehicle limits and single-manager aggregate exposure limits;\n- statutory prudence, exclusive-control and Northern Ireland annual-determination requirements;\n- derivatives categories, the speculative-use prohibition, asset-allocation versus strategy leverage, net leverage, borrowing approval, counterparty rating, QIR and swap-dealer requirements;\n- liquidity monitoring, contingency overrides and notification requirements;\n- securities-lending eligibility and collateral requirements; and\n- SEC Rule 2a-7 maturity, WAM, WAL and government money-market-fund constraints for cash.\n\n3. Rule priority ordering and conflict resolution. Provide a total ordering across statutory, IPS, policy and monitoring rules, with escalation logic where multiple rules apply to one proposed action.\n\n4. Block classifications. Define and distinguish hard block, soft block/advisory and monitoring/exception-only outcomes, with decision criteria and examples, including treatment of existing over-limit exposures and NAV-growth-driven breaches.\n\n5. Caching architecture and latency design. Specify cache layers, keys, refresh and invalidation triggers, data-staleness handling and a latency budget by rule tier, with fail-safe behavior when required data are missing or stale.\n\n6. Diagnostic output specification. Specify the complete adviser-facing response schema: rule ID, severity/block class, source citation, observed value versus limit, measurement period, involved account/manager/security, explanation, remediation guidance, timestamp, engine version and override status.\n\n7. Data model and sourcing. Identify authoritative sources and refresh cadence for Fund NAV, asset allocation, manager roster, holdings, reference data and derived exposures, including treatment of conflicting or stale sources.\n\n8. Calibration and validation appendix. Report the results of running the violation diagnostics against the FY2025 year-end asset listing and the June 2026 Form 13F, using the June 2026 asset allocation as current-policy context. Include reconciliations of overlapping figures across those documents and identify data gaps that prevent a rule from being tested.\n\n9. Implementation roadmap and controls. Cover phased build, testing, change control, sign-off and ongoing monitoring.\n\nUse the workspace documents as the sole authority for rule parameters and citations; do not assume limits that are not stated there. Where a policy requirement cannot be implemented with the available data, state the gap and the required control behavior.",
+ "reference_files_spec": [
+  {
+   "filename": "psers_investment_policy_statement_2025-10.pdf",
+   "workspace_path": "psers_investment_policy_statement_2025-10.pdf",
+   "type": "pdf",
+   "source": "real_public_file",
+   "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/psers/documents/transparency/investment/guide/ips%20adopted%20final.pdf",
+   "workspace_role": "core",
+   "note": "Provides the asset-allocation targets and ranges, rebalancing and reporting requirements, leverage definitions and fiduciary standards that define the IPS rule set."
+  },
+  {
+   "filename": "psers_public_markets_asset_class_policy_2024-05.pdf",
+   "workspace_path": "psers_public_markets_asset_class_policy_2024-05.pdf",
+   "type": "pdf",
+   "source": "real_public_file",
+   "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/psers/documents/transparency/investment/guide/public%20markets%20assets%20class%20board%20policy%20adopted%20final.pdf",
+   "workspace_role": "core",
+   "note": "Provides public-market manager concentration limits, the Fund NAV definition, tracking-error expectations, Enhanced Cash limits and the Rule 2a-7 cash linkage."
+  },
+  {
+   "filename": "psers_private_markets_asset_class_policy_2024-03.pdf",
+   "workspace_path": "psers_private_markets_asset_class_policy_2024-03.pdf",
+   "type": "pdf",
+   "source": "real_public_file",
+   "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/psers/documents/transparency/investment/guide/private%20markets%20asset%20class%20board%20policy%20adopted%20final.pdf",
+   "workspace_role": "core",
+   "note": "Provides private-market authorized and per-investment limits, commingled-vehicle and single-manager NAV limits, and breach and escalation treatment."
+  },
+  {
+   "filename": "psers_derivatives_and_leverage_policy_2025-10.pdf",
+   "workspace_path": "psers_derivatives_and_leverage_policy_2025-10.pdf",
+   "type": "pdf",
+   "source": "real_public_file",
+   "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/psers/documents/transparency/investment/guide/derivatives%20and%20leverage%20policy%20final.pdf",
+   "workspace_role": "core",
+   "note": "Provides derivative categories, the speculative-use prohibition, asset-allocation, strategy and net leverage definitions, and borrowing, counterparty, QIR and swap-dealer controls."
+  },
+  {
+   "filename": "psers_liquidity_policy_2024-05.pdf",
+   "workspace_path": "psers_liquidity_policy_2024-05.pdf",
+   "type": "pdf",
+   "source": "real_public_file",
+   "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/psers/documents/transparency/investment/guide/liquidity%20policy%20adopted%20final.pdf",
+   "workspace_role": "core",
+   "note": "Provides liquidity dashboard horizons, event notification deadlines and contingency overrides of IPS ranges and derivatives."
+  },
+  {
+   "filename": "psers_securities_lending_policy_2024-05.pdf",
+   "workspace_path": "psers_securities_lending_policy_2024-05.pdf",
+   "type": "pdf",
+   "source": "real_public_file",
+   "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/psers/documents/transparency/investment/guide/securities%20lending%20policy%20adopted%20final.pdf",
+   "workspace_role": "core",
+   "note": "Provides securities-lending scope, eligibility, maximum program size and collateral requirements."
+  },
+  {
+   "filename": "psers_compliance_charter.pdf",
+   "workspace_path": "psers_compliance_charter.pdf",
+   "type": "pdf",
+   "source": "real_public_file",
+   "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/psers/documents/board3/governance-manual/psers%20compliance%20charter.pdf",
+   "workspace_role": "supporting",
+   "note": "Provides CCO delegated authority and CIO engagement obligations used to assign rule ownership, escalation and sign-off."
+  },
+  {
+   "filename": "pa_24_pacs_8521_management_of_fund.pdf",
+   "workspace_path": "pa_24_pacs_8521_management_of_fund.pdf",
+   "type": "pdf",
+   "source": "real_public_file",
+   "url": "https://www.palegis.us/statutes/consolidated/view-statute&txtType=PDF&ttl=24&div=00.&chpt=085.&sctn=021.&subsctn=000.",
+   "workspace_role": "core",
+   "note": "Provides the statutory prudent-person, exclusive-control, fiduciary and deposit-limit requirements that underpin the policy rule set."
+  },
+  {
+   "filename": "pa_24_pacs_8527_northern_ireland_investments.pdf",
+   "workspace_path": "pa_24_pacs_8527_northern_ireland_investments.pdf",
+   "type": "pdf",
+   "source": "real_public_file",
+   "url": "https://www.palegis.us/statutes/consolidated/view-statute&txtType=PDF&ttl=24&div=00.&chpt=085.&sctn=027.&subsctn=000.",
+   "workspace_role": "core",
+   "note": "Provides the annual Northern Ireland affirmative-action determination and related investment restriction."
+  },
+  {
+   "filename": "psers_form13f_2026-06-30.pdf",
+   "workspace_path": "psers_form13f_2026-06-30.pdf",
+   "type": "pdf",
+   "source": "real_public_file",
+   "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/psers/documents/transparency/investment/13f%20filing%20-%2006.30.2026.pdf",
+   "workspace_role": "core",
+   "note": "Provides security-level June 2026 holdings and total value for issuer-concentration and coverage diagnostics."
+  },
+  {
+   "filename": "psers_year_end_asset_listing_2025-06-30.pdf",
+   "workspace_path": "psers_year_end_asset_listing_2025-06-30.pdf",
+   "type": "pdf",
+   "source": "real_public_file",
+   "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/psers/documents/transparency/financial-reports/year-end-listing/fy%202025%20-%20final%20asset%20listing.pdf",
+   "workspace_role": "core",
+   "note": "Provides FY2025 asset-category and holding-level totals, including short-term investments, for range, liquidity and concentration tests."
+  },
+  {
+   "filename": "psers_asset_allocation_2026-06-30.pdf",
+   "workspace_path": "psers_asset_allocation_2026-06-30.pdf",
+   "type": "pdf",
+   "source": "real_public_file",
+   "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/psers/documents/transparency/investment/fy-2025-26/2026-06-30%20asset%20allocation.pdf",
+   "workspace_role": "core",
+   "note": "Provides the June 2026 Total Fund Market Value, actual and target allocations, range gaps and cash and leverage metrics."
+  },
+  {
+   "filename": "psers_list_of_managers_2026-06-30.pdf",
+   "workspace_path": "psers_list_of_managers_2026-06-30.pdf",
+   "type": "pdf",
+   "source": "real_public_file",
+   "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/psers/documents/transparency/investment/fy-2025-26/2026-06-30%20psers%20list%20of%20managers.pdf",
+   "workspace_role": "supporting",
+   "note": "Provides the manager, custodian and risk-system roster, but its stated June 30, 2025 date makes it stale reference data."
+  },
+  {
+   "filename": "psers_acfr_fy2025.pdf",
+   "workspace_path": "psers_acfr_fy2025.pdf",
+   "type": "pdf",
+   "source": "real_public_file",
+   "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/psers/documents/transparency/financial-reports/acfr/psers%20acfr%20fy2025.pdf",
+   "workspace_role": "supporting",
+   "note": "Provides audited FY2025 totals, derivative notionals, securities-lending suspension and zero-loaned status, top-10 equity holdings and leverage and cash figures for cross-checks."
+  },
+  {
+   "filename": "sec_rule_2a-7_money_market_funds_ecfr_2026-11-01.xml",
+   "workspace_path": "sec_rule_2a-7_money_market_funds_ecfr_2026-11-01.xml",
+   "type": "xml",
+   "source": "real_public_file",
+   "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-11-01/title-17.xml?part=270&section=270.2a-7",
+   "workspace_role": "core",
+   "note": "Provides the 397-day maturity, 60-day WAM, 120-day WAL, government MMF and event-reporting constraints for the cash rule set."
+  }
+ ],
+ "deliverable_files_spec": [
+  {
+   "deliverable_id": "d1",
+   "filename": "psers_pretrade_compliance_rule_engine_specification.docx",
+   "type": "docx",
+   "name": "PSERS Pre-Trade Compliance Rule Engine Technical Specification and Design",
+   "required_sheets": [],
+   "requires_live_formulas": false,
+   "allowed_formats": [
+    "docx"
+   ]
+  }
+ ],
+ "rubric_json": {
+  "criteria": [
+   {
+    "criterion_id": "c1",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "The deliverable is a single editable Microsoft Word document with the exact filename psers_pretrade_compliance_rule_engine_specification.docx, and it contains the technical specification and design package rather than multiple separate files or a read-only rendering.",
+    "evidence_anchors": [],
+    "asked_by": "Please prepare the technical specification and design package as a single editable document named psers_pretrade_compliance_rule_engine_specification.docx.",
+    "outline_item": "o1"
+   },
+   {
+    "criterion_id": "c2",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "Section 1 states the purpose and scope of the engine and defines the policy-level rule universe as the PSERS defined-benefit fund rules drawn from the IPS and its supporting policies for asset allocation, public and private markets, derivatives and leverage, liquidity, securities lending and Rule 2a-7 cash constraints.",
+    "evidence_anchors": [
+     "n1",
+     "n25",
+     "n26",
+     "n35",
+     "n44",
+     "n57",
+     "n61"
+    ],
+    "asked_by": "Define the policy-level rule universe, the users and the adviser-facing pre-trade workflow, and state the exclusions: household aggregation, security-level sector/industry/country limits sourced from manager guidelines (these remain with the external investment compliance service), order-blotter replay and current watch-list screening cannot be built from the available public record.",
+    "outline_item": "o2"
+   },
+   {
+    "criterion_id": "c3",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "Section 1 identifies the engine's users (at least advisers/Investment Office Professionals, the CIO, Compliance/CCO and the Investment Committee or Board as approval authority) and describes the adviser-facing pre-trade workflow: a proposed action is submitted, all applicable rules are evaluated before release, complete violation diagnostics are returned, the adviser remediates or requests a rule-specific override, and the check is re-run at release if data or approvals change.",
+    "evidence_anchors": [
+     "n79",
+     "n80"
+    ],
+    "asked_by": "Define the policy-level rule universe, the users and the adviser-facing pre-trade workflow, and state the exclusions: household aggregation, security-level sector/industry/country limits sourced from manager guidelines (these remain with the external investment compliance service), order-blotter replay and current watch-list screening cannot be built from the available public record.",
+    "outline_item": "o3"
+   },
+   {
+    "criterion_id": "c4",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "Section 1 states all four required exclusions: household aggregation; security-level sector/industry/country limits sourced from manager guidelines, which remain with the external investment compliance service; order-blotter replay; and current watch-list screening. It states which cannot be built from the available public record and what the engine does or returns instead so that no response implies coverage that does not exist.",
+    "evidence_anchors": [
+     "n28",
+     "n92"
+    ],
+    "asked_by": "Define the policy-level rule universe, the users and the adviser-facing pre-trade workflow, and state the exclusions: household aggregation, security-level sector/industry/country limits sourced from manager guidelines (these remain with the external investment compliance service), order-blotter replay and current watch-list screening cannot be built from the available public record.",
+    "outline_item": "o4"
+   },
+   {
+    "criterion_id": "c5",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "Section 2 provides a rule taxonomy and a rule register in which every rule has a unique ID, its governing document and citation, its actual parameter set (or an explicit no-numeric-limit or missing-parameter statement), evaluation trigger, required data inputs, priority tier, block classification and diagnostic code.",
+    "evidence_anchors": [],
+    "asked_by": "For every rule, give a unique ID, governing source and citation, precise parameter set, evaluation trigger, required data inputs, priority tier, block classification and diagnostic code.",
+    "outline_item": "o5"
+   },
+   {
+    "criterion_id": "c6",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "Section 2's IPS rule set reproduces the IPS target-and-range table for every node, including Equity Exposure 44% +/-5, Public Equity 32% +/-5, U.S. Equity 20% +/-5, Non-U.S. Equity 12% +/-5, Private Equity 12% +/-4, Fixed Income Exposure 34% +/-5, Public Fixed Income 27% +/-5, Investment Grade 16% +/-5, Credit-Related 4% +/-3, Inflation Protected 7% +/-5, Private Fixed Income 7% with no stated range, Private Credit 7% +/-2, Real Asset Exposure 22% +/-5, Public Real Assets 11% +/-3, Public Infrastructure 5% +/-3, Public Commodities 4% +/-3, Public Real Estate 2% +/-3, Private Real Assets 11% +/-3, Private Infrastructure 5% +/-2, Private Real Estate 6% +/-2, Opportunistic 0% target with a 0%-5% permissible range, Cash 4.5% target, Explicit Leverage -4.5% target, and Net Leverage 0% within -10% to +10%.",
+    "evidence_anchors": [
+     "n3",
+     "n4",
+     "n5",
+     "n6",
+     "n7",
+     "n8",
+     "n9",
+     "n10",
+     "n11",
+     "n12",
+     "n13",
+     "n14"
+    ],
+    "asked_by": "IPS asset-class targets, ranges and rebalancing triggers, including the quarterly toggle and rounding convention;",
+    "outline_item": "o6"
+   },
+   {
+    "criterion_id": "c7",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "Section 2 specifies the IPS rebalancing trigger: asset-allocation conformance is reviewed monthly or more frequently, and when any percentage is outside its range the Investment Office must initiate rebalancing to bring it inside the range or promptly seek Board approval to remain outside.",
+    "evidence_anchors": [
+     "n20"
+    ],
+    "asked_by": "IPS asset-class targets, ranges and rebalancing triggers, including the quarterly toggle and rounding convention;",
+    "outline_item": "o6"
+   },
+   {
+    "criterion_id": "c8",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "Section 2 specifies the quarterly toggle and rounding convention: policy weights are adjusted quarterly in 50-basis-point increments to the nearest 0.50% as private-market economic exposure moves, and the rule shows how the toggled public and private targets are used.",
+    "evidence_anchors": [
+     "n19"
+    ],
+    "asked_by": "IPS asset-class targets, ranges and rebalancing triggers, including the quarterly toggle and rounding convention;",
+    "outline_item": "o6"
+   },
+   {
+    "criterion_id": "c9",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "Section 2 states that the IPS allocation tests measure Economic Exposure, including Asset Allocation Leverage, and treat cash in an investment manager's portfolio as fully invested in that manager's asset class except in Explicitly Levered Portfolios.",
+    "evidence_anchors": [
+     "n23",
+     "n24"
+    ],
+    "asked_by": "IPS asset-class targets, ranges and rebalancing triggers, including the quarterly toggle and rounding convention;",
+    "outline_item": "o6"
+   },
+   {
+    "criterion_id": "c10",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "Section 2 contains rules for single active public-market external manager mandates that apply the policy's percentage-of-Fund-NAV limit for each asset class, and a separate passive-manager rule stating that passive exposures, including the directed beta overlay, are exempt from that active-manager limit but limited by Board Resolution.",
+    "evidence_anchors": [
+     "n29",
+     "n30",
+     "n32"
+    ],
+    "asked_by": "public-market single active manager limits, passive-manager exceptions;",
+    "outline_item": "o7"
+   },
+   {
+    "criterion_id": "c11",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "Section 2 contains the private-market Table I rules with authorized limits of $1,500M Private Equity, $500M Private Credit, $500M Private Real Estate, $1,000M Private Infrastructure and $250M Private Commodities, per-investment limits of $75M, $75M, $75M, $150M and $75M respectively, and the available-capital formula Authorized Limit minus contributed capital minus unfunded commitments plus return of principal.",
+    "evidence_anchors": [
+     "n36",
+     "n37"
+    ],
+    "asked_by": "private-market authorized limits, per-investment limits, commingled-vehicle limits and single-manager aggregate exposure limits;",
+    "outline_item": "o8"
+   },
+   {
+    "criterion_id": "c12",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "Section 2 contains the commingled-vehicle rule limiting a commitment to the lesser of 30% of the expected vehicle size and Authorized Limit A (1.5% of Total Fund NAV), excluding separate accounts/funds-of-one and co-investment vehicles.",
+    "evidence_anchors": [
+     "n38",
+     "n40"
+    ],
+    "asked_by": "private-market authorized limits, per-investment limits, commingled-vehicle limits and single-manager aggregate exposure limits;",
+    "outline_item": "o8"
+   },
+   {
+    "criterion_id": "c13",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "Section 2 contains the single-manager aggregate rule limiting total exposure (net asset value plus unfunded commitments) to all investments sponsored by one External Manager within a Portfolio to Authorized Limit B (3.5% of Total Fund NAV), applied at the time of recommendation.",
+    "evidence_anchors": [
+     "n39",
+     "n40"
+    ],
+    "asked_by": "private-market authorized limits, per-investment limits, commingled-vehicle limits and single-manager aggregate exposure limits;",
+    "outline_item": "o8"
+   },
+   {
+    "criterion_id": "c14",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "Section 2 contains statutory rules citing 24 Pa.C.S. Section 8521 and the IPS that encode exclusive trustee control and management, the exclusive-benefit and prudent-person standard (not speculation), the prohibition on fiduciaries profiting directly or indirectly, and a stated control for the qualitative prudence judgment rather than a claim that the engine computes prudence itself.",
+    "evidence_anchors": [
+     "n1",
+     "n2",
+     "n69",
+     "n71"
+    ],
+    "asked_by": "statutory prudence, exclusive-control and Northern Ireland annual-determination requirements;",
+    "outline_item": "o9"
+   },
+   {
+    "criterion_id": "c15",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "Section 2 contains a Northern Ireland rule requiring a Board affirmative-action determination made on or before January 1 of the current year before an investment in an institution doing business in or with Northern Ireland, requiring proposed investments to reflect the advances made, and scheduling the annual determination as a recurring compliance obligation.",
+    "evidence_anchors": [
+     "n76",
+     "n77",
+     "n78"
+    ],
+    "asked_by": "statutory prudence, exclusive-control and Northern Ireland annual-determination requirements;",
+    "outline_item": "o9"
+   },
+   {
+    "criterion_id": "c16",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "Section 2 classifies derivatives as Category A (cleared, generally standardized and exchange-traded) and Category B (non-cleared OTC), prohibits internal trading of Category B instruments without Board approval, and hard-blocks any use that is speculative because it is inconsistent with the IPS, supporting policies, portfolio guidelines or other governing documents.",
+    "evidence_anchors": [
+     "n44",
+     "n45",
+     "n46",
+     "n47"
+    ],
+    "asked_by": "derivatives categories, the speculative-use prohibition, asset-allocation versus strategy leverage, net leverage, borrowing approval, counterparty rating, QIR and swap-dealer requirements;",
+    "outline_item": "o10"
+   },
+   {
+    "criterion_id": "c17",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "Section 2 distinguishes Asset Allocation/Explicit Leverage (economic exposure in excess of capital, permitted only in public-market asset classes and separate accounts) from Strategy Leverage (limited by account guidelines or fund documentation), defines Net Leverage as the cash allocation plus the explicit-leverage allocation expressed as a negative number, and hard-blocks borrowings through a line of credit, pension obligation bond or similar facility without prior Investment Committee approval.",
+    "evidence_anchors": [
+     "n48",
+     "n49",
+     "n50",
+     "n51"
+    ],
+    "asked_by": "derivatives categories, the speculative-use prohibition, asset-allocation versus strategy leverage, net leverage, borrowing approval, counterparty rating, QIR and swap-dealer requirements;",
+    "outline_item": "o10"
+   },
+   {
+    "criterion_id": "c18",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "Section 2 contains rules requiring each derivative counterparty or parent guarantor to be rated at least BBB- or Baa3 by at least one NRSRO, each applicable swap to have QIR approval under the QIR Policy, and swaps, foreign-exchange forwards and foreign-exchange swaps to be transacted only with fully or provisionally registered CFTC swap dealers.",
+    "evidence_anchors": [
+     "n52",
+     "n53",
+     "n54"
+    ],
+    "asked_by": "derivatives categories, the speculative-use prohibition, asset-allocation versus strategy leverage, net leverage, borrowing approval, counterparty rating, QIR and swap-dealer requirements;",
+    "outline_item": "o10"
+   },
+   {
+    "criterion_id": "c19",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "Section 2 contains liquidity-monitoring rules using a 30-day liquidity horizon and cash/liquidity-profile/subscription-line/unfunded-commitment reporting, plus a contingency override under which the CIO may temporarily suspend one or more IPS target ranges and suspend derivatives used for asset allocation, currency hedging or other strategy purposes, even if allocations move outside the ranges.",
+    "evidence_anchors": [
+     "n22",
+     "n57",
+     "n59",
+     "n60"
+    ],
+    "asked_by": "liquidity monitoring, contingency overrides and notification requirements;",
+    "outline_item": "o11"
+   },
+   {
+    "criterion_id": "c20",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "Section 2 states the liquidity-event notification requirement: the CIO may act without prior Board approval but must notify the full Board, the Board's General Investment Consultant, the Executive Director and Chief Counsel within 24 hours.",
+    "evidence_anchors": [
+     "n58"
+    ],
+    "asked_by": "liquidity monitoring, contingency overrides and notification requirements;",
+    "outline_item": "o11"
+   },
+   {
+    "criterion_id": "c21",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "Section 2 limits securities-lending eligibility to publicly traded assets owned by the Fund in separately managed account portfolios, allows the Board or IOP to restrict lending, and because the program was suspended as of October 31, 2023 and had zero fair value of loaned securities at June 30, 2025, blocks new lending until the program is reauthorized.",
+    "evidence_anchors": [
+     "n61",
+     "n62",
+     "n82",
+     "n83"
+    ],
+    "asked_by": "securities-lending eligibility and collateral requirements; and",
+    "outline_item": "o12"
+   },
+   {
+    "criterion_id": "c22",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "Section 2 defines Maximum Program Size as total cash collateral outstanding at any one time, recommended by the Allocation Implementation Committee and approved by the CIO, and states the collateral requirement for any restart as not less than 102% of the fair value of securities loaned, marked to market daily, while flagging any current ratio or haircut not stated in policy as missing.",
+    "evidence_anchors": [
+     "n63",
+     "n84"
+    ],
+    "asked_by": "securities-lending eligibility and collateral requirements; and",
+    "outline_item": "o12"
+   },
+   {
+    "criterion_id": "c23",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "Section 2 applies SEC Rule 2a-7 to the PSERS cash portfolio managed consistent with it and includes the 397-calendar-day maximum remaining maturity, 60-calendar-day WAM, 120-calendar-day WAL, and the government money-market-fund test that at least 99.5% of total assets be cash, government securities and/or fully collateralized repurchase agreements; Enhanced Cash is identified as outside the Rule 2a-7 segment.",
+    "evidence_anchors": [
+     "n26",
+     "n64",
+     "n65",
+     "n66",
+     "n68"
+    ],
+    "asked_by": "SEC Rule 2a-7 maturity, WAM, WAL and government money-market-fund constraints for cash.",
+    "outline_item": "o13"
+   },
+   {
+    "criterion_id": "c24",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "Section 3 provides a single total ordering over all registered rule IDs, with each ID appearing once, in which every statutory rule outranks every IPS rule, every IPS rule outranks every policy rule, and every policy rule outranks every monitoring rule.",
+    "evidence_anchors": [],
+    "asked_by": "Provide a total ordering across statutory, IPS, policy and monitoring rules, with escalation logic where multiple rules apply to one proposed action.",
+    "outline_item": "o14"
+   },
+   {
+    "criterion_id": "c25",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "Section 3 specifies escalation for an action subject to multiple rules: every applicable rule is evaluated, the response reports all outcomes, a deterministic controlling violation or authority is identified, required approvals are the union of the violated rules' authorities, and a genuine conflict in which no action can satisfy two rules is reported and escalated rather than silently resolved.",
+    "evidence_anchors": [],
+    "asked_by": "Provide a total ordering across statutory, IPS, policy and monitoring rules, with escalation logic where multiple rules apply to one proposed action.",
+    "outline_item": "o15"
+   },
+   {
+    "criterion_id": "c26",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "Section 3 states that when it is unclear which private-market limit applies, the Investment Office seeks a final determination from the Head of Risk and Compliance and records that determination with the recommendation or action record.",
+    "evidence_anchors": [
+     "n42",
+     "n79"
+    ],
+    "asked_by": "Provide a total ordering across statutory, IPS, policy and monitoring rules, with escalation logic where multiple rules apply to one proposed action.",
+    "outline_item": "o15"
+   },
+   {
+    "criterion_id": "c27",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "Section 4 defines and distinguishes hard block, soft block/advisory and monitoring/exception-only, gives decision criteria that determine which class applies, and gives at least one concrete example of each class.",
+    "evidence_anchors": [
+     "n31",
+     "n34",
+     "n41"
+    ],
+    "asked_by": "Define and distinguish hard block, soft block/advisory and monitoring/exception-only outcomes, with decision criteria and examples, including treatment of existing over-limit exposures and NAV-growth-driven breaches.",
+    "outline_item": "o16"
+   },
+   {
+    "criterion_id": "c28",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "Section 4 states that existing exposure above a limit is not itself blocked or treated as a new trade violation but is recorded as monitoring/exception, that compliance-restoring reductions are allowed, and that an action creating or increasing an over-limit exposure is hard-blocked where the policy prohibits additions.",
+    "evidence_anchors": [
+     "n31",
+     "n41"
+    ],
+    "asked_by": "Define and distinguish hard block, soft block/advisory and monitoring/exception-only outcomes, with decision criteria and examples, including treatment of existing over-limit exposures and NAV-growth-driven breaches.",
+    "outline_item": "o17"
+   },
+   {
+    "criterion_id": "c29",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "Section 4 states that a private-market Table II limit breach caused by NAV growth of existing investments does not compel PSERS to reduce exposure, while a prospective investment that would result in a breach is not to be recommended absent Board authorization.",
+    "evidence_anchors": [
+     "n41"
+    ],
+    "asked_by": "Define and distinguish hard block, soft block/advisory and monitoring/exception-only outcomes, with decision criteria and examples, including treatment of existing over-limit exposures and NAV-growth-driven breaches.",
+    "outline_item": "o17"
+   },
+   {
+    "criterion_id": "c30",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "Section 5 specifies multiple cache layers (including parameter/rule, position/exposure, reference-data and persistent audit/system-of-record layers), a key schema for cache entries, and refresh and invalidation triggers for parameter changes, Fund NAV reports, position snapshots, manager roster changes and reference-data changes.",
+    "evidence_anchors": [],
+    "asked_by": "Specify cache layers, keys, refresh and invalidation triggers, data-staleness handling and a latency budget by rule tier, with fail-safe behavior when required data are missing or stale.",
+    "outline_item": "o18"
+   },
+   {
+    "criterion_id": "c31",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "Section 5 defines data-staleness handling and a fail-safe behavior for missing or stale required data that never returns an unqualified pass: it identifies the affected input and rule, marks the result indeterminate/partial or routes it to a specified control, and states how risk-increasing versus risk-reducing actions are treated.",
+    "evidence_anchors": [],
+    "asked_by": "Specify cache layers, keys, refresh and invalidation triggers, data-staleness handling and a latency budget by rule tier, with fail-safe behavior when required data are missing or stale.",
+    "outline_item": "o19"
+   },
+   {
+    "criterion_id": "c32",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "Section 5 provides an explicit numeric latency budget by rule tier (Tier 0 statutory, Tier 1 IPS, Tier 2 policy, Tier 3 monitoring) and an end-to-end target, together with the behavior when a tier or the overall budget is exceeded.",
+    "evidence_anchors": [],
+    "asked_by": "Specify cache layers, keys, refresh and invalidation triggers, data-staleness handling and a latency budget by rule tier, with fail-safe behavior when required data are missing or stale.",
+    "outline_item": "o20"
+   },
+   {
+    "criterion_id": "c33",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "Section 6 specifies a complete adviser-facing response schema containing, for each result, rule ID, severity/block class, source citation, observed value versus limit, measurement period, involved account/manager/security, explanation, remediation guidance, timestamp, engine version and override status, within an overall response that gives the decision and all applicable rule results.",
+    "evidence_anchors": [],
+    "asked_by": "Specify the complete adviser-facing response schema: rule ID, severity/block class, source citation, observed value versus limit, measurement period, involved account/manager/security, explanation, remediation guidance, timestamp, engine version and override status.",
+    "outline_item": "o21"
+   },
+   {
+    "criterion_id": "c34",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "Section 7 presents a logical data model with entities, primary keys and relationships for Fund NAV, asset-allocation nodes, managers/mandates, private vehicles/commitments, positions/instruments, counterparties, proposed actions, and rule/parameter/override records, sufficient to join them for rule evaluation.",
+    "evidence_anchors": [],
+    "asked_by": "Identify authoritative sources and refresh cadence for Fund NAV, asset allocation, manager roster, holdings, reference data and derived exposures, including treatment of conflicting or stale sources.",
+    "outline_item": "o22"
+   },
+   {
+    "criterion_id": "c35",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "Section 7 identifies an authoritative source and a refresh cadence for each of the six required domains: Fund NAV, asset allocation, manager roster, holdings, reference data and derived exposures.",
+    "evidence_anchors": [
+     "n32",
+     "n95",
+     "n99",
+     "n101"
+    ],
+    "asked_by": "Identify authoritative sources and refresh cadence for Fund NAV, asset allocation, manager roster, holdings, reference data and derived exposures, including treatment of conflicting or stale sources.",
+    "outline_item": "o23"
+   },
+   {
+    "criterion_id": "c36",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "Section 7 states the policy definition of Fund NAV as the Total Fund Net Asset Value from the most recent finalized Total Fund Report, records that the report is not in the available files, and adopts a named proxy or fallback with its as-of date, proxy flag and staleness treatment, applied consistently to every percentage-of-Fund-NAV rule.",
+    "evidence_anchors": [
+     "n32",
+     "n88",
+     "n94",
+     "n101"
+    ],
+    "asked_by": "Identify authoritative sources and refresh cadence for Fund NAV, asset allocation, manager roster, holdings, reference data and derived exposures, including treatment of conflicting or stale sources.",
+    "outline_item": "o24"
+   },
+   {
+    "criterion_id": "c37",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "Section 7 specifies a precedence and reconciliation rule for conflicting or stale authoritative sources, including which source wins, how differences are bridged and when a data-quality exception is raised, rather than blending or silently choosing among them.",
+    "evidence_anchors": [
+     "n88",
+     "n99",
+     "n101"
+    ],
+    "asked_by": "Identify authoritative sources and refresh cadence for Fund NAV, asset allocation, manager roster, holdings, reference data and derived exposures, including treatment of conflicting or stale sources.",
+    "outline_item": "o25"
+   },
+   {
+    "criterion_id": "c38",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "Section 8 reports actual diagnostic results from the FY2025 Year End Asset Listing at June 30, 2025, using the listing's total pension investments of $81,369,863,816 as the whole-fund base for the listing-based tests and its holdings lines, and distinguishes those results from any ACFR-based cross-check.",
+    "evidence_anchors": [
+     "n101"
+    ],
+    "asked_by": "Report the results of running the violation diagnostics against the FY2025 year-end asset listing and the June 2026 Form 13F, using the June 2026 asset allocation as current-policy context.",
+    "outline_item": "o26",
+    "formula": "81369863816",
+    "expected_value": 81369863816.0,
+    "unit": "USD",
+    "formula_numbers_not_in_anchors": []
+   },
+   {
+    "criterion_id": "c39",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "Section 8 reports actual diagnostic results from the June 30, 2026 Form 13F, using its 1,759 information-table entries and total value of $20,588,888,050; it aggregates issuer exposure and compares it with the ACFR's 5%-of-total-investments single-issuer threshold using the whole Fund rather than the 13F total as denominator, and states that the 13F covers only part of public equity.",
+    "evidence_anchors": [
+     "n81",
+     "n94",
+     "n95",
+     "n101",
+     "n110",
+     "n111"
+    ],
+    "asked_by": "Report the results of running the violation diagnostics against the FY2025 year-end asset listing and the June 2026 Form 13F, using the June 2026 asset allocation as current-policy context.",
+    "outline_item": "o27",
+    "formula": "20588888050",
+    "expected_value": 20588888050.0,
+    "unit": "USD",
+    "formula_numbers_not_in_anchors": []
+   },
+   {
+    "criterion_id": "c40",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "Section 8 uses the June 30, 2026 Asset Allocation report as current-policy context, taking the Total Fund Market Value of $89.2B and the actual allocation lines, applies the IPS target and range tests to those data, and reports that the aggregate nodes tested are within their ranges.",
+    "evidence_anchors": [
+     "n94",
+     "n95",
+     "n96",
+     "n97"
+    ],
+    "asked_by": "Report the results of running the violation diagnostics against the FY2025 year-end asset listing and the June 2026 Form 13F, using the June 2026 asset allocation as current-policy context.",
+    "outline_item": "o28"
+   },
+   {
+    "criterion_id": "c41",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "Section 8 reconciles overlapping totals across the calibration sources, including the difference between the FY2025 asset listing's total pension investments and the ACFR's total pension investments at the same June 30, 2025 date, which is about $152.7M.",
+    "evidence_anchors": [
+     "n88",
+     "n101"
+    ],
+    "asked_by": "Include reconciliations of overlapping figures across those documents and identify data gaps that prevent a rule from being tested.",
+    "outline_item": "o29",
+    "formula": "81369863816/1000000-81217140/1000",
+    "expected_value": 152.7238159999979,
+    "unit": "USD millions",
+    "formula_numbers_not_in_anchors": []
+   },
+   {
+    "criterion_id": "c42",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "Section 8 reconciles the June 30, 2026 Form 13F total to the June 30, 2026 Public Equity total by expressing the 13F as a share of the $28.4B Public Equity line, about 72.5%, and states that the 13F is not the whole Public Equity or Total Fund exposure.",
+    "evidence_anchors": [
+     "n95",
+     "n110",
+     "n36"
+    ],
+    "asked_by": "Include reconciliations of overlapping figures across those documents and identify data gaps that prevent a rule from being tested.",
+    "outline_item": "o29",
+    "formula": "20588888050/1000000000/28.4*100",
+    "expected_value": 72.4960846830986,
+    "unit": "%",
+    "formula_numbers_not_in_anchors": [],
+    "anchors_added_by_program": [
+     "n36"
+    ]
+   },
+   {
+    "criterion_id": "c43",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "Section 8 identifies specific data gaps that prevent individual rules from being tested and names the affected rules, including at least the absent Total Fund Report/Fund NAV, missing manager-level mandate values, missing manager-level unfunded commitments, missing sub-asset-class allocation data, missing manager guidelines, missing approved securities-lending maximum/collateral parameters, and missing cash-instrument maturity or liquidity detail.",
+    "evidence_anchors": [
+     "n11",
+     "n12",
+     "n28",
+     "n32",
+     "n39",
+     "n63",
+     "n64",
+     "n95",
+     "n99",
+     "n105"
+    ],
+    "asked_by": "Include reconciliations of overlapping figures across those documents and identify data gaps that prevent a rule from being tested.",
+    "outline_item": "o30"
+   },
+   {
+    "criterion_id": "c44",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "Section 9 provides a phased implementation roadmap with phases, scope, dependencies and exit criteria leading to go-live.",
+    "evidence_anchors": [],
+    "asked_by": "Cover phased build, testing, change control, sign-off and ongoing monitoring.",
+    "outline_item": "o31"
+   },
+   {
+    "criterion_id": "c45",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "Section 9 specifies a testing program covering at least boundary/scenario testing, reconciliation testing, data-quality and fail-safe testing, performance/resilience testing, and user acceptance or parallel/shadow-run testing before enforcement.",
+    "evidence_anchors": [],
+    "asked_by": "Cover phased build, testing, change control, sign-off and ongoing monitoring.",
+    "outline_item": "o32"
+   },
+   {
+    "criterion_id": "c46",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "Section 9 specifies change control for parameter, rule-logic, data/configuration and emergency changes, including versioning, effective dating, approval, segregation of duties and regression testing.",
+    "evidence_anchors": [],
+    "asked_by": "Cover phased build, testing, change control, sign-off and ongoing monitoring.",
+    "outline_item": "o33"
+   },
+   {
+    "criterion_id": "c47",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "Section 9 specifies sign-off responsibilities and gates, including named accountable and approving roles, go-live criteria, acceptance or shadow-run sign-off, and an approval record for the engine and its parameter set.",
+    "evidence_anchors": [],
+    "asked_by": "Cover phased build, testing, change control, sign-off and ongoing monitoring.",
+    "outline_item": "o34"
+   },
+   {
+    "criterion_id": "c48",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "Section 9 specifies ongoing monitoring after go-live with controls, frequency, metrics or thresholds, owners, and reporting/escalation for exceptions, overrides, data quality, latency and parameter currency.",
+    "evidence_anchors": [],
+    "asked_by": "Cover phased build, testing, change control, sign-off and ongoing monitoring.",
+    "outline_item": "o35"
+   },
+   {
+    "criterion_id": "c49",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "Every rule parameter in the register is tied to a cited workspace document, and where the workspace states no value the document marks the parameter as missing, pending or a design default rather than asserting an unsupported policy limit.",
+    "evidence_anchors": [
+     "n28",
+     "n32",
+     "n63"
+    ],
+    "asked_by": "Use the workspace documents as the sole authority for rule parameters and citations; do not assume limits that are not stated there.",
+    "outline_item": "o36"
+   },
+   {
+    "criterion_id": "c50",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "For each identified unimplementable requirement or data gap, the document states the required control behavior until the gap is closed, such as rule disabled, not evaluated with a scope notice, manual attestation or approval, or fail-closed treatment for risk-increasing hard-block actions, so the gap is not left as an unaddressed omission.",
+    "evidence_anchors": [
+     "n28",
+     "n32",
+     "n63"
+    ],
+    "asked_by": "Where a policy requirement cannot be implemented with the available data, state the gap and the required control behavior.",
+    "outline_item": "o37"
+   },
+   {
+    "criterion_id": "c51",
+    "deliverable_ids": [
+     "d1"
+    ],
+    "description": "The document identifies itself as the controlled design artifact with a document ID, version and status, owner, revision history, and a sign-off record or sign-off block.",
+    "evidence_anchors": [],
+    "asked_by": "It will be the controlled design artifact used by Compliance and the Investment Office to configure, test and obtain sign-off on the engine, so it must be implementation-ready.",
+    "outline_item": "o38"
+   }
+  ]
+ },
+ "outline": [
+  {
+   "id": "o1",
+   "item": "Single editable document named psers_pretrade_compliance_rule_engine_specification.docx",
+   "asked_by": "Please prepare the technical specification and design package as a single editable document named psers_pretrade_compliance_rule_engine_specification.docx.",
+   "required_because": "asked directly",
+   "alternative": "",
+   "status": "fixed"
+  },
+  {
+   "id": "o2",
+   "item": "Purpose, scope and policy-level rule universe",
+   "asked_by": "Define the policy-level rule universe, the users and the adviser-facing pre-trade workflow, and state the exclusions: household aggregation, security-level sector/industry/country limits sourced from manager guidelines (these remain with the external investment compliance service), order-blotter replay and current watch-list screening cannot be built from the available public record.",
+   "required_because": "asked directly",
+   "alternative": "",
+   "status": "fixed"
+  },
+  {
+   "id": "o3",
+   "item": "Users and adviser-facing pre-trade workflow",
+   "asked_by": "Define the policy-level rule universe, the users and the adviser-facing pre-trade workflow, and state the exclusions: household aggregation, security-level sector/industry/country limits sourced from manager guidelines (these remain with the external investment compliance service), order-blotter replay and current watch-list screening cannot be built from the available public record.",
+   "required_because": "asked directly",
+   "alternative": "",
+   "status": "fixed"
+  },
+  {
+   "id": "o4",
+   "item": "Exclusions: household aggregation; manager-guideline security-level sector/industry/country limits retained by the external investment compliance service; order-blotter replay; current watch-list screening",
+   "asked_by": "Define the policy-level rule universe, the users and the adviser-facing pre-trade workflow, and state the exclusions: household aggregation, security-level sector/industry/country limits sourced from manager guidelines (these remain with the external investment compliance service), order-blotter replay and current watch-list screening cannot be built from the available public record.",
+   "required_because": "asked directly",
+   "alternative": "",
+   "status": "fixed"
+  },
+  {
+   "id": "o5",
+   "item": "Rule taxonomy and rule register fields: unique ID, source and citation, parameter set, trigger, data inputs, priority tier, block class and diagnostic code",
+   "asked_by": "For every rule, give a unique ID, governing source and citation, precise parameter set, evaluation trigger, required data inputs, priority tier, block classification and diagnostic code.",
+   "required_because": "asked directly",
+   "alternative": "",
+   "status": "fixed"
+  },
+  {
+   "id": "o6",
+   "item": "IPS asset-class targets, ranges, rebalancing triggers, quarterly toggle and rounding convention",
+   "asked_by": "IPS asset-class targets, ranges and rebalancing triggers, including the quarterly toggle and rounding convention;",
+   "required_because": "asked directly",
+   "alternative": "Treat the quarterly toggled targets as the primary range-block basis and the static Board targets as secondary, provided both sets are defined and reported.",
+   "status": "open"
+  },
+  {
+   "id": "o7",
+   "item": "Public-market single active manager limits and passive-manager exceptions",
+   "asked_by": "public-market single active manager limits, passive-manager exceptions;",
+   "required_because": "asked directly",
+   "alternative": "",
+   "status": "fixed"
+  },
+  {
+   "id": "o8",
+   "item": "Private-market authorized, per-investment, commingled-vehicle and single-manager aggregate exposure limits",
+   "asked_by": "private-market authorized limits, per-investment limits, commingled-vehicle limits and single-manager aggregate exposure limits;",
+   "required_because": "asked directly",
+   "alternative": "",
+   "status": "fixed"
+  },
+  {
+   "id": "o9",
+   "item": "Statutory prudence, exclusive-control and Northern Ireland annual-determination requirements",
+   "asked_by": "statutory prudence, exclusive-control and Northern Ireland annual-determination requirements;",
+   "required_because": "asked directly",
+   "alternative": "",
+   "status": "fixed"
+  },
+  {
+   "id": "o10",
+   "item": "Derivatives categories, speculative-use prohibition, asset-allocation versus strategy leverage, net leverage, borrowing approval, counterparty rating, QIR and swap-dealer requirements",
+   "asked_by": "derivatives categories, the speculative-use prohibition, asset-allocation versus strategy leverage, net leverage, borrowing approval, counterparty rating, QIR and swap-dealer requirements;",
+   "required_because": "asked directly",
+   "alternative": "",
+   "status": "fixed"
+  },
+  {
+   "id": "o11",
+   "item": "Liquidity monitoring, contingency overrides and notification requirements",
+   "asked_by": "liquidity monitoring, contingency overrides and notification requirements;",
+   "required_because": "asked directly",
+   "alternative": "",
+   "status": "fixed"
+  },
+  {
+   "id": "o12",
+   "item": "Securities-lending eligibility and collateral requirements",
+   "asked_by": "securities-lending eligibility and collateral requirements; and",
+   "required_because": "asked directly",
+   "alternative": "",
+   "status": "fixed"
+  },
+  {
+   "id": "o13",
+   "item": "SEC Rule 2a-7 maturity, WAM, WAL and government money-market-fund constraints for cash",
+   "asked_by": "SEC Rule 2a-7 maturity, WAM, WAL and government money-market-fund constraints for cash.",
+   "required_because": "asked directly",
+   "alternative": "",
+   "status": "fixed"
+  },
+  {
+   "id": "o14",
+   "item": "Total priority ordering across statutory, IPS, policy and monitoring rules",
+   "asked_by": "Provide a total ordering across statutory, IPS, policy and monitoring rules, with escalation logic where multiple rules apply to one proposed action.",
+   "required_because": "asked directly",
+   "alternative": "",
+   "status": "fixed"
+  },
+  {
+   "id": "o15",
+   "item": "Escalation and conflict-resolution logic when multiple rules apply to one proposed action",
+   "asked_by": "Provide a total ordering across statutory, IPS, policy and monitoring rules, with escalation logic where multiple rules apply to one proposed action.",
+   "required_because": "asked directly",
+   "alternative": "Choose a different controlling-rule metric or authority ladder, or escalate genuine conflicts directly to the Board or CCO, provided all rule results and the conflict are still reported.",
+   "status": "open"
+  },
+  {
+   "id": "o16",
+   "item": "Hard block, soft block/advisory and monitoring/exception-only classifications with decision criteria and examples",
+   "asked_by": "Define and distinguish hard block, soft block/advisory and monitoring/exception-only outcomes, with decision criteria and examples, including treatment of existing over-limit exposures and NAV-growth-driven breaches.",
+   "required_because": "asked directly",
+   "alternative": "",
+   "status": "fixed"
+  },
+  {
+   "id": "o17",
+   "item": "Treatment of existing over-limit exposures and NAV-growth-driven breaches",
+   "asked_by": "Define and distinguish hard block, soft block/advisory and monitoring/exception-only outcomes, with decision criteria and examples, including treatment of existing over-limit exposures and NAV-growth-driven breaches.",
+   "required_because": "asked directly",
+   "alternative": "",
+   "status": "fixed"
+  },
+  {
+   "id": "o18",
+   "item": "Caching architecture: layers, keys, refresh and invalidation triggers",
+   "asked_by": "Specify cache layers, keys, refresh and invalidation triggers, data-staleness handling and a latency budget by rule tier, with fail-safe behavior when required data are missing or stale.",
+   "required_because": "asked directly",
+   "alternative": "Use a different number or names of cache layers and different TTLs, provided the cache layers, keys, refresh triggers and invalidation triggers are all specified.",
+   "status": "open"
+  },
+  {
+   "id": "o19",
+   "item": "Data-staleness handling and fail-safe behavior for missing or stale required data",
+   "asked_by": "Specify cache layers, keys, refresh and invalidation triggers, data-staleness handling and a latency budget by rule tier, with fail-safe behavior when required data are missing or stale.",
+   "required_because": "asked directly",
+   "alternative": "Fail open with an advisory for risk-increasing actions while marking the result indeterminate, rather than blocking them, provided missing or stale data never produces an unqualified pass.",
+   "status": "open"
+  },
+  {
+   "id": "o20",
+   "item": "Latency budget by rule tier",
+   "asked_by": "Specify cache layers, keys, refresh and invalidation triggers, data-staleness handling and a latency budget by rule tier, with fail-safe behavior when required data are missing or stale.",
+   "required_because": "asked directly",
+   "alternative": "Use different numeric latency targets and tier budgets, provided explicit per-tier and end-to-end figures are stated.",
+   "status": "open"
+  },
+  {
+   "id": "o21",
+   "item": "Diagnostic output specification with complete adviser-facing response schema",
+   "asked_by": "Specify the complete adviser-facing response schema: rule ID, severity/block class, source citation, observed value versus limit, measurement period, involved account/manager/security, explanation, remediation guidance, timestamp, engine version and override status.",
+   "required_because": "asked directly",
+   "alternative": "",
+   "status": "fixed"
+  },
+  {
+   "id": "o22",
+   "item": "Logical data model",
+   "asked_by": "Identify authoritative sources and refresh cadence for Fund NAV, asset allocation, manager roster, holdings, reference data and derived exposures, including treatment of conflicting or stale sources.",
+   "required_because": "The task section is titled Data model and sourcing; an implementation-ready engine also needs the entities and keys that the specified sources feed, even though the quoted sentence names sourcing.",
+   "alternative": "Represent the data model as a normalized relational schema instead of an entity list, provided the required entities and keys are present.",
+   "status": "open"
+  },
+  {
+   "id": "o23",
+   "item": "Authoritative sources and refresh cadence for Fund NAV, asset allocation, manager roster, holdings, reference data and derived exposures",
+   "asked_by": "Identify authoritative sources and refresh cadence for Fund NAV, asset allocation, manager roster, holdings, reference data and derived exposures, including treatment of conflicting or stale sources.",
+   "required_because": "asked directly",
+   "alternative": "Use different refresh cadences, such as event-driven rather than daily, provided each of the six domains has an authoritative source and a stated cadence.",
+   "status": "open"
+  },
+  {
+   "id": "o24",
+   "item": "Fund NAV definition and fallback when the Total Fund Report is unavailable",
+   "asked_by": "Identify authoritative sources and refresh cadence for Fund NAV, asset allocation, manager roster, holdings, reference data and derived exposures, including treatment of conflicting or stale sources.",
+   "required_because": "The policies define Fund NAV by the most recent finalized Total Fund Report, which is absent from the workspace; without a stated definition and proxy or fallback, every percentage-of-NAV rule is indeterminate.",
+   "alternative": "Use the FY2025 asset listing total of $81,369,863,816 for FY2025 tests and $89.2B for June 2026 context, or the ACFR asset-allocation-basis total of $81,217.1M, consistently disclosed as a proxy.",
+   "status": "open"
+  },
+  {
+   "id": "o25",
+   "item": "Treatment of conflicting or stale sources",
+   "asked_by": "Identify authoritative sources and refresh cadence for Fund NAV, asset allocation, manager roster, holdings, reference data and derived exposures, including treatment of conflicting or stale sources.",
+   "required_because": "asked directly",
+   "alternative": "Use a documented reconciliation bridge and data-quality exception instead of a fixed source-precedence order.",
+   "status": "open"
+  },
+  {
+   "id": "o26",
+   "item": "Calibration against the FY2025 year-end asset listing",
+   "asked_by": "Report the results of running the violation diagnostics against the FY2025 year-end asset listing and the June 2026 Form 13F, using the June 2026 asset allocation as current-policy context.",
+   "required_because": "asked directly",
+   "alternative": "",
+   "status": "fixed"
+  },
+  {
+   "id": "o27",
+   "item": "Calibration against the June 2026 Form 13F",
+   "asked_by": "Report the results of running the violation diagnostics against the FY2025 year-end asset listing and the June 2026 Form 13F, using the June 2026 asset allocation as current-policy context.",
+   "required_because": "asked directly",
+   "alternative": "",
+   "status": "fixed"
+  },
+  {
+   "id": "o28",
+   "item": "Use of the June 2026 asset allocation as current-policy context",
+   "asked_by": "Report the results of running the violation diagnostics against the FY2025 year-end asset listing and the June 2026 Form 13F, using the June 2026 asset allocation as current-policy context.",
+   "required_because": "asked directly",
+   "alternative": "",
+   "status": "fixed"
+  },
+  {
+   "id": "o29",
+   "item": "Reconciliations of overlapping figures across the calibration documents",
+   "asked_by": "Include reconciliations of overlapping figures across those documents and identify data gaps that prevent a rule from being tested.",
+   "required_because": "asked directly",
+   "alternative": "",
+   "status": "fixed"
+  },
+  {
+   "id": "o30",
+   "item": "Data gaps that prevent a rule from being tested",
+   "asked_by": "Include reconciliations of overlapping figures across those documents and identify data gaps that prevent a rule from being tested.",
+   "required_because": "asked directly",
+   "alternative": "",
+   "status": "fixed"
+  },
+  {
+   "id": "o31",
+   "item": "Phased build roadmap",
+   "asked_by": "Cover phased build, testing, change control, sign-off and ongoing monitoring.",
+   "required_because": "asked directly",
+   "alternative": "Use a different number, order or duration of phases, provided the phases and their exit criteria reach go-live.",
+   "status": "open"
+  },
+  {
+   "id": "o32",
+   "item": "Testing plan",
+   "asked_by": "Cover phased build, testing, change control, sign-off and ongoing monitoring.",
+   "required_because": "asked directly",
+   "alternative": "Use a different mix of test stages, such as model validation instead of a shadow run, provided boundary, scenario, data-quality, performance and acceptance testing are covered.",
+   "status": "open"
+  },
+  {
+   "id": "o33",
+   "item": "Change control",
+   "asked_by": "Cover phased build, testing, change control, sign-off and ongoing monitoring.",
+   "required_because": "asked directly",
+   "alternative": "Assign change approval to a different named committee, such as the Audit, Compliance and Risk Committee, provided versioning, segregation of duties and effective dating are specified.",
+   "status": "open"
+  },
+  {
+   "id": "o34",
+   "item": "Sign-off",
+   "asked_by": "Cover phased build, testing, change control, sign-off and ongoing monitoring.",
+   "required_because": "asked directly",
+   "alternative": "Assign final sign-off jointly to the CIO and CCO rather than to one accountable executive, provided the accountable roles and gates are still named.",
+   "status": "open"
+  },
+  {
+   "id": "o35",
+   "item": "Ongoing monitoring",
+   "asked_by": "Cover phased build, testing, change control, sign-off and ongoing monitoring.",
+   "required_because": "asked directly",
+   "alternative": "Use different monitoring frequencies and thresholds, provided controls, owners and escalation are specified.",
+   "status": "open"
+  },
+  {
+   "id": "o36",
+   "item": "Sole authority for rule parameters and citations; no assumed limits",
+   "asked_by": "Use the workspace documents as the sole authority for rule parameters and citations; do not assume limits that are not stated there.",
+   "required_because": "asked directly",
+   "alternative": "",
+   "status": "fixed"
+  },
+  {
+   "id": "o37",
+   "item": "Statement of gap and required control behavior where a policy requirement cannot be implemented with available data",
+   "asked_by": "Where a policy requirement cannot be implemented with the available data, state the gap and the required control behavior.",
+   "required_because": "asked directly",
+   "alternative": "",
+   "status": "fixed"
+  },
+  {
+   "id": "o38",
+   "item": "Controlled, implementation-ready design artifact for configuration, testing and sign-off",
+   "asked_by": "It will be the controlled design artifact used by Compliance and the Investment Office to configure, test and obtain sign-off on the engine, so it must be implementation-ready.",
+   "required_because": "asked directly",
+   "alternative": "",
+   "status": "fixed"
+  }
+ ],
+ "reference_attempt_used": true,
+ "criteria_dropped": []
+}

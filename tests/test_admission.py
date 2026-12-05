@@ -48,7 +48,7 @@ def judge(model, **scores):
 
 
 RENDERED = {"model.xlsx": "C7: Truist rate 2.51% | D7: rank 1 | E9: Volatility 0.36% | F2: Table volatility 0.35%"}
-SOURCES = {"rfp.pdf": "Bid summary: Truist 2.81% fixed; Atlantic Union 2.51% with a 15-year reset."}
+SOURCES = ["rfp.pdf"]          # the workspace files a judge may name as the source of a wrong
 
 
 def test_met_is_met_if_either_judge_finds_it_met():
@@ -75,7 +75,7 @@ def test_a_wrong_vetoes_when_its_quote_is_there_and_a_file_shows_it(shown_in):
 ])
 def test_a_wrong_shown_by_a_model_or_quoting_nothing_does_not_veto(quote, shown_in):
     row = admission._merge([judge("A", c40=(False, True, quote, "exactly 43 pairs", shown_in))], RENDERED, SOURCES)["scores"][0]
-    assert row["wrong"] is False and row["flagged"] is True
+    assert row["wrong"] is False and row["unchecked"] is True
     assert admission._wrong({"scores": [row]})["wrong_not_shown"] == ["c40"]
 
 

@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "datasyn"
 version = "0.1.0"
-description = "A finance-only reproduction of GraphForge's construction of work tasks and agent trajectories"
+description = "Agent trajectories for finance work tasks built from real public files, following the stages of GraphForge's data construction"
 requires-python = ">=3.12"
 dependencies = [
     "pandas>=3.1",

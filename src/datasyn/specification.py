@@ -53,7 +53,7 @@ import shutil
 import subprocess
 from pathlib import Path
 
-from . import agents, llm, prompt
+from . import agents, llm, prompt, reference
 from .workspace import file_text
 
 CONSTANTS = {0, 1, 2, 3, 4, 12, 52, 100, 360, 365, 1000, 1_000_000}    # numbers a formula may use without a source
@@ -90,7 +90,7 @@ TASK_SCHEMA = {
 # An outline first (prompts/rubric_outline.md): each entry quotes the passage of the statement it comes from and
 # says why a correct response needs it. Then the criteria, each one statement naming its outline entry, with no
 # expected or verification text, no weight and no negative criteria (see the module note).
-_POSITIVE = {
+_CRITERION = {
     "outline_item": {"type": "string"}, "description": {"type": "string"},
     "formula": {"type": "string"}, "unit": {"type": "string"},
     "evidence_anchors": {"type": "array", "items": {"type": "string"}},
@@ -106,7 +106,7 @@ RUBRIC_SCHEMA = {
                            "required_because": {"type": "string"}, "alternative": {"type": "string"},
                            "status": {"type": "string", "enum": ["fixed", "open", "not established"]}}}},
         "criteria": {"type": "array", "items": {
-            "type": "object", "properties": _POSITIVE, "required": list(_POSITIVE), "additionalProperties": False}},
+            "type": "object", "properties": _CRITERION, "required": list(_CRITERION), "additionalProperties": False}},
     },
     "required": ["outline", "criteria"], "additionalProperties": False,
 }
@@ -118,7 +118,6 @@ def build(task_dir: Path, cfg: dict, from_attempt: bool = False) -> dict:
     from_attempt: keep the task's evidence graph and its task statement as first written (before any statement
     fix), and do the rest again from the reference attempt on. For a task whose attempt failed, so that its rubric
     can be written with one; the teacher's run must then be redone if the statement fix changes the statement."""
-    from . import reference                   # it imports admission, which imports this module
     seed = json.loads((task_dir / "seed.json").read_text())
     manifest = json.loads((task_dir / "workspace.json").read_text())
     model = {"model": cfg["llm"]["model"], "effort": cfg["llm"]["effort"]}
@@ -286,7 +285,7 @@ def extract_with_agent(task_dir: Path, seed: dict, manifest: dict, cfg: dict) ->
     window, an archive, a data table whose useful facts are counts and totals that no passage states. The agent
     greps the text renderings and queries data files with code instead. The rule that nothing may be made up is
     kept by the program, in two forms: a quoted fact is kept only if its passage is in the file's rendering and its
-    numbers are printed in the passage (as before); a computed fact comes with the code that produced it, and is
+    numbers are printed in the passage; a computed fact comes with the code that produced it, and is
     kept only if the program, running that code itself, gets the same numbers."""
     workspace = task_dir / "workspace"
     job = task_dir / "evidence"
@@ -503,8 +502,7 @@ def _quoted(quote: str, statement: str) -> bool:
     """Whether a quoted passage is in the task statement (both compared with whitespace and case squashed). The
     model often joins two separate passages into one quote — a bullet of the deliverable list and the sentence that
     defines its terms, say, with "...", " / " or nothing between them — so a quote also counts if every sentence of
-    it is in the statement. Pieces shorter
-    than 15 characters are ignored, and a quote with no longer piece does not count. Punctuation at the ends of a
+    it is in the statement. Pieces shorter than 15 characters are ignored, and a quote with no longer piece does not count. Punctuation at the ends of a
     piece is ignored too: the model tends to close a clause with its own full stop. Markdown marks (backticks around
     a sheet or file name, asterisks) are ignored on both sides, because the model quotes with or without them."""
     quote, statement = (_squash(re.sub(r"[`*]", "", x)) for x in (quote, statement))

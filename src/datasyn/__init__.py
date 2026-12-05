@@ -1,5 +1,6 @@
-"""A small, finance-only reproduction of GraphForge's data construction (arXiv 2609.38923, section 3): work tasks
-built from real public files, and the trajectories of an agent working them that pass admission.
+"""Finance work tasks built from real public files, and the trajectories of an agent working them that pass
+admission. The stages follow GraphForge's data construction (arXiv 2609.38923, section 3); the statement fix, the
+revision step and admission differ from the paper (docs/design.md, section 1).
 
 One module per stage, in pipeline order; the names are the paper's:
 
@@ -33,7 +34,7 @@ Everything a stage produces is written into the task folder, so each stage can b
         reference/                stage 3: the reference attempt (output/, attempt.json) and the statement fix (fix.json)
         specification.json        stage 3: task statement, deliverable requirements, outline and rubric
         runs/<name>/              stage 4: trajectory.json, result.json, output/ (the deliverables); "initial", and
-                                  "final" if the first run handed in no readable deliverable
+                                  "rerun" if the first run handed in no readable deliverable
         judge_agent/<run>/<model>/    stage 5: each judge's run
         admission.json            stage 5
         TASK.md                   all of the above as one readable document

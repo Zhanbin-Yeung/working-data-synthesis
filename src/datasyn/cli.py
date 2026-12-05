@@ -12,7 +12,7 @@ from .config import load_config
 
 def main(argv: list[str] | None = None) -> None:
     p = argparse.ArgumentParser(prog="datasyn", description="Build work tasks from real public files and collect "
-                                "admitted agent trajectories on them (a reproduction of GraphForge, finance only).")
+                                "admitted agent trajectories on them (the stages of GraphForge, finance only).")
     sub = p.add_subparsers(dest="cmd", required=True, metavar="<command>")
 
     def command(name: str, help: str, func, config: bool = True):
@@ -43,12 +43,12 @@ def main(argv: list[str] | None = None) -> None:
                 "trajectory and deliverables", cmd_teach)
     c.add_argument("task_id")
     c.add_argument("--run", default="initial", help="name of this run (default: initial; the rerun after a run "
-                                                    "that handed in nothing is called final)")
+                                                    "that handed in nothing is called rerun)")
 
     c = command("admit", "stage 5: check the deliverables and have the judges score them; admitted if every line of "
                 "the task statement is met and nothing is wrong", cmd_admit)
     c.add_argument("task_id")
-    c.add_argument("--run", help="which run to judge (default: final if there is one, else initial)")
+    c.add_argument("--run", help="which run to judge (default: rerun if there is one, else initial)")
 
     c = command("task", "one seed through stages 2 to 5", cmd_task)
     c.add_argument("seed_id")
@@ -140,8 +140,8 @@ def cmd_teach(a) -> None:
 
 
 def _retained_run(task_dir: Path) -> str:
-    """The run that is judged: the rerun ("final") if the first run handed in nothing readable, else "initial"."""
-    return "final" if (task_dir / "runs" / "final" / "result.json").exists() else "initial"
+    """The run that is judged: "rerun" if the first run handed in nothing readable, else "initial"."""
+    return "rerun" if (task_dir / "runs" / "rerun" / "result.json").exists() else "initial"
 
 
 def cmd_admit(a) -> None:

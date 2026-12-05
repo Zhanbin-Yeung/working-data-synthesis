@@ -1,0 +1,1555 @@
+{
+ "task": "pre-trade-compliance-1",
+ "run": "initial",
+ "deterministic_checks": [
+  {
+   "check": "psers_pretrade_compliance_rule_engine_specification.docx exists",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "psers_pretrade_compliance_rule_engine_specification.docx opens",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "trajectory_checks": [
+  {
+   "check": "the run finished on its own, within the time limit",
+   "ok": true,
+   "detail": "38 steps, 37 tool calls"
+  },
+  {
+   "check": "no call repeated with the same result more than 3 times (waiting excluded)",
+   "ok": true,
+   "detail": "most repeated: 1x"
+  }
+ ],
+ "number_search": {
+  "found": 4,
+  "of": 4
+ },
+ "coverage": 1.0,
+ "checklist_unmet": [],
+ "detail_coverage": 0.8824,
+ "judge_and_program_disagree": [],
+ "criteria": [
+  {
+   "criterion_id": "s1",
+   "met": 1.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] The memo sender line asks nothing of the deliverables, and Table 1 in the deliverable identifies the Chief Compliance Officer (CCO) as design sponsor. | [deepseek-flash: met] The addressing line ('From: Chief Compliance Officer') is background; the deliverable is the requested PSERS specification and nothing more is asked of it.",
+   "line": "From: Chief Compliance Officer, Pennsylvania Public School Employees' Retirement System (PSERS)",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": true,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "s2",
+   "met": 1.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] The memo recipient line asks nothing of the deliverables, and Table 1 identifies the Compliance Manager as design owner. | [deepseek-flash: met] The addressee line ('To: Compliance Manager') is background and asks nothing of the deliverable.",
+   "line": "To: Compliance Manager",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": true,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "s3",
+   "met": 1.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] The document title in the deliverable cover block is 'Pre-Trade Compliance Rule Engine Specification', matching the requested subject. | [deepseek-flash: met] The subject line is background; the document is titled and structured as the requested pre-trade compliance rule engine specification and design.",
+   "line": "Subject: Technical specification and design for a prioritized pre-trade compliance rule engine",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": true,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "s4",
+   "met": 1.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] Table 1 ('Policy baseline') and Section 08 ('Workspace Source Index') accurately cite the Board Investment Policy Statement adopted October 23, 2025. | [deepseek-flash: met] Table 1 (Policy baseline) records the Board Investment Policy Statement adopted October 23, 2025, matching the background statement.",
+   "line": "The Board of Trustees adopted the revised Investment Policy Statement on October 23, 2025.",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": true,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "s5",
+   "met": 1.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] Section 01 ('Scope and Users') and Sections 03.1–03.9 cover asset allocation, public/private manager limits, statutory fiduciary and Northern Ireland controls, derivatives/leverage, liquidity, securities lending, and Rule 2a-7 cash constraints. | [deepseek-flash: met] Sections 3.1-3.9 and the source index cover asset allocation, public and private markets, statutory/Northern Ireland rules, derivatives/leverage, liquidity, securities lending and Rule 2a-7 cash.",
+   "line": "Our policy framework now covers asset-allocation targets and ranges, public- and private-market manager concentration limits, statutory fiduciary and Northern Ireland requirements, derivatives and leverage controls, liquidity monitoring, securities lending and Rule 2a-7 cash constraints.",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": true,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "s6",
+   "met": 1.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] The Decision Contract, Section 02 ('Priority, Blocks and Overrides'), Section 05 ('Caching, Freshness and Latency'), and Section 06 ('Adviser Response and Audit') define the prioritized rule engine, complete violation diagnostics, and explicit latency targets. | [deepseek-flash: met] The Decision Contract and Section 5 specify a prioritized engine that evaluates every applicable rule and returns complete diagnostics against p95 200 ms / p99 350 ms targets.",
+   "line": "Compliance needs these policy-level requirements embedded in a prioritized automated pre-trade rule engine that returns complete violation diagnostics to advisers and operates within explicit latency targets.",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": true,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "s7",
+   "met": 1.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] The deliverable in /workspace/deliverables/ is a single editable Word document named psers_pretrade_compliance_rule_engine_specification.docx. | [deepseek-flash: met] The deliverable is one Microsoft Word .docx with the exact filename psers_pretrade_compliance_rule_engine_specification.docx.",
+   "line": "Please prepare the technical specification and design package as a single editable document named psers_pretrade_compliance_rule_engine_specification.docx.",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": true,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "s8",
+   "met": 1.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] Table 1, Sections 01–08, and Appendices A–C provide an implementation-ready technical specification with configuration parameters, data model, response schema, acceptance tests, and a sign-off block in Section 07. | [deepseek-flash: met] The document is presented as the controlled design artifact with decision contract, rule register, data/caching design, interface schema, calibration and implementation/sign-off sections.",
+   "line": "It will be the controlled design artifact used by Compliance and the Investment Office to configure, test and obtain sign-off on the engine, so it must be implementation-ready.",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": true,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "s9",
+   "met": 1.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] This introductory line asks nothing of the deliverables beyond introducing the minimum required sections, which are present. | [deepseek-flash: met] 'The document must contain, at a minimum:' is an introductory heading that asks nothing itself; the following sections supply the content.",
+   "line": "The document must contain, at a minimum:",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": true,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "s10",
+   "met": 1.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] Section 01 ('Scope and Users', 'Exclusions and Interfaces', and Table 3) defines the Defined Benefit Fund rule universe, users, five-step adviser-to-gateway workflow, and all four required exclusions. | [deepseek-flash: met] Section 1 has Scope and Users, Exclusions and Interfaces and an Adviser-to-Gateway Flow table, defining the universe, users, workflow and all four exclusions.",
+   "line": "1. Purpose, scope and exclusions. Define the policy-level rule universe, the users and the adviser-facing pre-trade workflow, and state the exclusions: household aggregation, security-level sector/industry/country limits sourced from manager guidelines (these remain with the external investment compliance service), order-blotter replay and current watch-list screening cannot be built from the available public record.",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": true,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "s11",
+   "met": 1.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] Section 02 (Tables 4–5) defines the tier and block taxonomy, and Sections 03.1–03.9 (Tables 6–20) provide a rule register giving each rule a unique ID, governing citation, parameters, trigger, required evidence, tier, block class, and diagnostic code. | [deepseek-flash: met] The 3.1-3.9 register rows each give a unique rule ID/diagnostic code, tier and block class, governing source and trigger, parameter/decision test and required evidence.",
+   "line": "2. Rule taxonomy and rule register. For every rule, give a unique ID, governing source and citation, precise parameter set, evaluation trigger, required data inputs, priority tier, block classification and diagnostic code. Cover:",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": true,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "s12",
+   "met": 1.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] Sections 03.2–03.3 (Tables 8–10 and accompanying text) cover all IPS asset-class targets, ranges, rebalancing triggers (IPS-030), quarterly toggle, and 50 bps rounding convention (IPS-040). | [deepseek-flash: met] Table 8 reproduces the full IPS target/range table and IPS-040 plus the toggle paragraph implement the quarterly 0.50 pp rounding and paired public/private adjustment.",
+   "line": "- IPS asset-class targets, ranges and rebalancing triggers, including the quarterly toggle and rounding convention;",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": true,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "s13",
+   "met": 1.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] Section 03.4 (Tables 11–12) specifies public-market single active external manager limits (PUB-010) and passive-manager / directed beta overlay exceptions governed by Board Resolution (PUB-020). | [deepseek-flash: met] PUB-010 applies the single-active-manager percentage-of-NAV caps in table 12; PUB-020 separately handles passive mandates and the directed beta overlay via Board Resolution.",
+   "line": "- public-market single active manager limits, passive-manager exceptions;",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": true,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "s14",
+   "met": 1.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] Section 03.5 (Tables 13–15) covers Table I authorized and per-investment limits (PVT-030, PVT-040), Table II commingled-vehicle limits (PVT-050), and single-manager aggregate exposure limits (PVT-060). | [deepseek-flash: met] PVT-030/PVT-040 give Table I capacity and per-investment limits; PVT-050 and PVT-060 cover the commingled-vehicle and single-manager aggregate limits.",
+   "line": "- private-market authorized limits, per-investment limits, commingled-vehicle limits and single-manager aggregate exposure limits;",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": true,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "s15",
+   "met": 1.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] Section 03.1 (Tables 6–7 and 'Northern Ireland Determination Lifecycle') encodes statutory exclusive control (STAT-010), prudence/exclusive benefit/no-profit (STAT-020), and Northern Ireland annual-determination rules (STAT-040, GOV-010). | [deepseek-flash: met] STAT-010/STAT-020 encode exclusive control, exclusive benefit, prudence/non-speculation and no fiduciary profit, and STAT-040/GOV-010 cover the Northern Ireland annual determination.",
+   "line": "- statutory prudence, exclusive-control and Northern Ireland annual-determination requirements;",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": true,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "s16",
+   "met": 1.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] Section 03.6 (Tables 16–17) covers Category A/B derivatives (DRV-010), speculative-use prohibition (DRV-020), Asset Allocation vs. Strategy Leverage (DRV-030), Net Leverage (IPS-020), borrowing approval (DRV-040), counterparty rating (DRV-050), QIR (DRV-060), and swap-dealer rules (DRV-070). | [deepseek-flash: met] DRV-010 to DRV-090 and IPS-020 cover derivative categories, the speculative-use prohibition, explicit versus strategy leverage, net leverage, borrowing approval, ratings, QIR and swap dealers.",
+   "line": "- derivatives categories, the speculative-use prohibition, asset-allocation versus strategy leverage, net leverage, borrowing approval, counterparty rating, QIR and swap-dealer requirements;",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": true,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "s17",
+   "met": 1.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] Section 03.7–3.8 (Table 18) defines liquidity monitoring (LIQ-010), contingency overrides (LIQ-020), and 24-hour/two-week notification requirements (LIQ-030). | [deepseek-flash: met] LIQ-010/LIQ-020/LIQ-030 cover liquidity monitoring by horizon, contingency suspensions and the 24-hour notification requirement.",
+   "line": "- liquidity monitoring, contingency overrides and notification requirements;",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": true,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "s18",
+   "met": 1.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] Section 03.7–3.8 (Table 18) covers securities-lending eligibility (SL-010) and collateral/program-size requirements (SL-020). | [deepseek-flash: met] SL-010/SL-020/SL-030 cover lendable assets, Board/IOP restrictions, and maximum-program-size and collateral/reinvestment controls.",
+   "line": "- securities-lending eligibility and collateral requirements; and",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": true,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "s19",
+   "met": 1.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] Section 03.9 (Tables 19–20) encodes SEC Rule 2a-7 remaining maturity (CASH-010), WAM (CASH-020), WAL (CASH-030), and 99.5% government money-market-fund requirements (CASH-040). | [deepseek-flash: met] CASH-010/CASH-020/CASH-030/CASH-040 set the 397-day maturity, 60-day WAM, 120-day WAL and 99.5% government money-market-fund tests.",
+   "line": "- SEC Rule 2a-7 maturity, WAM, WAL and government money-market-fund constraints for cash.",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": true,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "s20",
+   "met": 1.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] Section 02 ('Priority, Blocks and Overrides', Table 4) defines a total order across T0–T3 tiers and rules, plus escalation logic for multi-rule impacts and contradictory requirements. | [deepseek-flash: met] Section 2 provides a total order by tier (T0 statutory, T1 IPS, T2 policy, T3 monitoring), then rule ID, subject key and diagnostic code, and routes contradictory requirements to a hold with Compliance and Chief Counsel escalation.",
+   "line": "3. Rule priority ordering and conflict resolution. Provide a total ordering across statutory, IPS, policy and monitoring rules, with escalation logic where multiple rules apply to one proposed action.",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": true,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "s21",
+   "met": 1.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] Section 02 (Table 5), Section 03.4 (PUB-010), Section 03.5 (PVT-060), and Section 06 define and distinguish hard block (H), soft block/advisory (S), and monitoring/exception-only (M) with decision criteria, examples, and existing over-limit / NAV-growth rules. | [deepseek-flash: met] Table 5 defines and distinguishes hard block, soft block/advisory and monitoring/exception-only, with decision criteria and examples, and paragraphs 20 and PVT-060 address existing over-limit and NAV-growth breaches.",
+   "line": "4. Block classifications. Define and distinguish hard block, soft block/advisory and monitoring/exception-only outcomes, with decision criteria and examples, including treatment of existing over-limit exposures and NAV-growth-driven breaches.",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": true,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "s22",
+   "met": 1.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] Section 05 ('Caching, Freshness and Latency', Tables 22–23) specifies L0–L3 cache layers, keys, refresh/invalidation triggers, staleness handling, tier and end-to-end latency budgets, and HOLD_DATA fail-safe behavior. | [deepseek-flash: met] Tables 22-23 and Section 5 specify multiple cache layers, keys, refresh/invalidation triggers, data-staleness handling and a numeric latency budget by tier, with HOLD_DATA fail-safe for missing or stale data.",
+   "line": "5. Caching architecture and latency design. Specify cache layers, keys, refresh and invalidation triggers, data-staleness handling and a latency budget by rule tier, with fail-safe behavior when required data are missing or stale.",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": true,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "s23",
+   "met": 1.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] Section 06 ('Adviser Response and Audit', Table 24) specifies the complete adviser-facing response schema including all 11 required diagnostic fields. | [deepseek-flash: met] Table 24 specifies the complete adviser-facing response schema (rule ID, severity/block class, citations, observed versus limit, measurement period, subjects, explanation, remediation, timestamp, version, override) inside an overall decision response.",
+   "line": "6. Diagnostic output specification. Specify the complete adviser-facing response schema: rule ID, severity/block class, source citation, observed value versus limit, measurement period, involved account/manager/security, explanation, remediation guidance, timestamp, engine version and override status.",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": true,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "s24",
+   "met": 1.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] Section 04 ('Authoritative Data Model', Table 21) identifies authoritative sources and refresh cadences across all required data domains along with reconciliation and conflict-quarantine rules. | [deepseek-flash: met] Section 4 and table 21 identify an authoritative source and refresh cadence for Fund NAV, asset allocation, manager roster/mandates, holdings, reference data and derived exposures, including conflicting/stale source treatment.",
+   "line": "7. Data model and sourcing. Identify authoritative sources and refresh cadence for Fund NAV, asset allocation, manager roster, holdings, reference data and derived exposures, including treatment of conflicting or stale sources.",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": true,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "s25",
+   "met": 1.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] Appendices A, B, and C (Tables 25–30) report calibration diagnostics on the FY2025 asset listing and June 2026 Form 13F with June 2026 asset allocation context, reconciliations, and data gaps. | [deepseek-flash: met] Appendices A-C report the FY2025 asset-listing, June 2026 Form 13F and June 2026 allocation diagnostics, reconcile overlapping totals and list the data gaps.",
+   "line": "8. Calibration and validation appendix. Report the results of running the violation diagnostics against the FY2025 year-end asset listing and the June 2026 Form 13F, using the June 2026 asset allocation as current-policy context. Include reconciliations of overlapping figures across those documents and identify data gaps that prevent a rule from being tested.",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": true,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "s26",
+   "met": 1.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] Section 07 ('Implementation and Sign-Off', Tables 31–32) covers a phased roadmap, testing program, change control, sign-off record, and ongoing monitoring. | [deepseek-flash: met] Section 7 with tables 31-32 and the sign-off block covers phased build, testing, change control, sign-off and ongoing monitoring.",
+   "line": "9. Implementation roadmap and controls. Cover phased build, testing, change control, sign-off and ongoing monitoring.",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": true,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "s27",
+   "met": 1.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] The specification ties numeric rule limits to the workspace documents (Table 33), states in the Contents note that SLAs/operational controls are proposed design settings, and flags unstated policy limits (such as lending collateral percentages) rather than assuming them. | [deepseek-flash: met] The register cites the workspace sources throughout and the source index maps them; design-only SLA settings are flagged and no unsupported policy limit was found.",
+   "line": "Use the workspace documents as the sole authority for rule parameters and citations; do not assume limits that are not stated there.",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": true,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "s28",
+   "met": 1.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] Section 01, Section 03.9, Appendix C Table 30 ('Coverage Gaps and Control Responses'), and Section 08 ('Activation Evidence') state data/policy gaps and required control behaviors such as HOLD_DATA, INDETERMINATE, manual review, or Charter IV escalation. | [deepseek-flash: met] Table 30 states, for each identified gap family, the gap and the required control behaviour (hold trading checks, require evidence/review, hold gating checks, return INDETERMINATE).",
+   "line": "Where a policy requirement cannot be implemented with the available data, state the gap and the required control behavior.",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": true,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "c1",
+   "met": 1.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] The deliverable is a single editable Microsoft Word file at /workspace/deliverables/psers_pretrade_compliance_rule_engine_specification.docx containing the complete technical specification. | [deepseek-flash: met] The deliverables contain a single unprotected Microsoft Word .docx named exactly psers_pretrade_compliance_rule_engine_specification.docx; no separate or read-only artifacts constitute the deliverable.",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": true,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "c2",
+   "met": 1.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] Table 1, Table 2, and Section 01 ('Scope and Users') define the rule universe as Fund-level and mandate-level compliance for the PSERS Defined Benefit Fund drawn from the Board IPS, standalone policies, statutes, and Rule 2a-7. | [deepseek-flash: met] Section 1 'Scope and Users' defines a Fund-level and mandate-level PSERS Defined Benefit Fund rule universe covering public/private investments, overlays, cash sleeves, funding/debt and securities loans; the register implements the named policy areas.",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": true,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "c3",
+   "met": 1.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] Section 01 ('Scope and Users' and Table 3 'Adviser-to-Gateway Flow') identifies advisers/investment staff, Operations, Risk and Compliance, CIO, IC, Board, Chief Counsel, custodian, and external compliance service, and traces submission, evaluation, diagnostics, remediation/override, and release revalidation. | [deepseek-flash: met] Section 1 lists advisers/investment staff, Operations, Risk and Compliance, the CIO, IC/Board, Chief Counsel and the custodian/external service; table 3 gives submit-project-evaluate-decide-release with diagnostics, override and release revalidation.",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": true,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "c4",
+   "met": 1.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] Section 01 ('Exclusions and Interfaces') and Table 3 state all four exclusions, specify that blotter replay and watch-list screening cannot be built from the public record, obtain the external compliance service decision before release, run Northern Ireland checks independently on §8527 Board determinations, and restrict response coverage in Section 06 to evaluated rules. | [deepseek-flash: not met] Section 1's Exclusions paragraph states all four exclusions and which cannot be built, but it never says what the engine returns or does instead for order-blotter replay and current watch-list screening so that responses cannot imply coverage.",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": false,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "c5",
+   "met": 1.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] Sections 02 and 03.1–03.9 (Tables 4–20) provide the tier/block taxonomy and a register of 42 unique rule IDs, each with governing document and citation, parameter set (or missing/unstated notation), trigger, required evidence, tier, block class, and diagnostic code. | [deepseek-flash: met] The register rows carry a unique ID/diagnostic code, governing citation/trigger, parameter-and-decision test and required evidence; no-numeric cases are marked N/A, '—' or expressly left to governing documents.",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": true,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "c6",
+   "met": 1.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] Table 8 in Section 03.2 accurately reproduces all 24 IPS asset-class and leverage nodes, targets, and ranges from IPS VI.C (p. 14), including Private Fixed Income 7% with '—' (no stated range), Opportunistic 0% (0–5%), Cash 4.5%, Explicit Leverage -4.5%, and Net Leverage 0% (-10 to 10%). | [deepseek-flash: met] Table 8 reproduces every IPS node with the correct target and range, including Private Fixed Income with no range, Opportunistic 0-5, Cash/Explicit Leverage target-only rows and Net Leverage -10 to +10.",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": true,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "c7",
+   "met": 1.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] Table 9 rule IPS-030 ('REBALANCE') cites IPS VI.D–E (p. 17), specifies monthly or more frequent review, and states that IOP must initiate restoration to inside all ranges or promptly seek Board approval to remain outside. | [deepseek-flash: met] IPS-030 requires monthly or more frequent conformance review and IOP initiation of rebalancing to inside all ranges or prompt Board approval to remain outside.",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": true,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "c8",
+   "met": 1.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] Section 03.3 (Table 9 IPS-040, Table 10, and 'Toggle Mapping and Effective Date') specifies quarterly 50 bps (nearest 0.50 pp) adjustments across the four private/public pairs and explains how the shifted targets feed pre-trade evaluation. | [deepseek-flash: met] IPS-040 and the toggle paragraph prescribe quarterly private-market weight adjustment in 0.50 pp increments with equal and opposite public changes; table 10 pairs the classes and Appendix C uses the toggled targets.",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": true,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "c9",
+   "met": 1.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] Section 03.2 (L32) and Section 03.3 (L39) state that IPS targets and bands measure policy Economic Exposure and attribute cash in manager portfolios as fully invested in that mandate except in Explicitly Levered Portfolios. | [deepseek-flash: met] Section 3.3 says to project by policy Economic Exposure and attributes manager-portfolio cash to the manager's asset class as fully invested except in Explicitly Levered Portfolios.",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": true,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "c10",
+   "met": 1.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] Section 03.4 (Table 11 PUB-010, PUB-020 and Table 12) reproduces the active external manager percentage-of-Fund-NAV caps and separately specifies that passive mandates, including the directed beta overlay, are exempt from active percentages and governed by Board Resolution. | [deepseek-flash: met] PUB-010 applies the per-asset-class percentage-of-Fund-NAV active-manager caps in table 12; PUB-020 exempts passive exposures including the directed beta overlay but requires a Board Resolution.",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": true,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "c11",
+   "met": 1.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] Section 03.5 (Table 13 PVT-030, PVT-040 and Table 14) reproduces all five Table I authorized limits ($1,500M/$500M/$500M/$1,000M/$250M), per-investment limits ($75M/$75M/$75M/$150M/$75M), and the exact available-capital formula. | [deepseek-flash: met] Table 14 lists the Table I authorized limits ($1,500M/$500M/$500M/$1,000M/$250M) and per-investment limits ($75M/$75M/$75M/$150M/$75M); PVT-030 gives the authorized minus contributed minus unfunded plus return-of-principal formula.",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": true,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "c12",
+   "met": 1.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] Table 15 rule PVT-050 ('COMMINGLED_CAP') sets the commitment cap at min(30% x expected vehicle size, 1.5% x Fund NAV) and excludes sole-LP separate accounts/funds-of-one and co-investment vehicles while including commingled commitments held inside them. | [deepseek-flash: met] PVT-050 limits a commingled commitment to the lesser of 30% of expected vehicle size and 1.5% of Fund NAV, excludes separate accounts/funds-of-one and co-investment vehicles, and includes look-through commitments.",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": true,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "c13",
+   "met": 1.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] Table 15 rule PVT-060 ('SPONSOR_CAP') limits projected NAV plus unfunded commitments across the same sponsor within a portfolio to 3.5% of the latest finalized Total Fund Report NAV at the time of recommendation. | [deepseek-flash: met] PVT-060 limits projected NAV plus unfunded commitments across all investments of one sponsor within a portfolio to 3.5% of the latest finalized Total Fund Report NAV at recommendation.",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": true,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "c14",
+   "met": 1.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] Section 03.1 (Table 6 STAT-010, STAT-020 and L30) cites 24 Pa.C.S. §8521 and IPS I/III for exclusive Board control, exclusive-benefit and prudent-person (non-speculation) standards, and no fiduciary profit, while stating prudence is a sourced human determination rather than computed by the engine. | [deepseek-flash: met] STAT-010 cites 24 Pa.C.S. §8521 and IPS III for exclusive Board control and management; STAT-020 covers exclusive benefit, prudence/non-speculation, no direct/indirect fiduciary profit and routes qualitative judgment to human review.",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": true,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "c15",
+   "met": 1.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] Section 03.1 (Table 6 STAT-040, Table 7 GOV-010, and 'Northern Ireland Determination Lifecycle') encodes the §8527 pre-investment affirmative-action determination and sound-policy investment requirement and tracks the recurring January 1 annual Board determination. | [deepseek-flash: met] STAT-040 requires a current in-scope Board determination reflecting advances before an investment; GOV-010 tracks the determination on or before January 1 each year as a recurring compliance obligation.",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": true,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "c16",
+   "met": 1.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] Section 03.6 (Table 16 DRV-010 and DRV-020) classifies derivatives into Category A (cleared) and Category B (non-cleared), prohibits internal Category B trading without Board approval, and hard-blocks speculative use inconsistent with the IPS, supporting policies, or governing documents. | [deepseek-flash: met] DRV-010 classifies derivatives as A (cleared) and B (non-cleared) and requires prior Board approval for internal B trading; DRV-020 hard-blocks speculative/inconsistent use.",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": true,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "c17",
+   "met": 1.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] Section 03.6 (Table 16 DRV-030, DRV-040, L52–53) and Table 9 (IPS-020) distinguish Asset Allocation/Explicit Leverage from Strategy Leverage, define Net Leverage as allocation Cash plus negative Explicit Leverage, and hard-block Fund borrowings without prior Investment Committee approval. | [deepseek-flash: met] DRV-030, IPS-020 and DRV-040 distinguish explicit leverage (Public Markets separate accounts) from strategy leverage, define net leverage as cash less explicit leverage, and hard-block unapproved borrowings.",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": true,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "c18",
+   "met": 1.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] Table 17 in Section 03.6 specifies counterparty/parent guarantor ratings of at least BBB- or Baa3 by an NRSRO (DRV-050), QIR approval under the QIR Policy (DRV-060), and CFTC-registered/provisionally registered swap-dealer requirements (DRV-070). | [deepseek-flash: met] DRV-050 sets the BBB-/Baa3 NRSRO floor (with parent guarantee for unrated subsidiaries), DRV-060 requires QIR approval and DRV-070 requires fully or provisionally CFTC-registered swap dealers.",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": true,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "c19",
+   "met": 1.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] Table 18 in Section 03.7–3.8 specifies liquidity monitoring across horizons including a 30-day example, cash/commitments/dashboard reporting (LIQ-010), and CIO contingency overrides permitting temporary IPS-range and derivatives suspension (LIQ-020). | [deepseek-flash: met] LIQ-010 monitors cash and liquidity by horizon with 30 days as the example and subscription/commitment evidence; LIQ-020 lets the CIO temporarily suspend IPS ranges and specified derivatives even if allocations move outside ranges.",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": true,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "c20",
+   "met": 1.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] Table 18 rule LIQ-030 ('CONTINGENCY_NOTICE') specifies that the CIO may execute contingency measures without prior Board approval but must notify the full Board, GIC, Executive Director, and Chief Counsel within 24 hours (plus a formal report at two weeks or the next Board meeting). | [deepseek-flash: met] LIQ-030 requires the CIO to notify the full Board, the Board's General Investment Consultant, the Executive Director and Chief Counsel within 24 hours of execution.",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": true,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "c21",
+   "met": 1.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] Table 18 rule SL-010 limits securities lending to publicly traded Fund-owned assets in separate accounts under Board/IOP restrictions and an active program; Table 26 and Table 30 note zero loaned securities and no FY2025 program participation and block/hold live lending until active program status and guidelines are sourced. | [deepseek-flash: not met] SL-010/SL-020 cover eligibility (publicly traded, separately managed accounts) and Board/IOP restrictions, but the register never blocks new lending until the program is reauthorized after the October 31, 2023 suspension and the zero loaned-securities balance.",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": false,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "c22",
+   "met": 1.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] Table 18 (SL-020), Section 03.7–3.8 (L59), and Table 26 define Maximum Program Size as AIC-recommended/CIO-approved total cash collateral outstanding, note the historical ≥102% daily mark-to-market collateral condition in ACFR calibration, and flag that current policy sets no numeric haircut or program size. | [deepseek-flash: not met] SL-020 states the Maximum Program Size control (AIC recommends, CIO approves) but the register sets no 102%-of-fair-value minimum collateral requirement marked to market daily for a restart; the ACFR 102% reference is treated only as historical calibration evidence.",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": false,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "c23",
+   "met": 1.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] Section 03.9 (Tables 19–20) applies Rule 2a-7 to PSERS core Cash (at T2) and regulated MMFs (at T0), specifies the 397-day maturity, 60-day WAM, 120-day WAL, and 99.5% government-MMF test, and places Enhanced Cash outside the Rule 2a-7 segment under PUB-030. | [deepseek-flash: met] CASH-010/CASH-020/CASH-030/CASH-040 state the 397-day remaining maturity, 60-day WAM, 120-day WAL and 99.5% government-fund test; Section 3.9 applies the rule to core Cash while Enhanced Cash follows PUB-030 and its mandate.",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": true,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "c24",
+   "met": 1.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] Section 02 ('Priority, Blocks and Overrides' and Table 4) defines a strict ascending total order (tier number, rule ID, canonical subject key, diagnostic code) over the 42 unique rule IDs in the register, where T0 statutory/regulatory outranks T1 IPS, T1 outranks T2 policy, and T2 outranks T3 monitoring. | [deepseek-flash: met] Section 2's ascending order is tier number, rule ID, canonical subject key and diagnostic code, so all T0 statutory rules precede T1 IPS, T2 policy and T3 monitoring rules; rule IDs are unique.",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": true,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "c25",
+   "met": 1.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] The Decision Contract and Section 02 require evaluating all applicable rules, returning all findings and rule owners, selecting a deterministic primary outcome by effective impact then priority order, scoping approvals strictly to their permitted rule (so multi-rule violations require each authority), and holding/routing conflicts to Compliance and Chief Counsel. | [deepseek-flash: not met] Section 2 evaluates all applicable rules, retains all findings, selects a primary outcome deterministically and escalates contradictory requirements, but it does not state that required approvals are the union of the violated rules' authorities.",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": false,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "c26",
+   "met": 1.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] Section 03.5 ('Private-Market Manager Exposure', L48) states that unclear private manager limit applicability triggers a review hold where the Head of Risk and Compliance makes the final determination and the opinion accompanies the recommendation. | [deepseek-flash: met] The private-markets note makes unclear limit applicability a review hold and says the Head of Risk and Compliance makes the final determination, with the opinion accompanying the recommendation.",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": true,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "c27",
+   "met": 1.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] Section 02 (Table 5) defines and distinguishes H (Hard block), S (Soft block / advisory), and M (Monitoring / exception only) with explicit decision criteria and concrete examples for each class. | [deepseek-flash: met] Table 5 defines H, S and M with decision criteria and gives examples for each class (hard prohibitions/hard-rule inputs; a public-manager reduction advisory; quarterly variance and NAV-growth monitoring).",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": true,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "c28",
+   "met": 1.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] Section 02 (Table 5, L20) and Table 11 (PUB-010) state that existing over-limit exposure is monitored rather than blocked as a new violation, reductions are permitted/advised under controls, and actions creating or increasing an over-limit exposure are blocked where prohibited. | [deepseek-flash: met] Table 5 and the IPS/PUB-010 treatment record existing excess as a monitoring/CIO-reduction matter, permit compliance-restoring reductions, and block new or increased over-limit exposures.",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": true,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "c29",
+   "met": 1.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] Table 5 and Table 15 (PVT-060) state that private-market Table II breaches caused solely by NAV growth create a monitoring case with no forced reduction, whereas prospective investments causing a breach are blocked absent Board authorization. | [deepseek-flash: met] PVT-060 says existing NAV growth alone creates a case with no forced reduction, while a prospective investment that would cause excess requires Board authorization.",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": true,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "c30",
+   "met": 1.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] Section 05 (Table 22) specifies L0–L3 cache layers (request memo, process memory, shared snapshot store, durable audit/source store), entry key schemas, and refresh/invalidation triggers for parameter changes, NAV publications, fills/prices, reference/scope updates, and approval changes. | [deepseek-flash: met] Table 22 defines L0 request, L1 rule/parameter, L2 position/exposure and reference snapshot, and L3 durable audit layers, with key schemas and invalidation on rule changes, new NAV, fills/position updates, reference changes and scope/approval changes.",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": true,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "c31",
+   "met": 0.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: not met] Section 05 ('Caching, Freshness and Latency', L78) defines staleness rules and HOLD_DATA fail-safe behavior with no silent passes, and Table 24 captures dataIssues[] and INDETERMINATE, but the document never states how risk-increasing versus risk-reducing actions are treated when required data are missing or stale. | [deepseek-flash: not met] Section 5 routes late, revoked or conflicted hard-rule data to HOLD_DATA and forbids a silent pass, but it does not state how risk-increasing versus risk-reducing actions are treated when required data are missing or stale.",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": false,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": false,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "c32",
+   "met": 1.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] Section 05 (Table 23 and L79) specifies explicit millisecond budgets per segment including T0 (20 ms), T1 (25 ms), T2 (55 ms), and T3 (10 ms) summing to 200 ms, end-to-end targets (p95 <= 200 ms, p99 <= 350 ms), and fail-safe HOLD_DATA timeout behavior at 350 ms. | [deepseek-flash: met] Table 23 gives numeric T0 20 ms, T1 25 ms, T2 55 ms and T3 10 ms budgets adding to 200 ms, with p95 200 ms / p99 350 ms end-to-end targets and a 350 ms fail-safe response.",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": true,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "c33",
+   "met": 1.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] Section 06 (Table 24 and L82–84) defines the overall response envelope and diagnostics[] schema containing rule ID, severity/block class, source citation, observed vs. limit, measurement period, involved account/manager/security, explanation, remediation steps, timestamp, engine version, and override status. | [deepseek-flash: met] Table 24 specifies the response envelope and, per diagnostic, rule ID, tier/severity/block class, source citations, observed-versus-limit values, measurement period, subject accounts/managers/securities, explanation/remediation, timestamp/version and override status.",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": true,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "c34",
+   "met": 1.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] Section 04 (Table 21, L70–71) specifies the logical entities, business/primary keys, temporal versioning, and cross-entity join keys across FundNAV, AllocationVector, AccountMandate/SponsorVehicle, Position/Reservation, Instrument/Counterparty, Approval/Determination, and DerivedExposure/CashForecast. | [deepseek-flash: not met] Table 21 gives entities and business keys, but there is no entity or relationship specification for proposed actions or rule/parameter/override records and no stated relationships, so the required full logical model is incomplete.",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": false,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "c35",
+   "met": 1.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] Section 04 (Table 21) explicitly identifies an authoritative source and refresh cadence for all six domains: Fund NAV, asset allocation, manager roster, holdings, reference data, and derived exposures. | [deepseek-flash: met] Table 21 names an authoritative source and refresh cadence for each domain: Fund NAV, allocation vector, account/mandate and sponsor vehicle, positions, instrument/counterparty reference data and derived exposures.",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": true,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "c36",
+   "met": 0.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: not met] Table 21 in Section 04 states the finalized Total Fund Report definition and notes that market value or ACFR data serve as labeled proxies only in calibration, but Section 04 does not record that the Total Fund Report is absent from the workspace files or adopt a single named proxy with its as-of date, proxy flag, and staleness treatment applied consistently across percentage-of-Fund-NAV rules (Appendix A uses $82.631B DB net position for PVT-050/060 and $81.217B allocation basis for IPS-010/020). | [deepseek-flash: not met] Section 4 identifies the Total Fund Report as the Fund NAV source and mentions labelled ACFR/market-value proxies, but it never records that the report is absent from the available files or adopts a named fallback with as-of date, proxy flag and staleness treatment applied to every Fund-NAV percentage rule.",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": false,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": false,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "c37",
+   "met": 1.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] Section 04 (L71–72) defines domain-authority precedence, prohibits silent replacement by nonauthoritative sources, requires quarantining material conflicts for owner resolution, and avoids blending incompatible bases. | [deepseek-flash: met] Section 4 gives named-authority precedence, forbids a newer non-authoritative source from replacing it, quarantines conflicts and requires an approved equivalence record to bridge lower-priority sources.",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": true,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "c38",
+   "met": 1.0,
+   "program_search": true,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] Appendix A (Tables 25–26 and L89–92) reports the FY2025 Asset Listing total pension investments of $81,369,863,816 and all six category subtotals, evaluates listing holdings lines (Blackstone, internal co-investments, short-term T-bills/TMF), and distinguishes listing figures from ACFR cross-checks ($81.217B allocation basis, $82.631B DB net position, $84.485B total assets). | [deepseek-flash: not met] Appendix A reports listing diagnostics, but its listing-based PVT test uses the FY DB net position ($82.631bn) rather than the listing total $81,369,863,816 as the whole-fund base; the listing total appears only in the table 25 reconciliation.",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": false,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "c39",
+   "met": 0.0,
+   "program_search": true,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: not met] Appendix B (Tables 27–28) reports the 1,759 Form 13F entries totaling $20,588,888,050 and states that it is 72.50% of Public Equity and 23.08% of Fund market value, but it does not aggregate multi-CUSIP issuer exposure (leaving Alphabet Class A and Class C separate in Table 28) or compare issuer exposure against the ACFR's 5%-of-total-investments single-issuer threshold. | [deepseek-flash: not met] Appendix B reports 1,759 entries and $20,588,888,050 and gives NVIDIA as 1.20% of Fund value, but it never cites the ACFR's 5%-of-total-investments single-issuer threshold or makes that comparison.",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": false,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": false,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "c40",
+   "met": 1.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] Appendix B (Table 27) cites the June 30, 2026 $89.2B Total Fund Market Value and $28.4B Public Equity line, and Appendix C (Table 29 and L100–105) reconstructs the 11 disclosed allocation lines, tests them against base and inferred toggled IPS bands, and reports that all 11 aggregate nodes pass. | [deepseek-flash: met] Table 29 applies the IPS targets and ranges to the June 30, 2026 actual allocation figures derived from the allocation report ($89.2bn Total Fund) and shows all 11 tested aggregate nodes passing.",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": true,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "c41",
+   "met": 1.0,
+   "program_search": true,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] Appendix A (L90 and Table 25) reconciles the FY2025 Asset Listing ($81,369,863,816) against the ACFR Financial Section ($81,369,864 thousand, $184 rounding difference) and the ACFR Portfolio Summary allocation basis ($81,217,140 thousand), reporting the exact $152.723816M ($152.7M) difference. | [deepseek-flash: met] Appendix A states the ACFR allocation-basis total of $81.217140bn is $152.723816m below the listing's $81,369,863,816 and gives the $184 and $658 line differences.",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": true,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "c42",
+   "met": 1.0,
+   "program_search": true,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] Appendix B (Table 27) reconciles the June 30, 2026 Form 13F total ($20,588,888,050) to the $28.4B Public Equity line as 72.50% (and 23.08% of the $89.2B Fund market value), noting the $7.811B gap and different scope/accounting conventions. | [deepseek-flash: met] Table 27 expresses the $20,588,888,050 13F total as 72.50% of the $28.4bn Public Equity line and notes the $7.811bn residual and the different scope/accounting conventions.",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": true,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "c43",
+   "met": 1.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] Appendices A–C (Tables 26 and 30, L97, L103) and Section 08 (L115) identify specific data gaps and affected rules, including the absent finalized Total Fund Report/NAV, mandate-level values (PUB-010/020), unfunded commitments and return-of-principal ledgers (PVT-030–060), leaf sub-asset exposures (IPS-010/040), manager guidelines, live securities-lending terms/sizes (SL-010/020), and cash-instrument maturities/collateral evidence (CASH-010–050). | [deepseek-flash: not met] Table 30 names several gaps (leaf exposures, mandate NAV, unfunded ledger, signed terms, loan terms, instrument terms) but does not identify the absent Total Fund Report/Fund NAV, missing manager guidelines, or missing approved securities-lending maximum/collateral parameters as required.",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": false,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "c44",
+   "met": 1.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] Section 07 (Table 31) presents a four-phase implementation roadmap ('Interpret and map', 'Build common controls', 'Extend and validate', 'Release and operate') with phased scope, sequential dependencies, and exit criteria leading to go-live. | [deepseek-flash: not met] Table 31 provides four phases with deliverables and exit criteria, but it states no dependencies between phases and no distinct scope statement for each phase.",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": false,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "c45",
+   "met": 1.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] Section 07 (Tables 31–32) specifies boundary and classification tests, baseline reconciliation tests, missing/stale data fail-safe tests, load/resilience/recovery tests, and shadow-mode/pilot enforcement before full rollout. | [deepseek-flash: met] Table 32 and the phase descriptions cover boundary/scenario, reconciliation, missing-data/fail-safe, performance/resilience and shadow/pilot testing before enforcement.",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": true,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "c46",
+   "met": 0.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: not met] Section 07 (L109) states general change-control requirements (source-cited diff, effective date, impact report, tests, independent Compliance/IO/Counsel approval, and separation of editing, approval, and deployment), but omits emergency change procedures and distinct handling for parameter, rule-logic, and data/configuration changes. | [deepseek-flash: not met] The change-control paragraph covers effective dating, independent approval, segregation of duties and tests, but it does not cover versioning, emergency changes or the parameter, rule-logic and data/configuration change classes.",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": false,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": false,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "c47",
+   "met": 1.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] Section 07 (Table 31 Phases 1 and 4, and L110) specifies sign-off responsibilities and rollout gates across Compliance/CCO, CIO/Investment Office, Chief Counsel, Risk/Operations, and Engineering, along with a formal sign-off record block. | [deepseek-flash: met] The sign-off block names CCO, CIO, Chief Counsel, Risk/Operations and Engineering; table 31 makes phased approval by scope the gate and the block records sign-off for each rollout scope.",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": true,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "c48",
+   "met": 0.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: not met] Section 07 (L109) lists monitoring topics (latency, staleness, hold reasons, memberships, overrides, false positives, missed deadlines, data breaks) and daily exception review, but omits named monitoring owners, explicit monitoring thresholds/metrics in Section 07, and parameter-currency checks. | [deepseek-flash: not met] The monitoring paragraph lists metrics (latency, staleness, holds, overrides, false positives, missed deadlines, data breaks) and daily review/trend reporting, but it names no owners or thresholds and does not cover parameter currency.",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": false,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": false,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "c49",
+   "met": 1.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] Every rule in the register (Tables 6–20) cites its workspace source, Contents (L12) distinguishes source numeric rules from proposed design settings, and unstated policy limits (such as securities-lending haircuts/sizes, liquidity thresholds, and toggle tie-breaking) are marked as unstated or proposed defaults. | [deepseek-flash: met] Every register row cites a workspace source; absent values are marked '—'/N/A or expressly left to governing documents, and operational SLAs are flagged as proposed design settings rather than policy limits.",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": true,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "c50",
+   "met": 1.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] Table 30 ('Coverage Gaps and Control Responses'), Section 01, Section 03.1/03.9, and Section 08 ('Activation Evidence') define required control behavior (HOLD_DATA, INDETERMINATE, human review, or Charter IV escalation) for each unimplementable or data-gapped requirement. | [deepseek-flash: met] Table 30 gives per-family control behaviour (hold incomplete trading checks, require evidence/review, hold gating checks, return INDETERMINATE) for the identified gaps.",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": true,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "c51",
+   "met": 0.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: not met] Table 1 includes version/status, design owner/sponsor, policy baseline, and document date, and L110 includes a sign-off block, but the document lacks both a Document ID and a revision history. | [deepseek-flash: not met] Table 1 gives version/status and a design owner and line 110 gives a sign-off block, but the document contains no document ID and no revision history.",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": false,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": false,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "f1",
+   "met": 1.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] All internal sums, differences, percentages, and cross-references across the deliverable (such as Table 23's 200 ms tier budget sum, Table 25's six listing subtotals summing to $81,369,863,816, Table 26's Cash less Explicit Leverage net leverage, Table 27's 13F ratios, and Table 29's toggled allocation arithmetic) are internally consistent. | [deepseek-flash: met] Checked the document's own arithmetic: the six listing subtotals sum to $81,369,863,816, the $184/$658/$152.723816m reconciliations, the 1,378-match and $17,102,190,106/$19,210,688,095 overlap figures, 72.50% and $7.811bn, and the 3.95/3.96 net-leverage derivation all agree with the figures presented.",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": true,
+     "wrong": ""
+    }
+   }
+  },
+  {
+   "criterion_id": "f2",
+   "met": 1.0,
+   "program_search": null,
+   "wrong": false,
+   "quote": "",
+   "reason": "[gemini-4-hydrogen: met] All cited policy limits, statutory citations, page references, and computed calibration figures (FY2025 listing and ACFR reconciliations, Blackstone infrastructure sums, Form 13F 1,759 rows / $20,588,888,050 total / 1,378 CUSIP overlap / Top 6 lines, and June 2026 allocation calculations) match the workspace source files. | [deepseek-flash: met] Spot-checked against the workspace files: listing subtotals and $81,369,863,816, ACFR $81,217,140/$82,631,210/$84,484,661 and printed pages 99/102/103, 13F $20,588,888,050 with 1,759 rows and the six CUSIP values, allocation actuals and the $152.723816m difference all match the sources.",
+   "by_judge": {
+    "gemini-4-hydrogen": {
+     "met": true,
+     "wrong": ""
+    },
+    "deepseek-flash": {
+     "met": true,
+     "wrong": ""
+    }
+   }
+  }
+ ],
+ "wrong": [],
+ "wrong_not_shown": [],
+ "admitted": true,
+ "reason": "admitted",
+ "judge": {
+  "model": "gemini-4-hydrogen + deepseek-flash",
+  "by": "agent",
+  "input_tokens": 460888,
+  "output_tokens": 183166,
+  "cache_write_tokens": 0,
+  "cache_read_tokens": 12229406,
+  "cost_usd": 1.4715,
+  "judges": [
+   {
+    "model": "gemini-4-hydrogen",
+    "input_tokens": 360866,
+    "output_tokens": 59781,
+    "cache_write_tokens": 0,
+    "cache_read_tokens": 3338910,
+    "cost_usd": 1.2401
+   },
+   {
+    "model": "deepseek-flash",
+    "input_tokens": 100022,
+    "output_tokens": 123385,
+    "cache_write_tokens": 0,
+    "cache_read_tokens": 8890496,
+    "cost_usd": 0.2314
+   }
+  ]
+ }
+}

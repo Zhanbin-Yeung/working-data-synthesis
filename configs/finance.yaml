@@ -51,7 +51,7 @@ gemini:
 prices_per_mtok:
   deepseek-flash: {input: 0.3, output: 1.2, cache_write: 0.3, cache_read: 0.006}      # peak hours; half off-peak
   gemini-4-hydrogen: {input: 1.5, output: 7.5, cache_write: 0, cache_read: 0.075}     # Google Search is billed apart
-  gpt-6.2-sol: {input: 0, output: 0, cache_write: 0, cache_read: 0}                   # price unknown: counted as 0
+  gpt-6.2-sol: {input: 0, output: 0, cache_write: 0, cache_read: 0}                   # paid through the proxy, price unknown: counted as 0
   claude-sonnet-5-5: {input: 2, output: 10, cache_write: 2.5, cache_read: 0.2}
 
 # ---------- the agents ----------
@@ -71,7 +71,7 @@ search_agent:                # stage 2: finds a real case and downloads its file
   context_window: 1000000
   auto_compact_window: 786432
   allowed_hosts: ["*.gov", "*.stlouisfed.org", "*.us"]   # the only sites a file may be downloaded from
-  web_search: false          # no search engine: the sites' own search and catalog APIs (claude-code has none wired)
+  web_search: false          # no search engine: the sites' own search and catalog APIs (only gemini-cli has it wired)
 
 evidence_agent:              # stage 3: reads the workspace files with tools and records the facts in them
   agent: claude-code
@@ -95,8 +95,9 @@ teacher:                     # stage 4: its trajectory is the product
   model: gpt-6.2-sol
   effort: high
   timeout_sec: 3600          # Codex has no limit on turns; time is the limit
-  # An OpenAI proxy that listens only on this machine's 127.0.0.1:8080; this is the address `datasyn forward`
-  # serves it at for the containers, so the forwarding has to be running.
+  # Any endpoint that serves OpenAI's Responses API, such as https://api.openai.com/v1. The runs here reached
+  # gpt-6.2-sol through a proxy listening only on this machine's 127.0.0.1:8080; `datasyn forward` passes it on to
+  # the containers at the address below, so the forwarding has to be running.
   base_url: http://172.17.0.1:18080/v1
   api_key_name: OPENAI_API_KEY
   context_window: 1000000    # what Codex is told; it compacts the history near nine tenths of it
